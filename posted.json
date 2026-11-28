@@ -90,6 +90,8 @@
 "https://www.coindesk.com/business/2026/11/07/gnosis-pay-breach-exposes-card-numbers-home-addresses-and-linked-crypto-wallets",
 "https://www.coindesk.com/business/2026/11/07/u-s-treasury-moves-to-cut-off-crypto-exchange-mexc-over-usd16-billion-in-alleged-illicit-flows",
 "https://www.coindesk.com/business/2026/11/14/ethereum-scaling-project-megaeth-slashes-staff-by-20-as-it-pursues-ai-business",
+"https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+"https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
 "https://www.coindesk.com/coindesk-indices/2026/11/18/crypto-long-and-short-crypto-exchanges-shouldn-t-double-as-the-vault",
 "https://www.coindesk.com/markets/2026/11/05/bitcoin-crypto-stocks-caught-in-ai-trade-meltdown-but-wintermute-trader-sees-glass-half-full",
 "https://www.coindesk.com/markets/2026/11/09/spacex-proposes-a-usd24-billion-texas-supercomputer-worth-17-times-its-bitcoin-pile",
@@ -204,6 +206,7 @@
 "tg:durov/569",
 "tg:durov/573",
 "tg:durov/574",
+"tg:durov/575",
 "tg:investigations/374",
 "tg:investigations/377",
 "tg:investigations/379",
@@ -258,8 +261,8 @@
 "tg:true_secator/8858",
 "tg:true_secator/8859"
 ],
-"last_post": "2026-11-28T13:02:00.082019+00:00",
-"n": 248,
+"last_post": "2026-11-28T20:56:30.991009+00:00",
+"n": 251,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -275,70 +278,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-20T16:49:21.449538+00:00",
-"title": "Хакеры сливают данные, связанные с клиентами Visa, Mastercard и JPMorgan",
-"link": "https://www.malwarebytes.com/blog/data-breaches/2026/11/hackers-leak-data-linked-to-visa-mastercard-and-jpmorgan-customers",
-"score": 11.54,
-"tags": "#мошенничество #фишинг",
-"kind": "rss",
-"tok": [
-"customers",
-"data",
-"hackers",
-"jpmorgan",
-"leak",
-"linked",
-"mastercard",
-"visa"
-],
-"cve": []
-},
-{
-"t": "2026-11-20T16:49:25.057471+00:00",
-"title": "Исследователи Лаборатории Касперского обнаружила новый штамм вредоносного ПО под…",
-"link": "https://t.me/true_secator/8835",
-"score": 6.92,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"badvibe",
-"telegram",
-"youtube",
-"видеоролики",
-"вредоно",
-"вредоносного",
-"исследователи",
-"касперского",
-"который",
-"лаборатории",
-"названием",
-"неизвестное",
-"новый",
-"обнаружила",
-"ранее",
-"распространяется",
-"спам",
-"через",
-"штамм"
-],
-"cve": []
-},
-{
-"t": "2026-11-20T16:49:30.302396+00:00",
-"title": "🔴 [ПОЛЕЗНАЯ НАГРУЗКА] 🍍📟 WiFi-пейджер «Ананас»",
-"link": "https://www.youtube.com/watch?v=x8YSn57QTPQ",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"pager",
-"payload",
-"pineapple",
-"wifi"
-],
-"cve": []
-},
 {
 "t": "2026-11-20T22:59:54.587723+00:00",
 "title": "Wrapped Monero token crashes 99.8% amid suspected $13.5M exploit",
@@ -1855,12 +1794,85 @@
 "they"
 ],
 "cve": []
+},
+{
+"t": "2026-11-28T20:56:23.372893+00:00",
+"title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+"link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+"score": 7.49,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"adds",
+"after",
+"bitdeer",
+"drop",
+"holding",
+"million",
+"stock",
+"tether",
+"through"
+],
+"cve": []
+},
+{
+"t": "2026-11-28T20:56:27.541727+00:00",
+"title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+"link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+"score": 6.69,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"back",
+"bank",
+"bitcoin",
+"cautious",
+"central",
+"latvia",
+"line",
+"plans",
+"pushes",
+"reserve",
+"takes",
+"tokenization"
+],
+"cve": []
+},
+{
+"t": "2026-11-28T20:56:30.990913+00:00",
+"title": "🚨 iPhone users are being hacked on a massive scale. If your iOS is even slightly…",
+"link": "https://t.me/durov/575",
+"score": 4.19,
+"tags": "#telegram #Дуров",
+"kind": "tg",
+"tok": [
+"being",
+"data",
+"enough",
+"even",
+"hacked",
+"iphone",
+"just",
+"massive",
+"opening",
+"outdated",
+"risk",
+"scale",
+"sending",
+"slightly",
+"this",
+"users",
+"warning",
+"website",
+"your"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-11-25",
 "quiz": "2026-11-28",
 "term": "2026-11-24",
-"top_day": "2026-11-25"
+"top_day": "2026-11-28"
 }
 }
