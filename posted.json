@@ -117,6 +117,7 @@
 "https://www.ransomware.live/id/RmluYWwgTm90aWNlIEJlZm9yZSBQdWJsaWNhdGlvbkBldmVyZXN0",
 "https://www.ransomware.live/id/TW9tZW50dW0gVGVsZWNvbUBFbmRab25l",
 "https://www.ransomware.live/id/VGV4YXMgSEhTQyAtIEZpbmFsIFdhcm5pbmcgJiBTYW1wbGVAQllPRA",
+"https://www.ransomware.live/id/VW5rbm93biAtIEdlcm1hbnlAVmV4eSBSYW5zb213YXJl",
 "https://www.securitylab.ru/news/579843.php",
 "https://www.securitylab.ru/news/579909.php",
 "https://www.securitylab.ru/news/584823.php",
@@ -150,6 +151,7 @@
 "https://www.youtube.com/shorts/WHOxCLffxP8",
 "https://www.youtube.com/shorts/eoE8WQALJrc",
 "https://www.youtube.com/shorts/fQiZUwyzT1w",
+"https://www.youtube.com/shorts/fUpxDhC_I5k",
 "https://www.youtube.com/shorts/iJU6csQs_no",
 "https://www.youtube.com/shorts/n8V1TlUGGc4",
 "https://www.youtube.com/shorts/qh8Z6maFt4c",
@@ -223,6 +225,7 @@
 "tg:tginfo/4460",
 "tg:tginfo/4461",
 "tg:tginfo/4462",
+"tg:tginfo/4463",
 "tg:true_secator/8779",
 "tg:true_secator/8782",
 "tg:true_secator/8784",
@@ -264,8 +267,8 @@
 "tg:true_secator/8858",
 "tg:true_secator/8859"
 ],
-"last_post": "2026-11-29T01:56:44.999046+00:00",
-"n": 254,
+"last_post": "2026-11-29T10:08:48.713934+00:00",
+"n": 257,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -281,59 +284,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-21T03:54:07.916059+00:00",
-"title": "A Residential Proxy Was Found on the White House Network | Threat Wire",
-"link": "https://www.youtube.com/watch?v=CfPeBaxwi-0",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"found",
-"house",
-"network",
-"proxy",
-"residential",
-"threat",
-"white",
-"wire"
-],
-"cve": []
-},
-{
-"t": "2026-11-21T03:54:12.053920+00:00",
-"title": "Ransomware: What we know about the arrests of Chaos affiliates",
-"link": "https://databreaches.net/2026/11/20/ransomware-what-we-know-about-the-arrests-of-chaos-affiliates/",
-"score": 10.2,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"about",
-"affiliates",
-"arrests",
-"chaos",
-"know",
-"ransomware",
-"what"
-],
-"cve": []
-},
-{
-"t": "2026-11-21T03:54:16.204469+00:00",
-"title": "Rockstar says GTA VI made $3.79 billion in its first day",
-"link": "https://www.theverge.com/games/1036279/gta-vi-sales",
-"score": 10.11,
-"tags": "#IT #гаджеты",
-"kind": "rss",
-"tok": [
-"billion",
-"first",
-"made",
-"rockstar",
-"says"
-],
-"cve": []
-},
 {
 "t": "2026-11-21T12:18:26.597289+00:00",
 "title": "I was offered $256,000 for the @pride username on Telegram. I don’t need the username.…",
@@ -1846,10 +1796,71 @@
 "unauthorized"
 ],
 "cve": []
+},
+{
+"t": "2026-11-29T10:08:40.021710+00:00",
+"title": "Обновите iOS до 27.2.1, пока вас не взломали — это серьёзно Telegram рассылает владельцам…",
+"link": "https://t.me/tginfo/4463",
+"score": 9.45,
+"tags": "#telegram #новости",
+"kind": "tg",
+"tok": [
+"iphone",
+"telegram",
+"взломали",
+"владельцам",
+"обновите",
+"обновить",
+"пока",
+"получают",
+"пользователи",
+"предупреждения",
+"призывом",
+"рассылает",
+"серьёзно",
+"сообщения",
+"устройств",
+"числе"
+],
+"cve": []
+},
+{
+"t": "2026-11-29T10:08:43.609345+00:00",
+"title": "Самое Глупое Ограбление в Истории #shorts",
+"link": "https://www.youtube.com/shorts/fUpxDhC_I5k",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"shorts",
+"глупое",
+"истории",
+"ограбление",
+"самое"
+],
+"cve": []
+},
+{
+"t": "2026-11-29T10:08:48.713855+00:00",
+"title": "🏴‍☠️ Вымогатель Vexy только что опубликовал новую жертву: Неизвестно – Германия",
+"link": "https://www.ransomware.live/id/VW5rbm93biAtIEdlcm1hbnlAVmV4eSBSYW5zb213YXJl",
+"score": 7.62,
+"tags": "#ransomware #даркнет",
+"kind": "rss",
+"tok": [
+"germany",
+"just",
+"published",
+"ransomware",
+"unknown",
+"vexy",
+"victim"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-11-25",
+"tip": "2026-11-29",
 "quiz": "2026-11-28",
 "term": "2026-11-24",
 "top_day": "2026-11-28"
