@@ -86,6 +86,7 @@
 "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
 "https://www.bleepingcomputer.com/news/security/vanderbilt-university-hit-in-byod-ransomware-attack-data-theft-claimed/",
 "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
+"https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
 "https://www.bleepingcomputer.com/news/security/zyxel-fixes-zero-day-exploited-to-hack-nearly-1-000-network-switches/",
 "https://www.chainalysis.com/blog/chainalysis-response-mercado-bitcoin/",
 "https://www.coindesk.com/business/2026/11/07/gnosis-pay-breach-exposes-card-numbers-home-addresses-and-linked-crypto-wallets",
@@ -154,6 +155,7 @@
 "https://www.youtube.com/shorts/fUpxDhC_I5k",
 "https://www.youtube.com/shorts/iJU6csQs_no",
 "https://www.youtube.com/shorts/n8V1TlUGGc4",
+"https://www.youtube.com/shorts/oslcU6TyxxU",
 "https://www.youtube.com/shorts/qh8Z6maFt4c",
 "https://www.youtube.com/shorts/v9sfKhXDOn0",
 "https://www.youtube.com/shorts/yydGYEnRKzg",
@@ -212,6 +214,7 @@
 "tg:durov/573",
 "tg:durov/574",
 "tg:durov/575",
+"tg:durov/578",
 "tg:investigations/374",
 "tg:investigations/377",
 "tg:investigations/379",
@@ -267,8 +270,8 @@
 "tg:true_secator/8858",
 "tg:true_secator/8859"
 ],
-"last_post": "2026-11-29T10:08:48.713934+00:00",
-"n": 257,
+"last_post": "2026-11-29T18:43:12.036908+00:00",
+"n": 260,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -284,59 +287,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-21T12:18:26.597289+00:00",
-"title": "I was offered $256,000 for the @pride username on Telegram. I don’t need the username.…",
-"link": "https://t.me/durov/567",
-"score": 4.85,
-"tags": "#telegram #Дуров",
-"kind": "tg",
-"tok": [
-"does",
-"mean",
-"need",
-"offered",
-"pride",
-"sell",
-"sold",
-"telegram",
-"that",
-"username"
-],
-"cve": []
-},
-{
-"t": "2026-11-21T12:18:30.494687+00:00",
-"title": "Minecraft Malware Lab",
-"link": "https://www.youtube.com/shorts/eoE8WQALJrc",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"malware",
-"minecraft"
-],
-"cve": []
-},
-{
-"t": "2026-11-21T12:18:34.572377+00:00",
-"title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-"link": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-"score": 13.28,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"agents",
-"amazon",
-"china-linked",
-"exploited",
-"hackers",
-"medical",
-"software",
-"zero-day"
-],
-"cve": []
-},
 {
 "t": "2026-11-21T19:40:26.764490+00:00",
 "title": "Bitcoin bounces 9% from two-year low to retake $60,000 as traders eye Monday’s stock open",
@@ -1857,12 +1807,78 @@
 "victim"
 ],
 "cve": []
+},
+{
+"t": "2026-11-29T18:43:04.320853+00:00",
+"title": "Webz.io запускает API даркнета самообслуживания с бесплатными ежемесячными кредитами",
+"link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+"score": 13.52,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"apis",
+"credits",
+"dark",
+"free",
+"launches",
+"monthly",
+"self-service",
+"webz",
+"with"
+],
+"cve": []
+},
+{
+"t": "2026-11-29T18:43:07.919670+00:00",
+"title": "🇪🇸 In February, we warned users in Spain about Sánchez’s attacks on digital freedom. Now…",
+"link": "https://t.me/durov/578",
+"score": 5.54,
+"tags": "#telegram #Дуров",
+"kind": "tg",
+"tok": [
+"about",
+"attacks",
+"claiming",
+"digital",
+"february",
+"freedom",
+"gdpr",
+"goal",
+"have",
+"investigating",
+"nchez",
+"regulator",
+"silenc",
+"spain",
+"telegram",
+"users",
+"violated",
+"warned",
+"warning"
+],
+"cve": []
+},
+{
+"t": "2026-11-29T18:43:12.036839+00:00",
+"title": "Слепые рейтинговые цифры (Джон Уршель)",
+"link": "https://www.youtube.com/shorts/oslcU6TyxxU",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"blind",
+"john",
+"numbers",
+"ranking",
+"urschel"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-11-29",
 "quiz": "2026-11-28",
 "term": "2026-11-24",
-"top_day": "2026-11-28"
+"top_day": "2026-11-29"
 }
 }
