@@ -67,6 +67,7 @@
 "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/",
 "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
 "https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/",
+"https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
 "https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges/",
 "https://www.bleepingcomputer.com/news/security/critical-xen-orchestra-auth-bypass-flaw-exploited-to-hijack-vm-servers/",
 "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
@@ -90,6 +91,7 @@
 "https://www.coindesk.com/business/2026/11/07/gnosis-pay-breach-exposes-card-numbers-home-addresses-and-linked-crypto-wallets",
 "https://www.coindesk.com/business/2026/11/07/u-s-treasury-moves-to-cut-off-crypto-exchange-mexc-over-usd16-billion-in-alleged-illicit-flows",
 "https://www.coindesk.com/business/2026/11/14/ethereum-scaling-project-megaeth-slashes-staff-by-20-as-it-pursues-ai-business",
+"https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
 "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
 "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
 "https://www.coindesk.com/coindesk-indices/2026/11/18/crypto-long-and-short-crypto-exchanges-shouldn-t-double-as-the-vault",
@@ -149,6 +151,7 @@
 "https://www.youtube.com/shorts/eoE8WQALJrc",
 "https://www.youtube.com/shorts/fQiZUwyzT1w",
 "https://www.youtube.com/shorts/iJU6csQs_no",
+"https://www.youtube.com/shorts/n8V1TlUGGc4",
 "https://www.youtube.com/shorts/qh8Z6maFt4c",
 "https://www.youtube.com/shorts/v9sfKhXDOn0",
 "https://www.youtube.com/shorts/yydGYEnRKzg",
@@ -261,8 +264,8 @@
 "tg:true_secator/8858",
 "tg:true_secator/8859"
 ],
-"last_post": "2026-11-28T20:56:30.991009+00:00",
-"n": 251,
+"last_post": "2026-11-29T01:56:44.999046+00:00",
+"n": 254,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -278,79 +281,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-20T22:59:54.587723+00:00",
-"title": "Wrapped Monero token crashes 99.8% amid suspected $13.5M exploit",
-"link": "https://cointelegraph.com/news/wrapped-monero-token-crashes-998-amid-suspected-135m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"score": 12.57,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"amid",
-"crashes",
-"exploit",
-"monero",
-"suspected",
-"token",
-"wrapped"
-],
-"cve": []
-},
-{
-"t": "2026-11-20T22:59:58.751547+00:00",
-"title": "27 arrests and 248 potential victims identified in action week against labour exploitation",
-"link": "https://www.europol.europa.eu/media-press/newsroom/news/27-arrests-and-248-potential-victims-identified-in-action-week-against-labour-exploitation",
-"score": 9.87,
-"tags": "#даркнет #аресты #расследование",
-"kind": "rss",
-"tok": [
-"action",
-"against",
-"arrests",
-"exploitation",
-"identified",
-"labour",
-"potential",
-"victims",
-"week"
-],
-"cve": []
-},
-{
-"t": "2026-11-20T23:00:02.158680+00:00",
-"title": "Последние события в ИБ в части уязвимостей, как отмечают наши подписчики, больше похожи…",
-"link": "https://t.me/true_secator/8836",
-"score": 9.13,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"broadcom",
-"больше",
-"выглядит",
-"выпустила",
-"момент",
-"наши",
-"обновление",
-"образом",
-"обстановка",
-"отмечают",
-"подписчики",
-"поля",
-"последние",
-"похожи",
-"сводки",
-"следующим",
-"события",
-"текущий",
-"уязвимостей",
-"части"
-],
-"cve": [
-"cve-2026-132165",
-"cve-2026-118633",
-"cve-2026-120382"
-]
-},
 {
 "t": "2026-11-21T03:54:07.916059+00:00",
 "title": "A Residential Proxy Was Found on the White House Network | Threat Wire",
@@ -1865,6 +1795,55 @@
 "warning",
 "website",
 "your"
+],
+"cve": []
+},
+{
+"t": "2026-11-29T01:56:36.732969+00:00",
+"title": "Лаборатория вредоносных программ Minecraft",
+"link": "https://www.youtube.com/shorts/n8V1TlUGGc4",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"malware",
+"minecraft"
+],
+"cve": []
+},
+{
+"t": "2026-11-29T01:56:40.306133+00:00",
+"title": "Вскрытие взлома Bybit на сумму 1,4 миллиарда долларов готово. Вы не увидите этого.",
+"link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+"score": 7.33,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"billion",
+"bybit",
+"hack",
+"postmortem",
+"ready"
+],
+"cve": []
+},
+{
+"t": "2026-11-29T01:56:44.998977+00:00",
+"title": "Совет колледжа подтверждает утечку данных после несанкционированной смены пароля",
+"link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+"score": 6.75,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"after",
+"board",
+"breach",
+"changes",
+"college",
+"confirms",
+"data",
+"password",
+"unauthorized"
 ],
 "cve": []
 }
