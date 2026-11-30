@@ -29,6 +29,7 @@
 "https://decrypt.co/383752/fraudsters-fake-crypto-exchanges-steal-37-million-sec",
 "https://decrypt.co/383756/gta-6-leaker-dangles-pc-port-15-million-crypto-pump",
 "https://decrypt.co/383874/justice-department-moves-to-forfeit-1-1b-in-usdc-from-north-koreas-binance-hack",
+"https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
 "https://habr.com/ru/articles/1104742/?utm_campaign=1104742&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1104926/?utm_campaign=1104926&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1105192/?utm_campaign=1105192&utm_source=habrahabr&utm_medium=rss",
@@ -78,6 +79,7 @@
 "https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/",
 "https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million/",
 "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
+"https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
 "https://www.bleepingcomputer.com/news/security/new-windows-signdrop-zero-day-gives-hackers-system-privileges/",
 "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-infects-major-brands-sites-with-malware/",
 "https://www.bleepingcomputer.com/news/security/sega-newsletter-data-breach-exposes-22-million-email-addresses/",
@@ -115,6 +117,7 @@
 "https://www.malwarebytes.com/blog/data-breaches/2026/11/hackers-leak-data-linked-to-visa-mastercard-and-jpmorgan-customers",
 "https://www.malwarebytes.com/blog/data-breaches/2026/11/two-exposed-databases-held-over-3-5-billion-records",
 "https://www.malwarebytes.com/blog/news/2026/11/13-3-million-peoples-medical-data-exposed-companies-pay-300000",
+"https://www.ransomware.live/id/Rm94Y29ubkBXaGl0ZWFybW9y",
 "https://www.ransomware.live/id/RmluYWwgTm90aWNlIEJlZm9yZSBQdWJsaWNhdGlvbkBldmVyZXN0",
 "https://www.ransomware.live/id/TW9tZW50dW0gVGVsZWNvbUBFbmRab25l",
 "https://www.ransomware.live/id/VGV4YXMgSEhTQyAtIEZpbmFsIFdhcm5pbmcgJiBTYW1wbGVAQllPRA",
@@ -270,8 +273,8 @@
 "tg:true_secator/8858",
 "tg:true_secator/8859"
 ],
-"last_post": "2026-11-29T18:43:12.036908+00:00",
-"n": 260,
+"last_post": "2026-11-30T00:52:47.982205+00:00",
+"n": 263,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -287,127 +290,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-21T19:40:26.764490+00:00",
-"title": "Bitcoin bounces 9% from two-year low to retake $60,000 as traders eye Monday’s stock open",
-"link": "https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open",
-"score": 10.78,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"bitcoin",
-"bounces",
-"from",
-"monday",
-"open",
-"retake",
-"stock",
-"traders",
-"two-year"
-],
-"cve": []
-},
-{
-"t": "2026-11-21T19:40:30.543851+00:00",
-"title": "↔️ Две критические уязвимости в веб-сервере NGINX Пять независимых команд ( Wiz Research…",
-"link": "https://t.me/true_secator/8833",
-"score": 4.21,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"ikotas",
-"labs",
-"metnir",
-"nginx",
-"rapid7",
-"research",
-"xint",
-"веб-сервере",
-"выявили",
-"исходным",
-"кодом",
-"команд",
-"критические",
-"независимых",
-"открытым",
-"пять",
-"уязвимости"
-],
-"cve": [
-"cve-2026-123633",
-"cve-2026-123007",
-"cve-2026-123633",
-"cve-2026-123007"
-]
-},
-{
-"t": "2026-11-21T19:40:34.851318+00:00",
-"title": "HackTheBox - PingPong",
-"link": "https://www.youtube.com/watch?v=w2A52-dhO9E",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"hackthebox",
-"pingpong"
-],
-"cve": []
-},
-{
-"t": "2026-11-21T23:56:48.086020+00:00",
-"title": "GTA 6 Leaker Dangles a PC Port Behind a $15 Million Crypto Pump",
-"link": "https://decrypt.co/383756/gta-6-leaker-dangles-pc-port-15-million-crypto-pump",
-"score": 9.71,
-"tags": "#крипта #web3",
-"kind": "rss",
-"tok": [
-"behind",
-"crypto",
-"dangles",
-"leaker",
-"million",
-"port",
-"pump"
-],
-"cve": []
-},
-{
-"t": "2026-11-21T23:56:52.132566+00:00",
-"title": "FBI hacked again; criminal information database targeted",
-"link": "https://databreaches.net/2026/11/21/fbi-hacked-again-criminal-information-database-targeted/",
-"score": 8.65,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"again",
-"criminal",
-"database",
-"hacked",
-"information",
-"targeted"
-],
-"cve": []
-},
-{
-"t": "2026-11-21T23:56:56.605062+00:00",
-"title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-"link": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-"score": 8.58,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"connect",
-"data",
-"entra",
-"exploited",
-"flaw",
-"health",
-"microsoft",
-"steal",
-"tenant"
-],
-"cve": []
-},
 {
 "t": "2026-11-22T06:25:45.966502+00:00",
 "title": "Он Разбил Самолет Ради Лайков #shorts",
@@ -1871,6 +1753,62 @@
 "numbers",
 "ranking",
 "urschel"
+],
+"cve": []
+},
+{
+"t": "2026-11-30T00:52:39.095903+00:00",
+"title": "New Balance Japan пострадала от взлома, в результате которого были раскрыты записи 3,7 миллиона клиентов",
+"link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+"score": 8.39,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"balance",
+"breach",
+"customer",
+"exposing",
+"japan",
+"million",
+"records",
+"suffers"
+],
+"cve": []
+},
+{
+"t": "2026-11-30T00:52:42.549557+00:00",
+"title": "Биткойн-ETF побили ежемесячный рекорд оттока, выведя в ноябре $5,5 млрд.",
+"link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+"score": 8.11,
+"tags": "#крипта #web3",
+"kind": "rss",
+"tok": [
+"billion",
+"bitcoin",
+"etfs",
+"exit",
+"monthly",
+"november",
+"outflow",
+"record",
+"shatter",
+"with"
+],
+"cve": []
+},
+{
+"t": "2026-11-30T00:52:47.982126+00:00",
+"title": "🏴‍☠️ Whitearmor только что опубликовал новую жертву: Foxconn",
+"link": "https://www.ransomware.live/id/Rm94Y29ubkBXaGl0ZWFybW9y",
+"score": 7.08,
+"tags": "#ransomware #даркнет",
+"kind": "rss",
+"tok": [
+"foxconn",
+"just",
+"published",
+"victim",
+"whitearmor"
 ],
 "cve": []
 }
