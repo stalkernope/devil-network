@@ -99,6 +99,7 @@
 "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
 "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
 "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+"https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
 "https://www.coindesk.com/coindesk-indices/2026/11/18/crypto-long-and-short-crypto-exchanges-shouldn-t-double-as-the-vault",
 "https://www.coindesk.com/markets/2026/11/05/bitcoin-crypto-stocks-caught-in-ai-trade-meltdown-but-wintermute-trader-sees-glass-half-full",
 "https://www.coindesk.com/markets/2026/11/09/spacex-proposes-a-usd24-billion-texas-supercomputer-worth-17-times-its-bitcoin-pile",
@@ -184,6 +185,7 @@
 "https://www.youtube.com/watch?v=ViT2FOEr6EI",
 "https://www.youtube.com/watch?v=XJ8zqsz4xvw",
 "https://www.youtube.com/watch?v=Z5DAv-zgrcI",
+"https://www.youtube.com/watch?v=ZCu5KGpCl68",
 "https://www.youtube.com/watch?v=cN4Uez-PZmM",
 "https://www.youtube.com/watch?v=c_ioEqX7NFE",
 "https://www.youtube.com/watch?v=exEBYWtSkM0",
@@ -274,10 +276,11 @@
 "tg:true_secator/8855",
 "tg:true_secator/8856",
 "tg:true_secator/8858",
-"tg:true_secator/8859"
+"tg:true_secator/8859",
+"tg:true_secator/8865"
 ],
-"last_post": "2026-11-30T09:36:37.903823+00:00",
-"n": 266,
+"last_post": "2026-11-30T22:56:21.836085+00:00",
+"n": 269,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -293,127 +296,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-22T14:48:58.489551+00:00",
-"title": "Сбои при отправке изображений в высоком качестве Пользователи Telegram на разных…",
-"link": "https://t.me/tginfo/4460",
-"score": 6.18,
-"tags": "#telegram #новости",
-"kind": "tg",
-"tok": [
-"telegram",
-"высоком",
-"изображений",
-"картинок",
-"качестве",
-"начала",
-"неполадках",
-"отправке",
-"платформах",
-"пользователи",
-"проблема",
-"проявляться",
-"разных",
-"режим",
-"сбои",
-"сообщают"
-],
-"cve": []
-},
-{
-"t": "2026-11-22T14:49:04.508765+00:00",
-"title": "HackTheBox - Контрольная точка",
-"link": "https://www.youtube.com/watch?v=c_ioEqX7NFE",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"checkpoint",
-"hackthebox"
-],
-"cve": []
-},
-{
-"t": "2026-11-22T14:49:10.040735+00:00",
-"title": "Дипфейк Илона Маска едва не обошелся зрителям в 4,7 миллиона долларов в криптовалюте",
-"link": "https://www.malwarebytes.com/blog/ai/2026/11/deepfake-elon-musk-nearly-costs-viewers-4-7-million-in-crypto",
-"score": 7.82,
-"tags": "#мошенничество #фишинг",
-"kind": "rss",
-"tok": [
-"costs",
-"crypto",
-"deepfake",
-"elon",
-"million",
-"musk",
-"nearly",
-"viewers"
-],
-"cve": []
-},
-{
-"t": "2026-11-22T20:57:50.769145+00:00",
-"title": "Хакеры используют уязвимость облака GL.iNet для заражения маршрутизаторов и KVM-устройств",
-"link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
-"score": 9.22,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"cloud",
-"devices",
-"exploit",
-"flaw",
-"hackers",
-"inet",
-"infect",
-"routers"
-],
-"cve": []
-},
-{
-"t": "2026-11-22T20:57:54.181774+00:00",
-"title": "Telegram для Android и iOS обновились до версии 13.3 Рассказываем, какие новшества стали…",
-"link": "https://t.me/tginfo/4461",
-"score": 6.8,
-"tags": "#telegram #новости",
-"kind": "tg",
-"tok": [
-"android",
-"telegram",
-"ввод",
-"версии",
-"втором",
-"голосовой",
-"доступны",
-"какие",
-"мессенджера",
-"новшества",
-"ноябрьском",
-"обновились",
-"обновлении",
-"пользователям",
-"прило",
-"рассказываем",
-"сообщений",
-"стали",
-"счёту"
-],
-"cve": []
-},
-{
-"t": "2026-11-22T20:57:58.800834+00:00",
-"title": "Следующие шаги для PHP",
-"link": "https://www.youtube.com/shorts/PSDdF_Naz_M",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"next",
-"steps"
-],
-"cve": []
-},
 {
 "t": "2026-11-23T01:32:27.465903+00:00",
 "title": "Как Notable Capital, GIC и Baillie Gifford сделали большие ставки на Anthropic перед IPO",
@@ -1817,6 +1699,73 @@
 "november",
 "outflows",
 "session"
+],
+"cve": []
+},
+{
+"t": "2026-11-30T22:56:12.273325+00:00",
+"title": "Хакеры нацелились на 0-day в решениях Cacti для мониторинга сети с открытым исходным…",
+"link": "https://t.me/true_secator/8865",
+"score": 9.06,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"0-day",
+"cacti",
+"выполнять",
+"доступен",
+"злоумышленникам",
+"исходным",
+"кодом",
+"команды",
+"которой",
+"мониторинга",
+"нацелились",
+"неавторизованным",
+"открытым",
+"позволяющий",
+"решениях",
+"сети",
+"также",
+"уязви",
+"хакеры",
+"эксплойт"
+],
+"cve": []
+},
+{
+"t": "2026-11-30T22:56:17.312047+00:00",
+"title": "Проблема Янга-Миллса (новости) - Numberphile",
+"link": "https://www.youtube.com/watch?v=ZCu5KGpCl68",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"news",
+"numberphile",
+"problem",
+"yang-mills"
+],
+"cve": []
+},
+{
+"t": "2026-11-30T22:56:21.836004+00:00",
+"title": "Торговые агенты с искусственным интеллектом охватили половину продавцов Черной пятницы, но обработали менее 1% заказов.",
+"link": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+"score": 7.28,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"agents",
+"black",
+"friday",
+"half",
+"handled",
+"merchants",
+"orders",
+"reached",
+"shopping",
+"under"
 ],
 "cve": []
 }
