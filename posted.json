@@ -8,6 +8,7 @@
 "https://cointelegraph.com/magazine/binances-65b-freeze-order-hong-kong-suspicious-of-hype-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/markets/bitcoin-etfs-13b-biggest-weekly-outflow-late-june?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/markets/bitcoin-etfs-third-largest-weekly-outflows-1-8-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/american-bitcoins-126m-profit-masks-mining-pressure-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/bitmine-6b-net-loss-eth-treasury-holdings?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/coinone-data-breach-phishing-identity-theft-customer-information?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -48,6 +49,7 @@
 "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
 "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
 "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html",
+"https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
 "https://thehackernews.com/2026/11/installing-fix-for-exploited-wordpress.html",
 "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
 "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
@@ -172,6 +174,7 @@
 "https://www.youtube.com/watch?v=Dcxyeb1rB1g",
 "https://www.youtube.com/watch?v=E62rhbgOB60",
 "https://www.youtube.com/watch?v=EgnAN0ZUl08",
+"https://www.youtube.com/watch?v=FMJrEzK1wz4",
 "https://www.youtube.com/watch?v=GASiu5gnv0k",
 "https://www.youtube.com/watch?v=J9OIWnwuAeU",
 "https://www.youtube.com/watch?v=LxVW3b8jVdE",
@@ -273,8 +276,8 @@
 "tg:true_secator/8858",
 "tg:true_secator/8859"
 ],
-"last_post": "2026-11-30T00:52:47.982205+00:00",
-"n": 263,
+"last_post": "2026-11-30T09:36:37.903823+00:00",
+"n": 266,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -290,60 +293,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-22T06:25:45.966502+00:00",
-"title": "Он Разбил Самолет Ради Лайков #shorts",
-"link": "https://www.youtube.com/shorts/4Wut2JZgJ8E",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"shorts",
-"лайков",
-"ради",
-"разбил",
-"самолет"
-],
-"cve": []
-},
-{
-"t": "2026-11-22T06:25:50.392511+00:00",
-"title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
-"link": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-"score": 7.75,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"badbox",
-"billion",
-"botnet",
-"daily",
-"record-breaking",
-"requests",
-"returns",
-"with"
-],
-"cve": []
-},
-{
-"t": "2026-11-22T06:25:54.595986+00:00",
-"title": "Fraudsters Used Fake Crypto Exchanges to Steal $37 Million, SEC Alleges",
-"link": "https://decrypt.co/383752/fraudsters-fake-crypto-exchanges-steal-37-million-sec",
-"score": 7.53,
-"tags": "#крипта #web3",
-"kind": "rss",
-"tok": [
-"alleges",
-"crypto",
-"exchanges",
-"fake",
-"fraudsters",
-"million",
-"steal",
-"used"
-],
-"cve": []
-},
 {
 "t": "2026-11-22T14:48:58.489551+00:00",
 "title": "Сбои при отправке изображений в высоком качестве Пользователи Telegram на разных…",
@@ -1811,10 +1760,69 @@
 "whitearmor"
 ],
 "cve": []
+},
+{
+"t": "2026-11-30T09:36:29.637210+00:00",
+"title": "\"No-one was close to solving The Riemann Hypothesis\" - Numberphile",
+"link": "https://www.youtube.com/watch?v=FMJrEzK1wz4",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"close",
+"hypothesis",
+"no-one",
+"numberphile",
+"riemann",
+"solving"
+],
+"cve": []
+},
+{
+"t": "2026-11-30T09:36:33.817331+00:00",
+"title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+"link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+"score": 10.78,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"attackers",
+"could",
+"critical",
+"encrypted",
+"erlang",
+"flaw",
+"impersonate",
+"intercept",
+"servers",
+"traffic"
+],
+"cve": [
+"cve-2026-124286"
+]
+},
+{
+"t": "2026-11-30T09:36:37.903737+00:00",
+"title": "Bitcoin ETFs near $6B in outflows before November’s final session",
+"link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"score": 9.89,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"before",
+"bitcoin",
+"etfs",
+"final",
+"near",
+"november",
+"outflows",
+"session"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-11-29",
+"tip": "2026-11-30",
 "quiz": "2026-11-28",
 "term": "2026-11-24",
 "top_day": "2026-11-29"
