@@ -124,6 +124,7 @@
 "https://www.ransomware.live/id/Rm94Y29ubkBXaGl0ZWFybW9y",
 "https://www.ransomware.live/id/RmluYWwgTm90aWNlIEJlZm9yZSBQdWJsaWNhdGlvbkBldmVyZXN0",
 "https://www.ransomware.live/id/TW9tZW50dW0gVGVsZWNvbUBFbmRab25l",
+"https://www.ransomware.live/id/TmF0aW9uYWwgSW5zdHJ1bWVudHMgQ29ycG9yYXRpb25ATjBu",
 "https://www.ransomware.live/id/VGV4YXMgSEhTQyAtIEZpbmFsIFdhcm5pbmcgJiBTYW1wbGVAQllPRA",
 "https://www.ransomware.live/id/VW5rbm93biAtIEdlcm1hbnlAVmV4eSBSYW5zb213YXJl",
 "https://www.securitylab.ru/news/579843.php",
@@ -142,6 +143,7 @@
 "https://www.securityweek.com/is-ai-making-us-worse-at-cybersecurity/",
 "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
 "https://www.securityweek.com/oracle-patches-640-vulnerabilities-with-november-2026-cspu/",
+"https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
 "https://www.securityweek.com/russian-apt-poses-as-employee-of-hacked-firm-to-breach-another-us-organization/",
 "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/",
 "https://www.theverge.com/games/1036279/gta-vi-sales",
@@ -225,6 +227,7 @@
 "tg:durov/574",
 "tg:durov/575",
 "tg:durov/578",
+"tg:durov/580",
 "tg:investigations/374",
 "tg:investigations/377",
 "tg:investigations/379",
@@ -282,8 +285,8 @@
 "tg:true_secator/8863",
 "tg:true_secator/8865"
 ],
-"last_post": "2026-12-01T11:39:25.874367+00:00",
-"n": 272,
+"last_post": "2026-12-02T09:29:05.951238+00:00",
+"n": 275,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -299,134 +302,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-23T21:56:37.899011+00:00",
-"title": "Bot API обновился до версии 10.5 Telegram продолжает расширять автономность ботов и…",
-"link": "https://t.me/tginfo/4462",
-"score": 6.57,
-"tags": "#telegram #новости",
-"kind": "tg",
-"tok": [
-"telegram",
-"автономность",
-"ботов",
-"версии",
-"инструменты",
-"интерфейсом",
-"настройке",
-"необходимость",
-"обновился",
-"обновление",
-"параметров",
-"продолжает",
-"работы",
-"расширять",
-"ручной",
-"свежее",
-"снимает",
-"части"
-],
-"cve": []
-},
-{
-"t": "2026-11-23T21:56:42.598553+00:00",
-"title": "Как аэропорт Гатвик использовал Splunk, чтобы вернуть экраны полетов в онлайн",
-"link": "https://www.youtube.com/watch?v=exEBYWtSkM0",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"airport",
-"back",
-"flight",
-"gatwick",
-"online",
-"screens",
-"splunk",
-"used"
-],
-"cve": []
-},
-{
-"t": "2026-11-23T21:56:46.112623+00:00",
-"title": "США стремятся вернуть 1,1 миллиарда долларов в криптовалюте, украденной в результате взлома Binance, связанного с Северной Кореей",
-"link": "https://cointelegraph.com/news/us-seeks-11b-crypto-stolen-north-korea-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"score": 11.99,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"binance",
-"crypto",
-"hack",
-"korea-linked",
-"north",
-"recover",
-"seeks",
-"stolen"
-],
-"cve": []
-},
-{
-"t": "2026-11-24T05:52:12.364843+00:00",
-"title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-"link": "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
-"score": 10.64,
-"tags": "#новости #кибербезопасность",
-"kind": "rss",
-"tok": [
-"0-day",
-"java4shell",
-"nginx2root",
-"recap",
-"ruby2shell",
-"shell",
-"trouble",
-"vmware",
-"weekly",
-"whole"
-],
-"cve": []
-},
-{
-"t": "2026-11-24T05:52:16.086048+00:00",
-"title": "Исследователи Лаборатории Касперского бомбят новыми отчетами и на этот раз рассказали ,…",
-"link": "https://t.me/true_secator/8839",
-"score": 5.83,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"auditteam",
-"opsagent",
-"бомбят",
-"исследователи",
-"касперского",
-"консультационные",
-"лаборатории",
-"маскирует",
-"новыми",
-"отчетами",
-"платформа",
-"программы-вымогатели",
-"рассказали",
-"услуги",
-"этот"
-],
-"cve": []
-},
-{
-"t": "2026-11-24T05:52:20.337043+00:00",
-"title": "ФБР ОХОТИТСЯ НА ХАКЕРОВ STEAM",
-"link": "https://www.youtube.com/watch?v=5UFdprGfzhM",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"steam",
-"охотится",
-"хакеров"
-],
-"cve": []
-},
 {
 "t": "2026-11-24T17:14:44.240902+00:00",
 "title": "В VMware vCenter обнаружен еще один критический дефект обхода аутентификации с рейтингом 9,8 после эксплуатации нулевого дня",
@@ -1724,10 +1599,74 @@
 "water"
 ],
 "cve": []
+},
+{
+"t": "2026-12-02T09:28:57.658484+00:00",
+"title": "🏴‍☠️ N0n has just published a new victim : National Instruments Corporation",
+"link": "https://www.ransomware.live/id/TmF0aW9uYWwgSW5zdHJ1bWVudHMgQ29ycG9yYXRpb25ATjBu",
+"score": 9.92,
+"tags": "#ransomware #даркнет",
+"kind": "rss",
+"tok": [
+"corporation",
+"instruments",
+"just",
+"national",
+"published",
+"victim"
+],
+"cve": []
+},
+{
+"t": "2026-12-02T09:29:02.191988+00:00",
+"title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+"link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+"score": 9.78,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"affects",
+"breach",
+"data",
+"individuals",
+"million",
+"osaic",
+"wealth"
+],
+"cve": []
+},
+{
+"t": "2026-12-02T09:29:05.951160+00:00",
+"title": "Speed gains across Telegram apps in the last 7 weeks : 💬 Chat updates — 5× faster 🚀 Video…",
+"link": "https://t.me/durov/580",
+"score": 5.38,
+"tags": "#telegram #Дуров",
+"kind": "tg",
+"tok": [
+"across",
+"apps",
+"call",
+"chat",
+"connection",
+"downloads",
+"faster",
+"file",
+"gains",
+"groups",
+"last",
+"opening",
+"speed",
+"telegram",
+"updates",
+"uploads",
+"video",
+"weeks"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-01",
+"tip": "2026-12-02",
 "quiz": "2026-11-28",
 "term": "2026-11-24",
 "top_day": "2026-11-29"
