@@ -24,6 +24,7 @@
 "https://databreaches.net/2026/11/15/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
 "https://databreaches.net/2026/11/20/ransomware-what-we-know-about-the-arrests-of-chaos-affiliates/",
 "https://databreaches.net/2026/11/21/fbi-hacked-again-criminal-information-database-targeted/",
+"https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -113,6 +114,7 @@
 "https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai",
 "https://www.darkreading.com/vulnerabilities-threats/november-patch-tuesday-cornucopia-cves",
 "https://www.europol.europa.eu/media-press/newsroom/news/27-arrests-and-248-potential-victims-identified-in-action-week-against-labour-exploitation",
+"https://www.europol.europa.eu/media-press/newsroom/news/64-million-victim-datasets-secured-in-international-operation-against-malware-networks",
 "https://www.europol.europa.eu/media-press/newsroom/news/almost-50-arrested-police-target-western-balkan-network-linked-to-killings",
 "https://www.europol.europa.eu/media-press/newsroom/news/european-and-ecuadorian-cooperation-leads-to-20-arrests-in-major-hit-against-drug-trafficking",
 "https://www.europol.europa.eu/media-press/newsroom/news/ordering-violence-abroad-five-suspects-arrested-in-spain-morocco-and-france",
@@ -197,6 +199,7 @@
 "https://www.youtube.com/watch?v=li_MPYRKcK4",
 "https://www.youtube.com/watch?v=p2AAz24AzU4",
 "https://www.youtube.com/watch?v=pIUXSsrDgBI",
+"https://www.youtube.com/watch?v=pPIfPh8VCcI",
 "https://www.youtube.com/watch?v=s1XUIievwVA",
 "https://www.youtube.com/watch?v=sMZMpsHeFKc",
 "https://www.youtube.com/watch?v=smdOz8LQNC0",
@@ -285,8 +288,8 @@
 "tg:true_secator/8863",
 "tg:true_secator/8865"
 ],
-"last_post": "2026-12-02T09:29:05.951238+00:00",
-"n": 275,
+"last_post": "2026-12-03T11:59:09.582847+00:00",
+"n": 278,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -302,215 +305,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-24T17:14:44.240902+00:00",
-"title": "В VMware vCenter обнаружен еще один критический дефект обхода аутентификации с рейтингом 9,8 после эксплуатации нулевого дня",
-"link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-"score": 13.81,
-"tags": "#новости #кибербезопасность",
-"kind": "rss",
-"tok": [
-"8-rated",
-"after",
-"another",
-"auth",
-"bypass",
-"critical",
-"exploitation",
-"flaw",
-"vcenter",
-"vmware",
-"zero-day"
-],
-"cve": [
-"cve-2026-123903"
-]
-},
-{
-"t": "2026-11-24T17:14:48.003297+00:00",
-"title": "Министерство юстиции намерено конфисковать 1,1 миллиарда долларов США в долларах США из-за взлома Binance Северной Кореей",
-"link": "https://decrypt.co/383874/justice-department-moves-to-forfeit-1-1b-in-usdc-from-north-koreas-binance-hack",
-"score": 11.42,
-"tags": "#крипта #web3",
-"kind": "rss",
-"tok": [
-"binance",
-"department",
-"forfeit",
-"from",
-"hack",
-"justice",
-"korea",
-"moves",
-"north",
-"usdc"
-],
-"cve": []
-},
-{
-"t": "2026-11-24T17:14:51.855106+00:00",
-"title": "В Лаборатории Касперского также продолжают отслеживать развитие информационных угроз,…",
-"link": "https://t.me/true_secator/8844",
-"score": 3.48,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"2026",
-"аналитику",
-"выделим",
-"главные",
-"года",
-"информационных",
-"касперского",
-"квартал",
-"лаборатории",
-"мобильной",
-"обобщили",
-"отслеживать",
-"отчетах",
-"продолжают",
-"развитие",
-"статистикой",
-"также",
-"тренды",
-"третий",
-"угроз"
-],
-"cve": [
-"cve-2026-0257",
-"cve-2026-15409",
-"cve-2026-45659",
-"cve-2025-60710",
-"cve-2026-59310",
-"cve-2025-14733",
-"cve-2026-63077"
-]
-},
-{
-"t": "2026-11-25T01:28:12.477724+00:00",
-"title": "The Riemann Hypothesis Falls (reaction) - Numberphile",
-"link": "https://www.youtube.com/watch?v=sMZMpsHeFKc",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"falls",
-"hypothesis",
-"numberphile",
-"reaction",
-"riemann"
-],
-"cve": []
-},
-{
-"t": "2026-11-25T01:28:16.491012+00:00",
-"title": "CVE-2026-132224: Optimizely Web Experimentation — Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
-"score": 10.32,
-"tags": "#уязвимости #CVE",
-"kind": "kev",
-"tok": [
-"control",
-"critical",
-"cve-2026-132224",
-"data",
-"experimentation",
-"external",
-"optimizely",
-"state",
-"vulnerability"
-],
-"cve": [
-"cve-2026-132224"
-]
-},
-{
-"t": "2026-11-25T01:28:20.949212+00:00",
-"title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
-"link": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
-"score": 9.15,
-"tags": "#новости #кибербезопасность",
-"kind": "rss",
-"tok": [
-"backdoor",
-"campaigns",
-"espionage",
-"ipfs-based",
-"iran-aligned",
-"kuboshell",
-"manticore",
-"uses",
-"volant"
-],
-"cve": []
-},
-{
-"t": "2026-11-25T10:22:31.708852+00:00",
-"title": "По данным Depthfirst , уязвимость phpAfterShell открывает путь атаки PHP2Shell : если…",
-"link": "https://t.me/true_secator/8845",
-"score": 6.86,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"depthfirst",
-"php2shell",
-"phpaftershell",
-"актуальные",
-"атаки",
-"будет",
-"данные",
-"данным",
-"если",
-"злоумышленник",
-"инициировать",
-"контролирующий",
-"может",
-"операция",
-"открывает",
-"перезаписи",
-"прервана",
-"путь",
-"сессии",
-"уязвимость"
-],
-"cve": [
-"cve-2026-126714"
-]
-},
-{
-"t": "2026-11-25T10:22:35.060297+00:00",
-"title": "Как 4chan Нашел Секретный Флаг 🔎 #4chan #расследование",
-"link": "https://www.youtube.com/shorts/qh8Z6maFt4c",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"4chan",
-"нашел",
-"расследование",
-"секретный",
-"флаг"
-],
-"cve": []
-},
-{
-"t": "2026-11-25T10:22:39.202712+00:00",
-"title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-"link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-"score": 12.03,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"critical",
-"drupal",
-"exploit",
-"flaw",
-"hackers",
-"hijack",
-"sites"
-],
-"cve": []
-},
 {
 "t": "2026-11-25T20:04:54.593987+00:00",
 "title": "1Password breach leaked customer names and emails, but not passwords",
@@ -1663,10 +1457,69 @@
 "weeks"
 ],
 "cve": []
+},
+{
+"t": "2026-12-03T11:59:01.231323+00:00",
+"title": "What next for the Millennium Prizes? - Numberphile",
+"link": "https://www.youtube.com/watch?v=pPIfPh8VCcI",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"millennium",
+"next",
+"numberphile",
+"prizes",
+"what"
+],
+"cve": []
+},
+{
+"t": "2026-12-03T11:59:05.434375+00:00",
+"title": "Daixin starts to leak data from Florida hospice and home health care network breach",
+"link": "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/",
+"score": 11.44,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"breach",
+"care",
+"daixin",
+"data",
+"florida",
+"from",
+"health",
+"home",
+"hospice",
+"leak",
+"network",
+"starts"
+],
+"cve": []
+},
+{
+"t": "2026-12-03T11:59:09.582784+00:00",
+"title": "6.4 million victim datasets secured in international operation against malware networks",
+"link": "https://www.europol.europa.eu/media-press/newsroom/news/64-million-victim-datasets-secured-in-international-operation-against-malware-networks",
+"score": 11.29,
+"tags": "#даркнет #аресты #расследование",
+"kind": "rss",
+"tok": [
+"against",
+"datasets",
+"international",
+"malware",
+"million",
+"networks",
+"operation",
+"secured",
+"victim"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-02",
+"tip": "2026-12-03",
 "quiz": "2026-11-28",
 "term": "2026-11-24",
 "top_day": "2026-11-29"
