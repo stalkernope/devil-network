@@ -39,6 +39,7 @@
 "https://habr.com/ru/articles/1105240/?utm_campaign=1105240&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1109554/?utm_campaign=1109554&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1112924/?utm_campaign=1112924&utm_source=habrahabr&utm_medium=rss",
+"https://hackread.com/woolworths-database-breach-14m-customer-records/",
 "https://isc.sans.edu/diary/rss/33498",
 "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
 "https://securelist.com/auditteam-opsagent-forced-audit/122031/",
@@ -167,6 +168,7 @@
 "https://www.youtube.com/shorts/fQiZUwyzT1w",
 "https://www.youtube.com/shorts/fUpxDhC_I5k",
 "https://www.youtube.com/shorts/iJU6csQs_no",
+"https://www.youtube.com/shorts/k9Tf0Hq8Viw",
 "https://www.youtube.com/shorts/n8V1TlUGGc4",
 "https://www.youtube.com/shorts/oslcU6TyxxU",
 "https://www.youtube.com/shorts/qh8Z6maFt4c",
@@ -289,10 +291,11 @@
 "tg:true_secator/8859",
 "tg:true_secator/8863",
 "tg:true_secator/8865",
-"tg:true_secator/8877"
+"tg:true_secator/8877",
+"tg:true_secator/8881"
 ],
-"last_post": "2026-12-04T07:47:10.886539+00:00",
-"n": 281,
+"last_post": "2026-12-04T16:43:25.208270+00:00",
+"n": 284,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -308,64 +311,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-26T12:03:37.465965+00:00",
-"title": "Builders & Breakers | Securing AI Agents: Prompt Injection & Sandboxing with Donato Capitella",
-"link": "https://www.youtube.com/watch?v=GASiu5gnv0k",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"agents",
-"breakers",
-"builders",
-"capitella",
-"donato",
-"injection",
-"prompt",
-"sandboxing",
-"securing",
-"with"
-],
-"cve": []
-},
-{
-"t": "2026-11-26T12:03:41.568021+00:00",
-"title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-"link": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-"score": 10.66,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"ai-assisted",
-"attacks",
-"exploited",
-"micollab",
-"mitel",
-"suspected",
-"zero-days"
-],
-"cve": []
-},
-{
-"t": "2026-11-26T12:03:45.808023+00:00",
-"title": "Black Friday, red flags: too-good-to-be-true deals hiding real threats",
-"link": "https://securelist.com/black-friday-threat-report-2026/122061/",
-"score": 7.81,
-"tags": "#вирусы #исследования",
-"kind": "rss",
-"tok": [
-"black",
-"deals",
-"flags",
-"friday",
-"hiding",
-"real",
-"threats",
-"too-good-to-be-true"
-],
-"cve": []
-},
 {
 "t": "2026-11-26T21:35:52.557924+00:00",
 "title": "Telegram gifts are the only NFTs still alive. 📈 They are up 2.5x since issuance 1–2 years…",
@@ -1453,12 +1398,77 @@
 "server"
 ],
 "cve": []
+},
+{
+"t": "2026-12-04T16:43:17.521766+00:00",
+"title": "Woolworths Confirms Breach of Database With 14 Million Customer Records",
+"link": "https://hackread.com/woolworths-database-breach-14m-customer-records/",
+"score": 10.2,
+"tags": "#даркнет #утечки",
+"kind": "rss",
+"tok": [
+"breach",
+"confirms",
+"customer",
+"database",
+"million",
+"records",
+"with",
+"woolworths"
+],
+"cve": []
+},
+{
+"t": "2026-12-04T16:43:21.243047+00:00",
+"title": "Три Zero-Click атаки под общим названием ReLeak обходят защиту от внедрения подсказок в…",
+"link": "https://t.me/true_secator/8881",
+"score": 6.1,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"copilot",
+"microsoft",
+"releak",
+"zero-click",
+"атаки",
+"внедрения",
+"внутренних",
+"защиту",
+"извлекать",
+"информацию",
+"како",
+"конфиденциальную",
+"названием",
+"обходят",
+"общим",
+"писем",
+"подсказок",
+"позволяют",
+"электронных"
+],
+"cve": []
+},
+{
+"t": "2026-12-04T16:43:25.208208+00:00",
+"title": "Blind Ranking Numbers (Sophie Maclean)",
+"link": "https://www.youtube.com/shorts/k9Tf0Hq8Viw",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"blind",
+"maclean",
+"numbers",
+"ranking",
+"sophie"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-04",
 "quiz": "2026-11-28",
-"term": "2026-11-24",
+"term": "2026-12-04",
 "top_day": "2026-11-29"
 }
 }
