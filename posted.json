@@ -75,10 +75,12 @@
 "https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/",
 "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
 "https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges/",
+"https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
 "https://www.bleepingcomputer.com/news/security/critical-xen-orchestra-auth-bypass-flaw-exploited-to-hijack-vm-servers/",
 "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
 "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
 "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft/",
+"https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
 "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
 "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
 "https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/",
@@ -292,10 +294,12 @@
 "tg:true_secator/8863",
 "tg:true_secator/8865",
 "tg:true_secator/8877",
-"tg:true_secator/8881"
+"tg:true_secator/8881",
+"tg:true_secator/8882",
+"tg:true_secator/8883"
 ],
-"last_post": "2026-12-04T16:43:25.208270+00:00",
-"n": 284,
+"last_post": "2026-12-04T23:34:16.046331+00:00",
+"n": 287,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -311,76 +315,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-26T21:35:52.557924+00:00",
-"title": "Telegram gifts are the only NFTs still alive. 📈 They are up 2.5x since issuance 1–2 years…",
-"link": "https://t.me/durov/574",
-"score": 7.88,
-"tags": "#telegram #Дуров",
-"kind": "tg",
-"tok": [
-"alive",
-"crypto",
-"despite",
-"gift",
-"gifts",
-"issuance",
-"moved",
-"nfts",
-"offers",
-"on-chain",
-"only",
-"sales",
-"since",
-"still",
-"telegram",
-"they",
-"this",
-"trading",
-"week",
-"winter",
-"years"
-],
-"cve": []
-},
-{
-"t": "2026-11-26T21:35:57.846022+00:00",
-"title": "Этот объект бросает вызов здравому смыслу",
-"link": "https://www.youtube.com/watch?v=ViT2FOEr6EI",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"common",
-"defies",
-"numberphile",
-"object",
-"sense",
-"this"
-],
-"cve": []
-},
-{
-"t": "2026-11-26T21:36:02.597871+00:00",
-"title": "Критическая ошибка Juniper Session Smart Conductor, использованная в атаках",
-"link": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-"score": 9.69,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"attacks",
-"conductor",
-"critical",
-"exploited",
-"flaw",
-"juniper",
-"session",
-"smart"
-],
-"cve": [
-"cve-2026-103406"
-]
-},
 {
 "t": "2026-11-27T03:48:50.087433+00:00",
 "title": "Невидимый U+2062, Account Frozen после предупреждения и бот под CoinW: разбираем Telegram-скам по result.json",
@@ -1461,6 +1395,70 @@
 "numbers",
 "ranking",
 "sophie"
+],
+"cve": []
+},
+{
+"t": "2026-12-04T23:34:07.300272+00:00",
+"title": "Веб-сайт G.SKILL взломан с целью распространения вредоносного ПО при загрузке программного обеспечения",
+"link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+"score": 10.65,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"distribute",
+"downloads",
+"hacked",
+"malware",
+"skill",
+"software",
+"website"
+],
+"cve": []
+},
+{
+"t": "2026-12-04T23:34:12.181254+00:00",
+"title": "Критическая уязвимость JetBrains TeamCity использована для взлома агентов сборки",
+"link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+"score": 9.86,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"agents",
+"build",
+"critical",
+"exploited",
+"flaw",
+"hijack",
+"jetbrains",
+"teamcity"
+],
+"cve": [
+"cve-2026-136858"
+]
+},
+{
+"t": "2026-12-04T23:34:16.046249+00:00",
+"title": "АНБ США призывает федеральные ведомства и их подрядчиков начинать немедленно переходить…",
+"link": "https://t.me/true_secator/8882",
+"score": 3.66,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"алгоритмов",
+"ведомства",
+"использование",
+"криптографии",
+"криптографических",
+"начинать",
+"немедленно",
+"переходить",
+"подрядчиков",
+"постквантовой",
+"призывает",
+"противосто",
+"разработанных",
+"федеральные"
 ],
 "cve": []
 }
