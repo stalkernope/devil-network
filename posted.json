@@ -140,6 +140,7 @@
 "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
 "https://www.securityweek.com/exploited-outlook-zero-day-among-1094-flaws-patched-by-microsoft/",
 "https://www.securityweek.com/fbi-says-us-seized-1-2-billion-worth-of-cryptocurrency-stolen-from-binance/",
+"https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
 "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
 "https://www.securityweek.com/in-other-news-trezor-implant-llmjacking-bills-hit-1m-sap-flaws-weaponized-within-days/",
 "https://www.securityweek.com/is-ai-making-us-worse-at-cybersecurity/",
@@ -157,6 +158,7 @@
 "https://www.youtube.com/shorts/4Wut2JZgJ8E",
 "https://www.youtube.com/shorts/5USn1bdtvJU",
 "https://www.youtube.com/shorts/9FVcrVMnZNw",
+"https://www.youtube.com/shorts/A2AIKTxvdU4",
 "https://www.youtube.com/shorts/F4duxQ4mMrg",
 "https://www.youtube.com/shorts/M7RDtnWsV4U",
 "https://www.youtube.com/shorts/PSDdF_Naz_M",
@@ -286,10 +288,11 @@
 "tg:true_secator/8858",
 "tg:true_secator/8859",
 "tg:true_secator/8863",
-"tg:true_secator/8865"
+"tg:true_secator/8865",
+"tg:true_secator/8877"
 ],
-"last_post": "2026-12-03T11:59:09.582847+00:00",
-"n": 278,
+"last_post": "2026-12-04T07:47:10.886539+00:00",
+"n": 281,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -305,141 +308,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-25T20:04:54.593987+00:00",
-"title": "1Password breach leaked customer names and emails, but not passwords",
-"link": "https://www.theverge.com/tech/1042409/1password-data-breach-leak",
-"score": 10.58,
-"tags": "#IT #гаджеты",
-"kind": "rss",
-"tok": [
-"1password",
-"breach",
-"customer",
-"emails",
-"leaked",
-"names",
-"passwords"
-],
-"cve": []
-},
-{
-"t": "2026-11-25T20:04:58.228555+00:00",
-"title": "Someone offered me $1M for the @liar username on Telegram. I want to believe the money is…",
-"link": "https://t.me/durov/573",
-"score": 7.25,
-"tags": "#telegram #Дуров",
-"kind": "tg",
-"tok": [
-"believe",
-"hard",
-"known",
-"liar",
-"money",
-"offered",
-"real",
-"someone",
-"telegram",
-"trust",
-"username",
-"want",
-"wants"
-],
-"cve": []
-},
-{
-"t": "2026-11-25T20:05:01.808359+00:00",
-"title": "Самый Глупый Страховой Обман в Истории #shorts",
-"link": "https://www.youtube.com/shorts/fQiZUwyzT1w",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"shorts",
-"глупый",
-"истории",
-"обман",
-"самый",
-"страховой"
-],
-"cve": []
-},
-{
-"t": "2026-11-26T02:52:13.359266+00:00",
-"title": "1Password customer data stolen after employee GitHub account breach",
-"link": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
-"score": 11.91,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"1password",
-"account",
-"after",
-"breach",
-"customer",
-"data",
-"employee",
-"github",
-"stolen"
-],
-"cve": []
-},
-{
-"t": "2026-11-26T02:52:17.555394+00:00",
-"title": "Two exposed databases held over 3.5 billion records",
-"link": "https://www.malwarebytes.com/blog/data-breaches/2026/11/two-exposed-databases-held-over-3-5-billion-records",
-"score": 9.22,
-"tags": "#мошенничество #фишинг",
-"kind": "rss",
-"tok": [
-"billion",
-"databases",
-"exposed",
-"held",
-"over",
-"records"
-],
-"cve": []
-},
-{
-"t": "2026-11-26T02:52:21.358312+00:00",
-"title": "Злоумышленники использовали многочисленные уязвимости для взлома двух десятков серверов…",
-"link": "https://t.me/true_secator/8847",
-"score": 7.39,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"check",
-"point",
-"security",
-"активность",
-"взлома",
-"двух",
-"десятков",
-"злоумышленники",
-"использовали",
-"кампании",
-"многочисленные",
-"направленной",
-"организации",
-"продолжающейся",
-"рамках",
-"серверов",
-"управления",
-"уязвимости"
-],
-"cve": [
-"cve-2026-61500",
-"cve-2026-16232",
-"cve-2025-5777",
-"cve-2024-21893",
-"cve-2026-41089",
-"cve-2026-16232",
-"cve-2026-98432",
-"cve-2026-16232",
-"cve-2026-16232"
-]
-},
 {
 "t": "2026-11-26T12:03:37.465965+00:00",
 "title": "Builders & Breakers | Securing AI Agents: Prompt Injection & Sandboxing with Donato Capitella",
@@ -1516,10 +1384,79 @@
 "victim"
 ],
 "cve": []
+},
+{
+"t": "2026-12-04T07:47:02.484425+00:00",
+"title": "Исследователи Лаборатории Касперского продолжают отслеживать ландшафт угроз, связанных с…",
+"link": "https://t.me/true_secator/8877",
+"score": 4.4,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"2026",
+"года",
+"исследователи",
+"касперского",
+"квартал",
+"лаборатории",
+"ландшафт",
+"наблюдений",
+"новом",
+"отслеживать",
+"отчете",
+"представив",
+"продолжают",
+"результаты",
+"связанных",
+"третьем",
+"угроз",
+"уязвимостями",
+"эксплойтами"
+],
+"cve": [
+"cve-2026-0257",
+"cve-2026-15409"
+]
+},
+{
+"t": "2026-12-04T07:47:06.580688+00:00",
+"title": "Blind Ranking Numbers (James Maynard) - Numberphile",
+"link": "https://www.youtube.com/shorts/A2AIKTxvdU4",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"blind",
+"james",
+"maynard",
+"numberphile",
+"numbers",
+"ranking"
+],
+"cve": []
+},
+{
+"t": "2026-12-04T07:47:10.886402+00:00",
+"title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+"link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+"score": 11.25,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"amid",
+"attempt",
+"confirms",
+"extortion",
+"foxconn",
+"hack",
+"million",
+"server"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-03",
+"tip": "2026-12-04",
 "quiz": "2026-11-28",
 "term": "2026-11-24",
 "top_day": "2026-11-29"
