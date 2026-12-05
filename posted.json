@@ -25,6 +25,7 @@
 "https://databreaches.net/2026/11/20/ransomware-what-we-know-about-the-arrests-of-chaos-affiliates/",
 "https://databreaches.net/2026/11/21/fbi-hacked-again-criminal-information-database-targeted/",
 "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/",
+"https://databreaches.net/2026/12/04/za-regulator-orders-sassa-to-destroy-7-15-million-records/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -39,6 +40,7 @@
 "https://habr.com/ru/articles/1105240/?utm_campaign=1105240&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1109554/?utm_campaign=1109554&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1112924/?utm_campaign=1112924&utm_source=habrahabr&utm_medium=rss",
+"https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
 "https://hackread.com/woolworths-database-breach-14m-customer-records/",
 "https://isc.sans.edu/diary/rss/33498",
 "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
@@ -163,6 +165,7 @@
 "https://www.youtube.com/shorts/9FVcrVMnZNw",
 "https://www.youtube.com/shorts/A2AIKTxvdU4",
 "https://www.youtube.com/shorts/F4duxQ4mMrg",
+"https://www.youtube.com/shorts/GX-jicl6zig",
 "https://www.youtube.com/shorts/M7RDtnWsV4U",
 "https://www.youtube.com/shorts/PSDdF_Naz_M",
 "https://www.youtube.com/shorts/WHOxCLffxP8",
@@ -298,8 +301,8 @@
 "tg:true_secator/8882",
 "tg:true_secator/8883"
 ],
-"last_post": "2026-12-04T23:34:16.046331+00:00",
-"n": 287,
+"last_post": "2026-12-05T04:45:08.202793+00:00",
+"n": 290,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -315,73 +318,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-27T03:48:50.087433+00:00",
-"title": "Невидимый U+2062, Account Frozen после предупреждения и бот под CoinW: разбираем Telegram-скам по result.json",
-"link": "https://habr.com/ru/articles/1112924/?utm_campaign=1112924&utm_source=habrahabr&utm_medium=rss",
-"score": 7.69,
-"tags": "#ИБ",
-"kind": "rss",
-"tok": [
-"2062",
-"account",
-"coinw",
-"frozen",
-"json",
-"result",
-"telegram-скам",
-"невидимый",
-"после",
-"предупреждения",
-"разбираем"
-],
-"cve": []
-},
-{
-"t": "2026-11-27T03:48:53.458887+00:00",
-"title": "Как оказалось, рекламируемая операторами стилера Remus «уязвимость нулевого дня» для…",
-"link": "https://t.me/true_secator/8854",
-"score": 5.47,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"chrome",
-"gmail",
-"google",
-"remus",
-"sheets",
-"возобновить",
-"вредоносное",
-"замаскированное",
-"может",
-"нулевого",
-"оказалось",
-"операторами",
-"расширение",
-"рекламируемая",
-"стилера",
-"уязвимость"
-],
-"cve": []
-},
-{
-"t": "2026-11-27T03:48:58.645728+00:00",
-"title": "Эта игра Doom удаляет настоящие модули Kubernetes",
-"link": "https://www.youtube.com/watch?v=AdeIrffwzCY",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"deletes",
-"doom",
-"game",
-"kubernetes",
-"pods",
-"real",
-"this"
-],
-"cve": []
-},
 {
 "t": "2026-11-27T13:36:57.136142+00:00",
 "title": "Другие новости: Кибератаки на танкеры, Квантовый закон ЕС, Новые возможности VirusTotal",
@@ -1459,6 +1395,54 @@
 "противосто",
 "разработанных",
 "федеральные"
+],
+"cve": []
+},
+{
+"t": "2026-12-05T04:44:59.604884+00:00",
+"title": "Minecraft VM Interface",
+"link": "https://www.youtube.com/shorts/GX-jicl6zig",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"interface",
+"minecraft"
+],
+"cve": []
+},
+{
+"t": "2026-12-05T04:45:03.923540+00:00",
+"title": "Bronx Man Arrested in $6 Million Fake Coinbase Support Scam",
+"link": "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
+"score": 12.1,
+"tags": "#даркнет #утечки",
+"kind": "rss",
+"tok": [
+"arrested",
+"bronx",
+"coinbase",
+"fake",
+"million",
+"scam",
+"support"
+],
+"cve": []
+},
+{
+"t": "2026-12-05T04:45:08.202726+00:00",
+"title": "ZA: Regulator Orders SASSA to Destroy 7.15 Million Records",
+"link": "https://databreaches.net/2026/12/04/za-regulator-orders-sassa-to-destroy-7-15-million-records/",
+"score": 10.45,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"destroy",
+"million",
+"orders",
+"records",
+"regulator",
+"sassa"
 ],
 "cve": []
 }
