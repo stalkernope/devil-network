@@ -27,6 +27,7 @@
 "https://databreaches.net/2026/11/21/fbi-hacked-again-criminal-information-database-targeted/",
 "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/",
 "https://databreaches.net/2026/12/04/za-regulator-orders-sassa-to-destroy-7-15-million-records/",
+"https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -117,6 +118,7 @@
 "https://www.coindesk.com/policy/2026/11/12/north-korea-s-binance-hack-faces-u-s-crackdown-as-doj-targets-usd1-2-billion-in-stolen-crypto",
 "https://www.coindesk.com/tech/2026/11/16/lighter-suspends-all-withdrawals-after-usd10-4-million-crypto-exploit",
 "https://www.coindesk.com/tech/2026/11/22/bitcoin-s-quantum-security-challenge-extends-to-bridges-custodians-and-millions-of-coins",
+"https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
 "https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai",
 "https://www.darkreading.com/vulnerabilities-threats/november-patch-tuesday-cornucopia-cves",
 "https://www.europol.europa.eu/media-press/newsroom/news/27-arrests-and-248-potential-victims-identified-in-action-week-against-labour-exploitation",
@@ -205,6 +207,7 @@
 "https://www.youtube.com/watch?v=cN4Uez-PZmM",
 "https://www.youtube.com/watch?v=c_ioEqX7NFE",
 "https://www.youtube.com/watch?v=exEBYWtSkM0",
+"https://www.youtube.com/watch?v=jpKo5huNNxY",
 "https://www.youtube.com/watch?v=kx94I2FuOUk",
 "https://www.youtube.com/watch?v=li_MPYRKcK4",
 "https://www.youtube.com/watch?v=p2AAz24AzU4",
@@ -304,8 +307,8 @@
 "tg:true_secator/8882",
 "tg:true_secator/8883"
 ],
-"last_post": "2026-12-05T13:52:22.869406+00:00",
-"n": 293,
+"last_post": "2026-12-05T21:49:18.169073+00:00",
+"n": 296,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1447,6 +1450,59 @@
 "cve": [
 "cve-2026-80325"
 ]
+},
+{
+"t": "2026-12-05T21:48:59.376742+00:00",
+"title": "Утечка данных бухгалтерского органа Гонконга раскрыла записи 110 000 человек",
+"link": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
+"score": 12.16,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"accounting",
+"body",
+"breach",
+"data",
+"exposes",
+"hong",
+"kong",
+"people",
+"records"
+],
+"cve": []
+},
+{
+"t": "2026-12-05T21:49:04.279720+00:00",
+"title": "Миллионы ПЛК подвергаются риску из-за 40 новых ошибок CODESYS",
+"link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+"score": 8.62,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"bugs",
+"codesys",
+"from",
+"millions",
+"plcs",
+"risk"
+],
+"cve": []
+},
+{
+"t": "2026-12-05T21:49:18.169003+00:00",
+"title": "Вы проводите испытания своих хакботов под давлением/стендовыми испытаниями?",
+"link": "https://www.youtube.com/watch?v=jpKo5huNNxY",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"bench",
+"hackbots",
+"pressure",
+"test",
+"your"
+],
+"cve": []
 }
 ],
 "rubrics": {
