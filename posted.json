@@ -4,6 +4,7 @@
 "CVE-2026-123039",
 "CVE-2026-132224",
 "CVE-2026-19868",
+"CVE-2026-80325",
 "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
 "https://cointelegraph.com/magazine/binances-65b-freeze-order-hong-kong-suspicious-of-hype-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/markets/bitcoin-etfs-13b-biggest-weekly-outflow-late-june?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -213,6 +214,7 @@
 "https://www.youtube.com/watch?v=sMZMpsHeFKc",
 "https://www.youtube.com/watch?v=smdOz8LQNC0",
 "https://www.youtube.com/watch?v=tEfNgifejKc",
+"https://www.youtube.com/watch?v=tWIv2mgeLxw",
 "https://www.youtube.com/watch?v=vCAD3W43lIk",
 "https://www.youtube.com/watch?v=w2A52-dhO9E",
 "https://www.youtube.com/watch?v=x-fBu4FlP2Y",
@@ -297,12 +299,13 @@
 "tg:true_secator/8863",
 "tg:true_secator/8865",
 "tg:true_secator/8877",
+"tg:true_secator/8880",
 "tg:true_secator/8881",
 "tg:true_secator/8882",
 "tg:true_secator/8883"
 ],
-"last_post": "2026-12-05T04:45:08.202793+00:00",
-"n": 290,
+"last_post": "2026-12-05T13:52:22.869406+00:00",
+"n": 293,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -318,73 +321,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-27T13:36:57.136142+00:00",
-"title": "Другие новости: Кибератаки на танкеры, Квантовый закон ЕС, Новые возможности VirusTotal",
-"link": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-"score": 12.2,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"capabilities",
-"cyberattacks",
-"news",
-"other",
-"quantum",
-"tanker",
-"virustotal"
-],
-"cve": []
-},
-{
-"t": "2026-11-27T13:37:02.023617+00:00",
-"title": "Drupal предупреждает об уязвимости захвата нового сайта, используемой в атаках",
-"link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-"score": 12.01,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"attacks",
-"drupal",
-"exploited",
-"flaw",
-"site",
-"takeover",
-"warns"
-],
-"cve": []
-},
-{
-"t": "2026-11-27T13:37:05.972726+00:00",
-"title": "Злоумышленник взломал Hex.pm , наиболее широко используемый менеджер пакетов для языков…",
-"link": "https://t.me/true_secator/8855",
-"score": 10.23,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"0-day",
-"elixir",
-"erlang",
-"бэкэнда",
-"взломал",
-"воспользовавшись",
-"захвата",
-"злоумышленник",
-"используемый",
-"контроля",
-"менеджер",
-"наиболее",
-"пакетов",
-"программирования",
-"серверами",
-"шестью",
-"широко",
-"языков"
-],
-"cve": [
-"cve-2026-129514"
-]
-},
 {
 "t": "2026-11-27T22:21:41.560790+00:00",
 "title": "Взлом кода Клода выявил гораздо большую проблему | Угроза провода",
@@ -1445,11 +1381,77 @@
 "sassa"
 ],
 "cve": []
+},
+{
+"t": "2026-12-05T13:52:12.897749+00:00",
+"title": "Вот парадокс: BreachForums взломан Breached . В подпольной экосистеме разгорелся…",
+"link": "https://t.me/true_secator/8880",
+"score": 10.07,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"breached",
+"breachforums",
+"администраторы",
+"взломали",
+"взломан",
+"данные",
+"конкурентов",
+"нешуточный",
+"парадокс",
+"подпольной",
+"после",
+"разгорелся",
+"своих",
+"скандал",
+"слили",
+"того",
+"форума",
+"хакерского",
+"экосистеме"
+],
+"cve": []
+},
+{
+"t": "2026-12-05T13:52:17.456226+00:00",
+"title": "Эй, прошло много времени.",
+"link": "https://www.youtube.com/watch?v=tWIv2mgeLxw",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"been",
+"while"
+],
+"cve": []
+},
+{
+"t": "2026-12-05T13:52:22.869326+00:00",
+"title": "CVE-2026-80325: Ping Identity PingIDM — Ping Identity PingIDM Неверное назначение разрешений для уязвимости критического ресурса",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+"score": 8.81,
+"tags": "#уязвимости #CVE",
+"kind": "kev",
+"tok": [
+"assignment",
+"critical",
+"cve-2026-80325",
+"identity",
+"incorrect",
+"permission",
+"ping",
+"pingidm",
+"resource",
+"vulnerability"
+],
+"cve": [
+"cve-2026-80325"
+]
 }
 ],
 "rubrics": {
 "tip": "2026-12-04",
-"quiz": "2026-11-28",
+"quiz": "2026-12-05",
 "term": "2026-12-04",
 "top_day": "2026-11-29"
 }
