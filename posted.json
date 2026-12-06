@@ -28,6 +28,7 @@
 "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/",
 "https://databreaches.net/2026/12/04/za-regulator-orders-sassa-to-destroy-7-15-million-records/",
 "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
+"https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -130,6 +131,7 @@
 "https://www.europol.europa.eu/media-press/newsroom/news/european-and-ecuadorian-cooperation-leads-to-20-arrests-in-major-hit-against-drug-trafficking",
 "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-dismantle-cocaine-network-ecuador-to-europe",
 "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-follow-crypto-money-trail-behind-billion-euro-illegal-streaming-industry",
+"https://www.europol.europa.eu/media-press/newsroom/news/operation-opson-xv-dismantles-food-fraud-networks-seizing-eur-79-million-in-counterfeit-products",
 "https://www.europol.europa.eu/media-press/newsroom/news/ordering-violence-abroad-five-suspects-arrested-in-spain-morocco-and-france",
 "https://www.malwarebytes.com/blog/ai/2026/11/deepfake-elon-musk-nearly-costs-viewers-4-7-million-in-crypto",
 "https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack",
@@ -185,6 +187,7 @@
 "https://www.youtube.com/shorts/k9Tf0Hq8Viw",
 "https://www.youtube.com/shorts/n8V1TlUGGc4",
 "https://www.youtube.com/shorts/oslcU6TyxxU",
+"https://www.youtube.com/shorts/pqTjVXF_1jc",
 "https://www.youtube.com/shorts/qh8Z6maFt4c",
 "https://www.youtube.com/shorts/v9sfKhXDOn0",
 "https://www.youtube.com/shorts/yydGYEnRKzg",
@@ -313,8 +316,8 @@
 "tg:true_secator/8882",
 "tg:true_secator/8883"
 ],
-"last_post": "2026-12-06T11:58:23.804084+00:00",
-"n": 302,
+"last_post": "2026-12-06T20:20:45.876639+00:00",
+"n": 305,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -330,77 +333,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-28T13:01:50.886598+00:00",
-"title": "Срочно обновите iPhone. Владельцы смартфонов Apple массово теряют доступ к Telegram",
-"link": "https://www.securitylab.ru/news/584830.php",
-"score": 7.47,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"apple",
-"iphone",
-"telegram",
-"владельцы",
-"доступ",
-"массово",
-"обновите",
-"смартфонов",
-"срочно",
-"теряют"
-],
-"cve": []
-},
-{
-"t": "2026-11-28T13:01:54.322115+00:00",
-"title": "Критическая уязвимость 12 летней давности в сервере сетевой файловой системы ( NFS ) ядра…",
-"link": "https://t.me/true_secator/8856",
-"score": 6.24,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"cve-2026-99362",
-"linux",
-"root",
-"давности",
-"жаном",
-"жереми",
-"злоумышленникам",
-"критическая",
-"летней",
-"обнаруженная",
-"позволяет",
-"получить",
-"права",
-"сервере",
-"сетевой",
-"системы",
-"удаленным",
-"уязвимость",
-"файловой",
-"ядра"
-],
-"cve": [
-"cve-2026-99362",
-"cve-2026-99362"
-]
-},
-{
-"t": "2026-11-28T13:02:00.081948+00:00",
-"title": "Как они взломали гипотезу Римана? - Числофил",
-"link": "https://www.youtube.com/watch?v=PjGlt3y-Nco",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"crack",
-"hypothesis",
-"numberphile",
-"riemann",
-"they"
-],
-"cve": []
-},
 {
 "t": "2026-11-28T20:56:23.372893+00:00",
 "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
@@ -1492,12 +1424,66 @@
 "trail"
 ],
 "cve": []
+},
+{
+"t": "2026-12-06T20:20:35.358620+00:00",
+"title": "Операция OPSON XV ликвидирует сети мошенничества с продуктами питания, конфисковав контрафактную продукцию на сумму 79 миллионов евро",
+"link": "https://www.europol.europa.eu/media-press/newsroom/news/operation-opson-xv-dismantles-food-fraud-networks-seizing-eur-79-million-in-counterfeit-products",
+"score": 9.84,
+"tags": "#даркнет #аресты #расследование",
+"kind": "rss",
+"tok": [
+"counterfeit",
+"dismantles",
+"food",
+"fraud",
+"million",
+"networks",
+"operation",
+"opson",
+"products",
+"seizing"
+],
+"cve": []
+},
+{
+"t": "2026-12-06T20:20:39.850439+00:00",
+"title": "Кибербезопасность никогда не останавливается",
+"link": "https://www.youtube.com/shorts/pqTjVXF_1jc",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"cybersecurity",
+"never",
+"stops"
+],
+"cve": []
+},
+{
+"t": "2026-12-06T20:20:45.876572+00:00",
+"title": "Гонконг: Расследуется утечка данных баптистской больницы Гонконга",
+"link": "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
+"score": 7.52,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"baptist",
+"breaches",
+"data",
+"hong",
+"hospital",
+"investigation",
+"kong",
+"under"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-06",
 "quiz": "2026-12-05",
 "term": "2026-12-04",
-"top_day": "2026-11-29"
+"top_day": "2026-12-06"
 }
 }
