@@ -36,6 +36,7 @@
 "https://decrypt.co/383756/gta-6-leaker-dangles-pc-port-15-million-crypto-pump",
 "https://decrypt.co/383874/justice-department-moves-to-forfeit-1-1b-in-usdc-from-north-koreas-binance-hack",
 "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+"https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
 "https://habr.com/ru/articles/1104742/?utm_campaign=1104742&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1104926/?utm_campaign=1104926&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1105192/?utm_campaign=1105192&utm_source=habrahabr&utm_medium=rss",
@@ -128,6 +129,7 @@
 "https://www.europol.europa.eu/media-press/newsroom/news/almost-50-arrested-police-target-western-balkan-network-linked-to-killings",
 "https://www.europol.europa.eu/media-press/newsroom/news/european-and-ecuadorian-cooperation-leads-to-20-arrests-in-major-hit-against-drug-trafficking",
 "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-dismantle-cocaine-network-ecuador-to-europe",
+"https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-follow-crypto-money-trail-behind-billion-euro-illegal-streaming-industry",
 "https://www.europol.europa.eu/media-press/newsroom/news/ordering-violence-abroad-five-suspects-arrested-in-spain-morocco-and-france",
 "https://www.malwarebytes.com/blog/ai/2026/11/deepfake-elon-musk-nearly-costs-viewers-4-7-million-in-crypto",
 "https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack",
@@ -172,6 +174,7 @@
 "https://www.youtube.com/shorts/A2AIKTxvdU4",
 "https://www.youtube.com/shorts/F4duxQ4mMrg",
 "https://www.youtube.com/shorts/GX-jicl6zig",
+"https://www.youtube.com/shorts/J1DpMXlboWA",
 "https://www.youtube.com/shorts/M7RDtnWsV4U",
 "https://www.youtube.com/shorts/PSDdF_Naz_M",
 "https://www.youtube.com/shorts/WHOxCLffxP8",
@@ -310,8 +313,8 @@
 "tg:true_secator/8882",
 "tg:true_secator/8883"
 ],
-"last_post": "2026-12-06T03:04:25.786555+00:00",
-"n": 299,
+"last_post": "2026-12-06T11:58:23.804084+00:00",
+"n": 302,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -327,73 +330,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-28T04:08:11.696533+00:00",
-"title": "Приложение для Android с разрешением на использование камеры способно восстанавливать…",
-"link": "https://t.me/true_secator/8859",
-"score": 7.11,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"android",
-"воспроизводимые",
-"восстанавливать",
-"встроенный",
-"динамик",
-"доступа",
-"использование",
-"камеры",
-"микрофону",
-"оснащенны",
-"приложение",
-"разрешением",
-"речи",
-"способно",
-"телефона",
-"телефонах",
-"фрагменты",
-"через"
-],
-"cve": []
-},
-{
-"t": "2026-11-28T04:08:22.778930+00:00",
-"title": "A Critical Linux Bug Could Let Hackers Take Over Servers | Threat Wire",
-"link": "https://www.youtube.com/watch?v=E62rhbgOB60",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"could",
-"critical",
-"hackers",
-"linux",
-"over",
-"servers",
-"take",
-"threat",
-"wire"
-],
-"cve": []
-},
-{
-"t": "2026-11-28T04:08:27.648417+00:00",
-"title": "Intel faced a choice: Give Trump 10% or face the consequences",
-"link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-"score": 7.49,
-"tags": "#IT #технологии",
-"kind": "rss",
-"tok": [
-"choice",
-"consequences",
-"face",
-"faced",
-"give",
-"intel",
-"trump"
-],
-"cve": []
-},
 {
 "t": "2026-11-28T13:01:50.886598+00:00",
 "title": "Срочно обновите iPhone. Владельцы смартфонов Apple массово теряют доступ к Telegram",
@@ -1503,10 +1439,63 @@
 "withdrawals"
 ],
 "cve": []
+},
+{
+"t": "2026-12-06T11:58:14.232810+00:00",
+"title": "Minecraft встречает информационную безопасность",
+"link": "https://www.youtube.com/shorts/J1DpMXlboWA",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"infosec",
+"meets",
+"minecraft"
+],
+"cve": []
+},
+{
+"t": "2026-12-06T11:58:18.469841+00:00",
+"title": "Обнаруженные ИИ слабости криптографии не являются «непосредственной угрозой», говорят Anthropic и OpenAI",
+"link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+"score": 10.7,
+"tags": "#крипта #web3",
+"kind": "rss",
+"tok": [
+"ai-found",
+"anthropic",
+"cryptography",
+"immediate",
+"openai",
+"threat",
+"weaknesses"
+],
+"cve": []
+},
+{
+"t": "2026-12-06T11:58:23.803973+00:00",
+"title": "Правоохранительные органы проследили за криптовалютной индустрией незаконного потокового вещания стоимостью в миллиарды евро",
+"link": "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-follow-crypto-money-trail-behind-billion-euro-illegal-streaming-industry",
+"score": 9.74,
+"tags": "#даркнет #аресты #расследование",
+"kind": "rss",
+"tok": [
+"behind",
+"billion-euro",
+"crypto",
+"enforcement",
+"follow",
+"illegal",
+"industry",
+"money",
+"streaming",
+"trail"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-04",
+"tip": "2026-12-06",
 "quiz": "2026-12-05",
 "term": "2026-12-04",
 "top_day": "2026-11-29"
