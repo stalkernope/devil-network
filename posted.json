@@ -90,6 +90,7 @@
 "https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/",
 "https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million/",
 "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
+"https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
 "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
 "https://www.bleepingcomputer.com/news/security/new-windows-signdrop-zero-day-gives-hackers-system-privileges/",
 "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-infects-major-brands-sites-with-malware/",
@@ -109,6 +110,7 @@
 "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
 "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
 "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+"https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
 "https://www.coindesk.com/coindesk-indices/2026/11/18/crypto-long-and-short-crypto-exchanges-shouldn-t-double-as-the-vault",
 "https://www.coindesk.com/markets/2026/11/05/bitcoin-crypto-stocks-caught-in-ai-trade-meltdown-but-wintermute-trader-sees-glass-half-full",
 "https://www.coindesk.com/markets/2026/11/09/spacex-proposes-a-usd24-billion-texas-supercomputer-worth-17-times-its-bitcoin-pile",
@@ -125,6 +127,7 @@
 "https://www.europol.europa.eu/media-press/newsroom/news/64-million-victim-datasets-secured-in-international-operation-against-malware-networks",
 "https://www.europol.europa.eu/media-press/newsroom/news/almost-50-arrested-police-target-western-balkan-network-linked-to-killings",
 "https://www.europol.europa.eu/media-press/newsroom/news/european-and-ecuadorian-cooperation-leads-to-20-arrests-in-major-hit-against-drug-trafficking",
+"https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-dismantle-cocaine-network-ecuador-to-europe",
 "https://www.europol.europa.eu/media-press/newsroom/news/ordering-violence-abroad-five-suspects-arrested-in-spain-morocco-and-france",
 "https://www.malwarebytes.com/blog/ai/2026/11/deepfake-elon-musk-nearly-costs-viewers-4-7-million-in-crypto",
 "https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack",
@@ -307,8 +310,8 @@
 "tg:true_secator/8882",
 "tg:true_secator/8883"
 ],
-"last_post": "2026-12-05T21:49:18.169073+00:00",
-"n": 296,
+"last_post": "2026-12-06T03:04:25.786555+00:00",
+"n": 299,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -324,65 +327,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-27T22:21:41.560790+00:00",
-"title": "Взлом кода Клода выявил гораздо большую проблему | Угроза провода",
-"link": "https://www.youtube.com/watch?v=x-fBu4FlP2Y",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"bigger",
-"claude",
-"code",
-"exposes",
-"hack",
-"much",
-"problem",
-"threat",
-"wire"
-],
-"cve": []
-},
-{
-"t": "2026-11-27T22:21:46.396907+00:00",
-"title": "Сайты Drupal подвергаются взлому, а следующая уязвимость уже находится под атакой",
-"link": "https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack",
-"score": 8.62,
-"tags": "#мошенничество #фишинг",
-"kind": "rss",
-"tok": [
-"already",
-"attack",
-"being",
-"drupal",
-"flaw",
-"follow-up",
-"hijacked",
-"sites",
-"under"
-],
-"cve": []
-},
-{
-"t": "2026-11-27T22:21:49.833663+00:00",
-"title": "Telegram забил тревогу. Владельцев iPhone призывают срочно обновить iOS",
-"link": "https://www.securitylab.ru/news/584823.php",
-"score": 8.51,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"iphone",
-"telegram",
-"владельцев",
-"забил",
-"обновить",
-"призывают",
-"срочно",
-"тревогу"
-],
-"cve": []
-},
 {
 "t": "2026-11-28T04:08:11.696533+00:00",
 "title": "Приложение для Android с разрешением на использование камеры способно восстанавливать…",
@@ -1501,6 +1445,62 @@
 "pressure",
 "test",
 "your"
+],
+"cve": []
+},
+{
+"t": "2026-12-06T03:04:16.231955+00:00",
+"title": "Mixpanel сообщает о новом нарушении безопасности, затрагивающем клиентов",
+"link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+"score": 8.97,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"breach",
+"customers",
+"discloses",
+"impacting",
+"mixpanel",
+"security"
+],
+"cve": []
+},
+{
+"t": "2026-12-06T03:04:22.017047+00:00",
+"title": "Правоохранительные органы ликвидировали кокаиновую сеть из Эквадора в Европу",
+"link": "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-dismantle-cocaine-network-ecuador-to-europe",
+"score": 7.15,
+"tags": "#даркнет #аресты #расследование",
+"kind": "rss",
+"tok": [
+"cocaine",
+"dismantle",
+"ecuador",
+"enforcement",
+"europe",
+"from",
+"network"
+],
+"cve": []
+},
+{
+"t": "2026-12-06T03:04:25.786491+00:00",
+"title": "Иран ограничивает снятие средств с банковских счетов на 8 криптовалютных биржах, поскольку риал ослабевает по отношению к доллару",
+"link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+"score": 7.08,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"against",
+"bank",
+"crypto",
+"dollar",
+"exchanges",
+"iran",
+"restricts",
+"rial",
+"weakens",
+"withdrawals"
 ],
 "cve": []
 }
