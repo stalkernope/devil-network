@@ -67,6 +67,7 @@
 "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
 "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
 "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
+"https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
 "https://therecord.media/city-of-osaka-japan-email-data-breach",
 "https://therecord.media/queens-library-ransomware-causes-disruptions",
 "https://therecord.media/stolen-binance-crypto-recovered-doj-facestealer-disrupted",
@@ -78,6 +79,7 @@
 "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
 "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/",
 "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
+"https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
 "https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/",
 "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
 "https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges/",
@@ -271,6 +273,7 @@
 "tg:tginfo/4461",
 "tg:tginfo/4462",
 "tg:tginfo/4463",
+"tg:tginfo/4465",
 "tg:true_secator/8779",
 "tg:true_secator/8782",
 "tg:true_secator/8784",
@@ -319,8 +322,8 @@
 "tg:true_secator/8882",
 "tg:true_secator/8883"
 ],
-"last_post": "2026-12-07T01:59:55.622580+00:00",
-"n": 308,
+"last_post": "2026-12-07T11:23:19.568219+00:00",
+"n": 311,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -336,67 +339,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-29T10:08:40.021710+00:00",
-"title": "Обновите iOS до 27.2.1, пока вас не взломали — это серьёзно Telegram рассылает владельцам…",
-"link": "https://t.me/tginfo/4463",
-"score": 9.45,
-"tags": "#telegram #новости",
-"kind": "tg",
-"tok": [
-"iphone",
-"telegram",
-"взломали",
-"владельцам",
-"обновите",
-"обновить",
-"пока",
-"получают",
-"пользователи",
-"предупреждения",
-"призывом",
-"рассылает",
-"серьёзно",
-"сообщения",
-"устройств",
-"числе"
-],
-"cve": []
-},
-{
-"t": "2026-11-29T10:08:43.609345+00:00",
-"title": "Самое Глупое Ограбление в Истории #shorts",
-"link": "https://www.youtube.com/shorts/fUpxDhC_I5k",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"shorts",
-"глупое",
-"истории",
-"ограбление",
-"самое"
-],
-"cve": []
-},
-{
-"t": "2026-11-29T10:08:48.713855+00:00",
-"title": "🏴‍☠️ Вымогатель Vexy только что опубликовал новую жертву: Неизвестно – Германия",
-"link": "https://www.ransomware.live/id/VW5rbm93biAtIEdlcm1hbnlAVmV4eSBSYW5zb213YXJl",
-"score": 7.62,
-"tags": "#ransomware #даркнет",
-"kind": "rss",
-"tok": [
-"germany",
-"just",
-"published",
-"ransomware",
-"unknown",
-"vexy",
-"victim"
-],
-"cve": []
-},
 {
 "t": "2026-11-29T18:43:04.320853+00:00",
 "title": "Webz.io запускает API даркнета самообслуживания с бесплатными ежемесячными кредитами",
@@ -1409,10 +1351,84 @@
 "numberphile"
 ],
 "cve": []
+},
+{
+"t": "2026-12-07T11:23:11.290381+00:00",
+"title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+"link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+"score": 12.13,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"actively",
+"azure",
+"cisa",
+"exploited",
+"microsoft",
+"vulnerability",
+"warns"
+],
+"cve": [
+"cve-2026-139934"
+]
+},
+{
+"t": "2026-12-07T11:23:15.781070+00:00",
+"title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+"link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+"score": 11.56,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"active",
+"attack",
+"available",
+"cve-2026-145693",
+"exchange",
+"microsoft",
+"patch",
+"under",
+"with",
+"zero-day"
+],
+"cve": [
+"cve-2026-145693",
+"cve-2026-145693"
+]
+},
+{
+"t": "2026-12-07T11:23:19.568142+00:00",
+"title": "Новый способ связи с администрацией Telegram На сайте Telegram появилась новая страница…",
+"link": "https://t.me/tginfo/4465",
+"score": 7.65,
+"tags": "#telegram #новости",
+"kind": "tg",
+"tok": [
+"https",
+"telegram",
+"администрацией",
+"аккаунтам",
+"аккаунты",
+"были",
+"доступ",
+"которые",
+"новая",
+"новый",
+"пользователей",
+"потеряли",
+"появилась",
+"сайте",
+"своим",
+"связи",
+"скомпрометированы",
+"способ",
+"страница"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-06",
+"tip": "2026-12-07",
 "quiz": "2026-12-05",
 "term": "2026-12-04",
 "top_day": "2026-12-06"
