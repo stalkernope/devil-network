@@ -90,6 +90,7 @@
 "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
 "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
 "https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/",
+"https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
 "https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million/",
 "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
 "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
@@ -125,6 +126,7 @@
 "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
 "https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai",
 "https://www.darkreading.com/vulnerabilities-threats/november-patch-tuesday-cornucopia-cves",
+"https://www.europol.europa.eu/media-press/newsroom/news/19-arrested-in-eur-153-million-fuel-fraud-crackdown",
 "https://www.europol.europa.eu/media-press/newsroom/news/27-arrests-and-248-potential-victims-identified-in-action-week-against-labour-exploitation",
 "https://www.europol.europa.eu/media-press/newsroom/news/64-million-victim-datasets-secured-in-international-operation-against-malware-networks",
 "https://www.europol.europa.eu/media-press/newsroom/news/almost-50-arrested-police-target-western-balkan-network-linked-to-killings",
@@ -203,6 +205,7 @@
 "https://www.youtube.com/watch?v=EgnAN0ZUl08",
 "https://www.youtube.com/watch?v=FMJrEzK1wz4",
 "https://www.youtube.com/watch?v=GASiu5gnv0k",
+"https://www.youtube.com/watch?v=Iv293b0fy_o",
 "https://www.youtube.com/watch?v=J9OIWnwuAeU",
 "https://www.youtube.com/watch?v=LxVW3b8jVdE",
 "https://www.youtube.com/watch?v=PBLB1nZ2SZI",
@@ -316,8 +319,8 @@
 "tg:true_secator/8882",
 "tg:true_secator/8883"
 ],
-"last_post": "2026-12-06T20:20:45.876639+00:00",
-"n": 305,
+"last_post": "2026-12-07T01:59:55.622580+00:00",
+"n": 308,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -333,128 +336,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-28T20:56:23.372893+00:00",
-"title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-"link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-"score": 7.49,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"adds",
-"after",
-"bitdeer",
-"drop",
-"holding",
-"million",
-"stock",
-"tether",
-"through"
-],
-"cve": []
-},
-{
-"t": "2026-11-28T20:56:27.541727+00:00",
-"title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-"link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-"score": 6.69,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"back",
-"bank",
-"bitcoin",
-"cautious",
-"central",
-"latvia",
-"line",
-"plans",
-"pushes",
-"reserve",
-"takes",
-"tokenization"
-],
-"cve": []
-},
-{
-"t": "2026-11-28T20:56:30.990913+00:00",
-"title": "🚨 iPhone users are being hacked on a massive scale. If your iOS is even slightly…",
-"link": "https://t.me/durov/575",
-"score": 4.19,
-"tags": "#telegram #Дуров",
-"kind": "tg",
-"tok": [
-"being",
-"data",
-"enough",
-"even",
-"hacked",
-"iphone",
-"just",
-"massive",
-"opening",
-"outdated",
-"risk",
-"scale",
-"sending",
-"slightly",
-"this",
-"users",
-"warning",
-"website",
-"your"
-],
-"cve": []
-},
-{
-"t": "2026-11-29T01:56:36.732969+00:00",
-"title": "Лаборатория вредоносных программ Minecraft",
-"link": "https://www.youtube.com/shorts/n8V1TlUGGc4",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"malware",
-"minecraft"
-],
-"cve": []
-},
-{
-"t": "2026-11-29T01:56:40.306133+00:00",
-"title": "Вскрытие взлома Bybit на сумму 1,4 миллиарда долларов готово. Вы не увидите этого.",
-"link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-"score": 7.33,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"billion",
-"bybit",
-"hack",
-"postmortem",
-"ready"
-],
-"cve": []
-},
-{
-"t": "2026-11-29T01:56:44.998977+00:00",
-"title": "Совет колледжа подтверждает утечку данных после несанкционированной смены пароля",
-"link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-"score": 6.75,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"after",
-"board",
-"breach",
-"changes",
-"college",
-"confirms",
-"data",
-"password",
-"unauthorized"
-],
-"cve": []
-},
 {
 "t": "2026-11-29T10:08:40.021710+00:00",
 "title": "Обновите iOS до 27.2.1, пока вас не взломали — это серьёзно Telegram рассылает владельцам…",
@@ -1476,6 +1357,56 @@
 "investigation",
 "kong",
 "under"
+],
+"cve": []
+},
+{
+"t": "2026-12-07T01:59:47.367086+00:00",
+"title": "Liberty Mutual investigates data breach after hackers email customers",
+"link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+"score": 11.69,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"after",
+"breach",
+"customers",
+"data",
+"email",
+"hackers",
+"investigates",
+"liberty",
+"mutual"
+],
+"cve": []
+},
+{
+"t": "2026-12-07T01:59:51.226169+00:00",
+"title": "19 arrested in EUR 153 million fuel fraud crackdown",
+"link": "https://www.europol.europa.eu/media-press/newsroom/news/19-arrested-in-eur-153-million-fuel-fraud-crackdown",
+"score": 10.68,
+"tags": "#даркнет #аресты #расследование",
+"kind": "rss",
+"tok": [
+"arrested",
+"crackdown",
+"fraud",
+"fuel",
+"million"
+],
+"cve": []
+},
+{
+"t": "2026-12-07T01:59:55.622508+00:00",
+"title": "Gaps Between Gaps - Numberphile",
+"link": "https://www.youtube.com/watch?v=Iv293b0fy_o",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"between",
+"gaps",
+"numberphile"
 ],
 "cve": []
 }
