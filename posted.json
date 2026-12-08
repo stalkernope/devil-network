@@ -38,6 +38,7 @@
 "https://decrypt.co/383874/justice-department-moves-to-forfeit-1-1b-in-usdc-from-north-koreas-binance-hack",
 "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
 "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+"https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
 "https://habr.com/ru/articles/1104742/?utm_campaign=1104742&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1104926/?utm_campaign=1104926&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1105192/?utm_campaign=1105192&utm_source=habrahabr&utm_medium=rss",
@@ -163,6 +164,7 @@
 "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
 "https://www.securityweek.com/in-other-news-trezor-implant-llmjacking-bills-hit-1m-sap-flaws-weaponized-within-days/",
 "https://www.securityweek.com/is-ai-making-us-worse-at-cybersecurity/",
+"https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
 "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
 "https://www.securityweek.com/oracle-patches-640-vulnerabilities-with-november-2026-cspu/",
 "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
@@ -221,6 +223,7 @@
 "https://www.youtube.com/watch?v=cN4Uez-PZmM",
 "https://www.youtube.com/watch?v=c_ioEqX7NFE",
 "https://www.youtube.com/watch?v=exEBYWtSkM0",
+"https://www.youtube.com/watch?v=jNYTD00SXxM",
 "https://www.youtube.com/watch?v=jpKo5huNNxY",
 "https://www.youtube.com/watch?v=kx94I2FuOUk",
 "https://www.youtube.com/watch?v=li_MPYRKcK4",
@@ -322,8 +325,8 @@
 "tg:true_secator/8882",
 "tg:true_secator/8883"
 ],
-"last_post": "2026-12-07T11:23:19.568219+00:00",
-"n": 311,
+"last_post": "2026-12-08T00:42:34.569416+00:00",
+"n": 314,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -339,72 +342,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-29T18:43:04.320853+00:00",
-"title": "Webz.io запускает API даркнета самообслуживания с бесплатными ежемесячными кредитами",
-"link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-"score": 13.52,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"apis",
-"credits",
-"dark",
-"free",
-"launches",
-"monthly",
-"self-service",
-"webz",
-"with"
-],
-"cve": []
-},
-{
-"t": "2026-11-29T18:43:07.919670+00:00",
-"title": "🇪🇸 In February, we warned users in Spain about Sánchez’s attacks on digital freedom. Now…",
-"link": "https://t.me/durov/578",
-"score": 5.54,
-"tags": "#telegram #Дуров",
-"kind": "tg",
-"tok": [
-"about",
-"attacks",
-"claiming",
-"digital",
-"february",
-"freedom",
-"gdpr",
-"goal",
-"have",
-"investigating",
-"nchez",
-"regulator",
-"silenc",
-"spain",
-"telegram",
-"users",
-"violated",
-"warned",
-"warning"
-],
-"cve": []
-},
-{
-"t": "2026-11-29T18:43:12.036839+00:00",
-"title": "Слепые рейтинговые цифры (Джон Уршель)",
-"link": "https://www.youtube.com/shorts/oslcU6TyxxU",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"blind",
-"john",
-"numbers",
-"ranking",
-"urschel"
-],
-"cve": []
-},
 {
 "t": "2026-11-30T00:52:39.095903+00:00",
 "title": "New Balance Japan пострадала от взлома, в результате которого были раскрыты записи 3,7 миллиона клиентов",
@@ -1423,6 +1360,61 @@
 "скомпрометированы",
 "способ",
 "страница"
+],
+"cve": []
+},
+{
+"t": "2026-12-08T00:42:26.355278+00:00",
+"title": "Самое Гениальное Ограбление Банка в Истории",
+"link": "https://www.youtube.com/watch?v=jNYTD00SXxM",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"банка",
+"гениальное",
+"истории",
+"ограбление",
+"самое"
+],
+"cve": []
+},
+{
+"t": "2026-12-08T00:42:30.463802+00:00",
+"title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+"link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+"score": 13.57,
+"tags": "#крипта #web3",
+"kind": "rss",
+"tok": [
+"awakens",
+"bitcoin",
+"called",
+"craig",
+"dormant",
+"fraud",
+"million",
+"moves",
+"wright"
+],
+"cve": []
+},
+{
+"t": "2026-12-08T00:42:34.569353+00:00",
+"title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+"link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
+"score": 10.81,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"billion",
+"hits",
+"method",
+"million",
+"security",
+"series",
+"valuation",
+"with"
 ],
 "cve": []
 }
