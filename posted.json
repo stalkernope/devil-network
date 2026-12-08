@@ -48,6 +48,7 @@
 "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
 "https://hackread.com/woolworths-database-breach-14m-customer-records/",
 "https://isc.sans.edu/diary/rss/33498",
+"https://isc.sans.edu/diary/rss/33588",
 "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
 "https://securelist.com/auditteam-opsagent-forced-audit/122031/",
 "https://securelist.com/black-friday-threat-report-2026/122061/",
@@ -232,6 +233,7 @@
 "https://www.youtube.com/watch?v=p2AAz24AzU4",
 "https://www.youtube.com/watch?v=pIUXSsrDgBI",
 "https://www.youtube.com/watch?v=pPIfPh8VCcI",
+"https://www.youtube.com/watch?v=rI9NxqZYffE",
 "https://www.youtube.com/watch?v=s1XUIievwVA",
 "https://www.youtube.com/watch?v=sMZMpsHeFKc",
 "https://www.youtube.com/watch?v=smdOz8LQNC0",
@@ -326,10 +328,11 @@
 "tg:true_secator/8881",
 "tg:true_secator/8882",
 "tg:true_secator/8883",
-"tg:true_secator/8887"
+"tg:true_secator/8887",
+"tg:true_secator/8891"
 ],
-"last_post": "2026-12-08T11:20:23.377399+00:00",
-"n": 317,
+"last_post": "2026-12-08T22:35:35.659540+00:00",
+"n": 320,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1364,6 +1367,68 @@
 "discloses",
 "million",
 "post"
+],
+"cve": []
+},
+{
+"t": "2026-12-08T22:35:26.830953+00:00",
+"title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+"link": "https://isc.sans.edu/diary/rss/33588",
+"score": 9.94,
+"tags": "#угрозы",
+"kind": "rss",
+"tok": [
+"2026",
+"december",
+"microsoft",
+"patch",
+"tuesday"
+],
+"cve": []
+},
+{
+"t": "2026-12-08T22:35:30.762025+00:00",
+"title": "TeamViewer предупредила своих клиентов о необходимости немедленного устранения целой…",
+"link": "https://t.me/true_secator/8891",
+"score": 7.94,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"teamviewer",
+"выполнять",
+"злоумышленникам",
+"клиентов",
+"которые",
+"могут",
+"незащищенных",
+"немедленного",
+"необходимости",
+"позволить",
+"предупредила",
+"своих",
+"системах",
+"удаленно",
+"устранения",
+"уязви",
+"уязвимостей",
+"целой",
+"цепочки"
+],
+"cve": [
+"cve-2026-125690",
+"cve-2026-125690"
+]
+},
+{
+"t": "2026-12-08T22:35:35.659476+00:00",
+"title": "HackThebox - Bedside",
+"link": "https://www.youtube.com/watch?v=rI9NxqZYffE",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"bedside",
+"hackthebox"
 ],
 "cve": []
 }
