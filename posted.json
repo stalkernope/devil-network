@@ -29,6 +29,7 @@
 "https://databreaches.net/2026/12/04/za-regulator-orders-sassa-to-destroy-7-15-million-records/",
 "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
 "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
+"https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -161,6 +162,7 @@
 "https://www.securityweek.com/3-charged-in-scheme-to-use-ai-to-impersonate-ceos-and-attorneys-to-steal-129-million/",
 "https://www.securityweek.com/ai-agents-got-root-on-linux-via-948-kernel-flaws-in-openai-research/",
 "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
+"https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
 "https://www.securityweek.com/brava-security-emerges-from-stealth-with-15-million-in-funding/",
 "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
 "https://www.securityweek.com/exploited-outlook-zero-day-among-1094-flaws-patched-by-microsoft/",
@@ -190,6 +192,7 @@
 "https://www.youtube.com/shorts/J1DpMXlboWA",
 "https://www.youtube.com/shorts/M7RDtnWsV4U",
 "https://www.youtube.com/shorts/PSDdF_Naz_M",
+"https://www.youtube.com/shorts/Tr6yWDB0f0c",
 "https://www.youtube.com/shorts/WHOxCLffxP8",
 "https://www.youtube.com/shorts/eoE8WQALJrc",
 "https://www.youtube.com/shorts/fQiZUwyzT1w",
@@ -255,6 +258,7 @@
 "https://xakep.ru/2026/11/10/sshole-attacks/",
 "https://xakep.ru/2026/11/11/worse_query/",
 "https://xakep.ru/2026/11/13/n-able-0days/",
+"https://xakep.ru/2026/12/09/g-skill-site-malware/",
 "tg:durov/553",
 "tg:durov/554",
 "tg:durov/556",
@@ -335,8 +339,8 @@
 "tg:true_secator/8887",
 "tg:true_secator/8891"
 ],
-"last_post": "2026-12-09T07:12:14.830967+00:00",
-"n": 323,
+"last_post": "2026-12-09T22:32:18.481739+00:00",
+"n": 326,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -352,70 +356,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-01T11:39:16.606925+00:00",
-"title": "Взлом французского банка на сумму 133 миллиона долларов превысил ноябрьские кражи, связанные с криптовалютой: PeckShield",
-"link": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"score": 10.77,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"133m",
-"bank",
-"crypto-linked",
-"french",
-"hack",
-"november",
-"peckshield",
-"thefts",
-"tops"
-],
-"cve": []
-},
-{
-"t": "2026-12-01T11:39:20.517616+00:00",
-"title": "Некто придумал и проворачивает изощренную схему с перехватом протокола BGP для кражи…",
-"link": "https://t.me/true_secator/8863",
-"score": 3.24,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"атаки",
-"биткоинов",
-"вознаграждений",
-"всему",
-"вычислительных",
-"затро",
-"изощренную",
-"кражи",
-"майнеров",
-"миру",
-"некто",
-"ноября",
-"перехватом",
-"придумал",
-"проворачивает",
-"продолжаются",
-"протокола",
-"ресурсов",
-"схему"
-],
-"cve": []
-},
-{
-"t": "2026-12-01T11:39:25.874301+00:00",
-"title": "Мы взломали водонапорную башню",
-"link": "https://www.youtube.com/watch?v=abDF1dmWFdE",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"hacked",
-"tower",
-"water"
-],
-"cve": []
-},
 {
 "t": "2026-12-02T09:28:57.658484+00:00",
 "title": "🏴‍☠️ N0n has just published a new victim : National Instruments Corporation",
@@ -1427,6 +1367,57 @@
 "retire",
 "telegram",
 "your"
+],
+"cve": []
+},
+{
+"t": "2026-12-09T22:32:09.696055+00:00",
+"title": "Исправления NemesIIS недостаточно",
+"link": "https://www.youtube.com/shorts/Tr6yWDB0f0c",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"enough",
+"nemesiis",
+"patching"
+],
+"cve": []
+},
+{
+"t": "2026-12-09T22:32:15.003603+00:00",
+"title": "Генеральный прокурор Канзаса урегулировал иск о нарушении данных с Университетом Бейкера на сумму 50 000 долларов",
+"link": "https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/",
+"score": 10.82,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"attorney",
+"baker",
+"breach",
+"data",
+"general",
+"kansas",
+"lawsuit",
+"settles",
+"university",
+"with"
+],
+"cve": []
+},
+{
+"t": "2026-12-09T22:32:18.481670+00:00",
+"title": "Сайт G.Skill взломали для распространения малвари",
+"link": "https://xakep.ru/2026/12/09/g-skill-site-malware/",
+"score": 8.99,
+"tags": "#хакинг #новости",
+"kind": "rss",
+"tok": [
+"skill",
+"взломали",
+"малвари",
+"распространения",
+"сайт"
 ],
 "cve": []
 }
