@@ -50,6 +50,7 @@
 "https://isc.sans.edu/diary/rss/33498",
 "https://isc.sans.edu/diary/rss/33588",
 "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+"https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
 "https://securelist.com/auditteam-opsagent-forced-audit/122031/",
 "https://securelist.com/black-friday-threat-report-2026/122061/",
 "https://securelist.com/storm-2603-fileless-toolshell-attack/121467/",
@@ -130,6 +131,7 @@
 "https://www.coindesk.com/tech/2026/11/22/bitcoin-s-quantum-security-challenge-extends-to-bridges-custodians-and-millions-of-coins",
 "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
 "https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai",
+"https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
 "https://www.darkreading.com/vulnerabilities-threats/november-patch-tuesday-cornucopia-cves",
 "https://www.europol.europa.eu/media-press/newsroom/news/19-arrested-in-eur-153-million-fuel-fraud-crackdown",
 "https://www.europol.europa.eu/media-press/newsroom/news/27-arrests-and-248-potential-victims-identified-in-action-week-against-labour-exploitation",
@@ -140,6 +142,7 @@
 "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-follow-crypto-money-trail-behind-billion-euro-illegal-streaming-industry",
 "https://www.europol.europa.eu/media-press/newsroom/news/operation-opson-xv-dismantles-food-fraud-networks-seizing-eur-79-million-in-counterfeit-products",
 "https://www.europol.europa.eu/media-press/newsroom/news/ordering-violence-abroad-five-suspects-arrested-in-spain-morocco-and-france",
+"https://www.europol.europa.eu/media-press/newsroom/news/two-convicted-child-sexual-offenders-arrested-thanks-to-eu-most-wanted-campaign",
 "https://www.malwarebytes.com/blog/ai/2026/11/deepfake-elon-musk-nearly-costs-viewers-4-7-million-in-crypto",
 "https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack",
 "https://www.malwarebytes.com/blog/data-breaches/2026/11/hackers-leak-data-linked-to-visa-mastercard-and-jpmorgan-customers",
@@ -266,6 +269,7 @@
 "tg:durov/575",
 "tg:durov/578",
 "tg:durov/580",
+"tg:durov/583",
 "tg:investigations/374",
 "tg:investigations/377",
 "tg:investigations/379",
@@ -331,8 +335,8 @@
 "tg:true_secator/8887",
 "tg:true_secator/8891"
 ],
-"last_post": "2026-12-08T22:35:35.659540+00:00",
-"n": 320,
+"last_post": "2026-12-09T07:12:14.830967+00:00",
+"n": 323,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -348,73 +352,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-11-30T22:56:12.273325+00:00",
-"title": "Хакеры нацелились на 0-day в решениях Cacti для мониторинга сети с открытым исходным…",
-"link": "https://t.me/true_secator/8865",
-"score": 9.06,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"0-day",
-"cacti",
-"выполнять",
-"доступен",
-"злоумышленникам",
-"исходным",
-"кодом",
-"команды",
-"которой",
-"мониторинга",
-"нацелились",
-"неавторизованным",
-"открытым",
-"позволяющий",
-"решениях",
-"сети",
-"также",
-"уязви",
-"хакеры",
-"эксплойт"
-],
-"cve": []
-},
-{
-"t": "2026-11-30T22:56:17.312047+00:00",
-"title": "Проблема Янга-Миллса (новости) - Numberphile",
-"link": "https://www.youtube.com/watch?v=ZCu5KGpCl68",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"news",
-"numberphile",
-"problem",
-"yang-mills"
-],
-"cve": []
-},
-{
-"t": "2026-11-30T22:56:21.836004+00:00",
-"title": "Торговые агенты с искусственным интеллектом охватили половину продавцов Черной пятницы, но обработали менее 1% заказов.",
-"link": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
-"score": 7.28,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"agents",
-"black",
-"friday",
-"half",
-"handled",
-"merchants",
-"orders",
-"reached",
-"shopping",
-"under"
-],
-"cve": []
-},
 {
 "t": "2026-12-01T11:39:16.606925+00:00",
 "title": "Взлом французского банка на сумму 133 миллиона долларов превысил ноябрьские кражи, связанные с криптовалютой: PeckShield",
@@ -1431,10 +1368,71 @@
 "hackthebox"
 ],
 "cve": []
+},
+{
+"t": "2026-12-09T07:12:06.691507+00:00",
+"title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+"link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+"score": 11.55,
+"tags": "#расследования #хакеры",
+"kind": "rss",
+"tok": [
+"exchange",
+"flaws",
+"microsoft",
+"patches",
+"warns",
+"zero-day"
+],
+"cve": []
+},
+{
+"t": "2026-12-09T07:12:11.105588+00:00",
+"title": "Two convicted child sexual offenders arrested thanks to EU Most Wanted campaign",
+"link": "https://www.europol.europa.eu/media-press/newsroom/news/two-convicted-child-sexual-offenders-arrested-thanks-to-eu-most-wanted-campaign",
+"score": 7.91,
+"tags": "#даркнет #аресты #расследование",
+"kind": "rss",
+"tok": [
+"arrested",
+"campaign",
+"child",
+"convicted",
+"most",
+"offenders",
+"sexual",
+"thanks",
+"wanted"
+],
+"cve": []
+},
+{
+"t": "2026-12-09T07:12:14.830890+00:00",
+"title": "Locked out of your Telegram account? We’ve set up a recovery page to help you get back…",
+"link": "https://t.me/durov/583",
+"score": 6.23,
+"tags": "#telegram #Дуров",
+"kind": "tg",
+"tok": [
+"account",
+"back",
+"finally",
+"from",
+"help",
+"https",
+"locked",
+"page",
+"recovery",
+"restore",
+"retire",
+"telegram",
+"your"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-08",
+"tip": "2026-12-09",
 "quiz": "2026-12-05",
 "term": "2026-12-04",
 "top_day": "2026-12-06"
