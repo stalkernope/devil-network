@@ -85,6 +85,7 @@
 "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/",
 "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
 "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+"https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
 "https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/",
 "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
 "https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges/",
@@ -247,6 +248,7 @@
 "https://www.youtube.com/watch?v=tWIv2mgeLxw",
 "https://www.youtube.com/watch?v=vCAD3W43lIk",
 "https://www.youtube.com/watch?v=w2A52-dhO9E",
+"https://www.youtube.com/watch?v=wQmqdYomwac",
 "https://www.youtube.com/watch?v=x-fBu4FlP2Y",
 "https://www.youtube.com/watch?v=x8YSn57QTPQ",
 "https://www.youtube.com/watch?v=yTEBEBz6dNw",
@@ -337,10 +339,11 @@
 "tg:true_secator/8882",
 "tg:true_secator/8883",
 "tg:true_secator/8887",
-"tg:true_secator/8891"
+"tg:true_secator/8891",
+"tg:true_secator/8896"
 ],
-"last_post": "2026-12-09T22:32:18.481739+00:00",
-"n": 326,
+"last_post": "2026-12-10T10:50:59.117882+00:00",
+"n": 329,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -356,70 +359,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-02T09:28:57.658484+00:00",
-"title": "🏴‍☠️ N0n has just published a new victim : National Instruments Corporation",
-"link": "https://www.ransomware.live/id/TmF0aW9uYWwgSW5zdHJ1bWVudHMgQ29ycG9yYXRpb25ATjBu",
-"score": 9.92,
-"tags": "#ransomware #даркнет",
-"kind": "rss",
-"tok": [
-"corporation",
-"instruments",
-"just",
-"national",
-"published",
-"victim"
-],
-"cve": []
-},
-{
-"t": "2026-12-02T09:29:02.191988+00:00",
-"title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-"link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-"score": 9.78,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"affects",
-"breach",
-"data",
-"individuals",
-"million",
-"osaic",
-"wealth"
-],
-"cve": []
-},
-{
-"t": "2026-12-02T09:29:05.951160+00:00",
-"title": "Speed gains across Telegram apps in the last 7 weeks : 💬 Chat updates — 5× faster 🚀 Video…",
-"link": "https://t.me/durov/580",
-"score": 5.38,
-"tags": "#telegram #Дуров",
-"kind": "tg",
-"tok": [
-"across",
-"apps",
-"call",
-"chat",
-"connection",
-"downloads",
-"faster",
-"file",
-"gains",
-"groups",
-"last",
-"opening",
-"speed",
-"telegram",
-"updates",
-"uploads",
-"video",
-"weeks"
-],
-"cve": []
-},
 {
 "t": "2026-12-03T11:59:01.231323+00:00",
 "title": "What next for the Millennium Prizes? - Numberphile",
@@ -1420,10 +1359,70 @@
 "сайт"
 ],
 "cve": []
+},
+{
+"t": "2026-12-10T10:50:50.394687+00:00",
+"title": "Новичок среди вымогателей под названием Emperador использует подписанный Microsoft…",
+"link": "https://t.me/true_secator/8896",
+"score": 5.61,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"emperador",
+"microsoft",
+"systemkiller",
+"безопасности",
+"вымогателей",
+"инструмент",
+"использует",
+"который",
+"названием",
+"новичок",
+"отключать",
+"подписанный",
+"прежде",
+"продукты",
+"производителей",
+"способен",
+"среди",
+"шифровать"
+],
+"cve": []
+},
+{
+"t": "2026-12-10T10:50:55.062429+00:00",
+"title": "nemesIIS",
+"link": "https://www.youtube.com/watch?v=wQmqdYomwac",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"nemesiis"
+],
+"cve": []
+},
+{
+"t": "2026-12-10T10:50:59.117819+00:00",
+"title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+"link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+"score": 14.84,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"attacks",
+"cisco",
+"email",
+"exploited",
+"gateway",
+"secure",
+"warns",
+"zero-day"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-09",
+"tip": "2026-12-10",
 "quiz": "2026-12-05",
 "term": "2026-12-04",
 "top_day": "2026-12-06"
