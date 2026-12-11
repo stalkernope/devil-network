@@ -30,6 +30,7 @@
 "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
 "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
 "https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/",
+"https://databreaches.net/2026/12/11/rockwood-teachers-report-thousands-stolen-from-anthem-health-savings-accounts/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -72,6 +73,7 @@
 "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
 "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
 "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
+"https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
 "https://therecord.media/city-of-osaka-japan-email-data-breach",
 "https://therecord.media/queens-library-ransomware-causes-disruptions",
@@ -343,10 +345,11 @@
 "tg:true_secator/8887",
 "tg:true_secator/8891",
 "tg:true_secator/8896",
-"tg:true_secator/8902"
+"tg:true_secator/8902",
+"tg:true_secator/8906"
 ],
-"last_post": "2026-12-11T04:16:11.048940+00:00",
-"n": 332,
+"last_post": "2026-12-11T21:16:48.713741+00:00",
+"n": 335,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -362,65 +365,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-03T11:59:01.231323+00:00",
-"title": "What next for the Millennium Prizes? - Numberphile",
-"link": "https://www.youtube.com/watch?v=pPIfPh8VCcI",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"millennium",
-"next",
-"numberphile",
-"prizes",
-"what"
-],
-"cve": []
-},
-{
-"t": "2026-12-03T11:59:05.434375+00:00",
-"title": "Daixin starts to leak data from Florida hospice and home health care network breach",
-"link": "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/",
-"score": 11.44,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"breach",
-"care",
-"daixin",
-"data",
-"florida",
-"from",
-"health",
-"home",
-"hospice",
-"leak",
-"network",
-"starts"
-],
-"cve": []
-},
-{
-"t": "2026-12-03T11:59:09.582784+00:00",
-"title": "6.4 million victim datasets secured in international operation against malware networks",
-"link": "https://www.europol.europa.eu/media-press/newsroom/news/64-million-victim-datasets-secured-in-international-operation-against-malware-networks",
-"score": 11.29,
-"tags": "#даркнет #аресты #расследование",
-"kind": "rss",
-"tok": [
-"against",
-"datasets",
-"international",
-"malware",
-"million",
-"networks",
-"operation",
-"secured",
-"victim"
-],
-"cve": []
-},
 {
 "t": "2026-12-04T07:47:02.484425+00:00",
 "title": "Исследователи Лаборатории Касперского продолжают отслеживать ландшафт угроз, связанных с…",
@@ -1491,6 +1435,88 @@
 "with"
 ],
 "cve": []
+},
+{
+"t": "2026-12-11T21:16:40.906709+00:00",
+"title": "Учителя Роквуда сообщают о краже тысяч со счетов медицинских сбережений Anthem",
+"link": "https://databreaches.net/2026/12/11/rockwood-teachers-report-thousands-stolen-from-anthem-health-savings-accounts/",
+"score": 13.84,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"accounts",
+"anthem",
+"from",
+"health",
+"report",
+"rockwood",
+"savings",
+"stolen",
+"teachers",
+"thousands"
+],
+"cve": []
+},
+{
+"t": "2026-12-11T21:16:44.899757+00:00",
+"title": "Хакеры используют критическую уязвимость Vite для развертывания Havoc с помощью шелл-кода, скрытого в данных о химическом составе батареи",
+"link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+"score": 11.06,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"battery",
+"chemistry",
+"critical",
+"data",
+"deploy",
+"exploit",
+"flaw",
+"hackers",
+"havoc",
+"hidden",
+"shellcode",
+"vite"
+],
+"cve": [
+"cve-2026-140097"
+]
+},
+{
+"t": "2026-12-11T21:16:48.713635+00:00",
+"title": "Продолжаем отслеживать наиболее трендовые и актуальные угрозы: 1. Cisco устранила еще…",
+"link": "https://t.me/true_secator/8906",
+"score": 11.86,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"0-day",
+"cisco",
+"cve-2026-131530",
+"email",
+"gateway",
+"secure",
+"актуальные",
+"злоумышленник",
+"наиболее",
+"неаутентифицированным",
+"одну",
+"отслеживать",
+"позволяет",
+"продолжаем",
+"трендовые",
+"угрозы",
+"удаленным",
+"устранила"
+],
+"cve": [
+"cve-2026-131530",
+"cve-2026-147577",
+"cve-2026-145717",
+"cve-2026-144435",
+"cve-2026-0342",
+"cve-2026-126124"
+]
 }
 ],
 "rubrics": {
