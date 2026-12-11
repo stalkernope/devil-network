@@ -50,6 +50,7 @@
 "https://hackread.com/woolworths-database-breach-14m-customer-records/",
 "https://isc.sans.edu/diary/rss/33498",
 "https://isc.sans.edu/diary/rss/33588",
+"https://isc.sans.edu/diary/rss/33604",
 "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
 "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
 "https://securelist.com/auditteam-opsagent-forced-audit/122031/",
@@ -228,6 +229,7 @@
 "https://www.youtube.com/watch?v=XJ8zqsz4xvw",
 "https://www.youtube.com/watch?v=Z5DAv-zgrcI",
 "https://www.youtube.com/watch?v=ZCu5KGpCl68",
+"https://www.youtube.com/watch?v=_pOVxB2pi4c",
 "https://www.youtube.com/watch?v=abDF1dmWFdE",
 "https://www.youtube.com/watch?v=cN4Uez-PZmM",
 "https://www.youtube.com/watch?v=c_ioEqX7NFE",
@@ -340,10 +342,11 @@
 "tg:true_secator/8883",
 "tg:true_secator/8887",
 "tg:true_secator/8891",
-"tg:true_secator/8896"
+"tg:true_secator/8896",
+"tg:true_secator/8902"
 ],
-"last_post": "2026-12-10T10:50:59.117882+00:00",
-"n": 329,
+"last_post": "2026-12-11T04:16:11.048940+00:00",
+"n": 332,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1417,6 +1420,75 @@
 "secure",
 "warns",
 "zero-day"
+],
+"cve": []
+},
+{
+"t": "2026-12-11T04:16:02.549142+00:00",
+"title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+"link": "https://isc.sans.edu/diary/rss/33604",
+"score": 12.32,
+"tags": "#угрозы",
+"kind": "rss",
+"tok": [
+"10th",
+"best",
+"gift",
+"give",
+"holiday",
+"network",
+"season",
+"secure",
+"this"
+],
+"cve": [
+"cve-2024-12847"
+]
+},
+{
+"t": "2026-12-11T04:16:06.308556+00:00",
+"title": "В продолжение материала: Turntag - это небольшой набор скриптов на Python , построенных…",
+"link": "https://t.me/true_secator/8902",
+"score": 6.08,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"python",
+"rockwell",
+"turntag",
+"библиотеки",
+"взаимодействия",
+"доступной",
+"использует",
+"контроллерами",
+"материала",
+"набор",
+"небольшой",
+"никаких",
+"основе",
+"построенных",
+"продолжение",
+"свободно",
+"скриптов"
+],
+"cve": []
+},
+{
+"t": "2026-12-11T04:16:11.048871+00:00",
+"title": "Stop Lateral Movement at the First Switch (with live demo)",
+"link": "https://www.youtube.com/watch?v=_pOVxB2pi4c",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"demo",
+"first",
+"lateral",
+"live",
+"movement",
+"stop",
+"switch",
+"with"
 ],
 "cve": []
 }
