@@ -30,6 +30,7 @@
 "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
 "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
 "https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/",
+"https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack/",
 "https://databreaches.net/2026/12/11/rockwood-teachers-report-thousands-stolen-from-anthem-health-savings-accounts/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
@@ -136,6 +137,7 @@
 "https://www.coindesk.com/tech/2026/11/22/bitcoin-s-quantum-security-challenge-extends-to-bridges-custodians-and-millions-of-coins",
 "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
 "https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai",
+"https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
 "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
 "https://www.darkreading.com/vulnerabilities-threats/november-patch-tuesday-cornucopia-cves",
 "https://www.europol.europa.eu/media-press/newsroom/news/19-arrested-in-eur-153-million-fuel-fraud-crackdown",
@@ -227,6 +229,7 @@
 "https://www.youtube.com/watch?v=PBLB1nZ2SZI",
 "https://www.youtube.com/watch?v=PjGlt3y-Nco",
 "https://www.youtube.com/watch?v=Q-e9L6ECpgM",
+"https://www.youtube.com/watch?v=Q-vcYjBlAR0",
 "https://www.youtube.com/watch?v=ViT2FOEr6EI",
 "https://www.youtube.com/watch?v=XJ8zqsz4xvw",
 "https://www.youtube.com/watch?v=Z5DAv-zgrcI",
@@ -348,8 +351,8 @@
 "tg:true_secator/8902",
 "tg:true_secator/8906"
 ],
-"last_post": "2026-12-11T21:16:48.713741+00:00",
-"n": 335,
+"last_post": "2026-12-12T11:23:55.358052+00:00",
+"n": 338,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -365,75 +368,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-04T07:47:02.484425+00:00",
-"title": "Исследователи Лаборатории Касперского продолжают отслеживать ландшафт угроз, связанных с…",
-"link": "https://t.me/true_secator/8877",
-"score": 4.4,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"2026",
-"года",
-"исследователи",
-"касперского",
-"квартал",
-"лаборатории",
-"ландшафт",
-"наблюдений",
-"новом",
-"отслеживать",
-"отчете",
-"представив",
-"продолжают",
-"результаты",
-"связанных",
-"третьем",
-"угроз",
-"уязвимостями",
-"эксплойтами"
-],
-"cve": [
-"cve-2026-0257",
-"cve-2026-15409"
-]
-},
-{
-"t": "2026-12-04T07:47:06.580688+00:00",
-"title": "Blind Ranking Numbers (James Maynard) - Numberphile",
-"link": "https://www.youtube.com/shorts/A2AIKTxvdU4",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"blind",
-"james",
-"maynard",
-"numberphile",
-"numbers",
-"ranking"
-],
-"cve": []
-},
-{
-"t": "2026-12-04T07:47:10.886402+00:00",
-"title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-"link": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-"score": 11.25,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"amid",
-"attempt",
-"confirms",
-"extortion",
-"foxconn",
-"hack",
-"million",
-"server"
-],
-"cve": []
-},
 {
 "t": "2026-12-04T16:43:17.521766+00:00",
 "title": "Woolworths Confirms Breach of Database With 14 Million Customer Records",
@@ -1517,10 +1451,61 @@
 "cve-2026-0342",
 "cve-2026-126124"
 ]
+},
+{
+"t": "2026-12-12T11:23:45.998496+00:00",
+"title": "Должен ли Левент Альпёге выиграть медаль Филдса? - Числофил",
+"link": "https://www.youtube.com/watch?v=Q-vcYjBlAR0",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"fields",
+"levent",
+"medal",
+"numberphile",
+"should"
+],
+"cve": []
+},
+{
+"t": "2026-12-12T11:23:49.447282+00:00",
+"title": "Международная полиция ликвидировала программу-вымогатель Chaos, арестовала 4 человека",
+"link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+"score": 14.0,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"arrest",
+"chaos",
+"down",
+"international",
+"police",
+"ransomware",
+"take"
+],
+"cve": []
+},
+{
+"t": "2026-12-12T11:23:55.358010+00:00",
+"title": "«Кадзу» арестован в Марокко за кибератаку ManageMyHealth",
+"link": "https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack/",
+"score": 12.91,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"arrested",
+"cyberattack",
+"kazu",
+"managemyhealth",
+"morocco",
+"over"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-10",
+"tip": "2026-12-12",
 "quiz": "2026-12-05",
 "term": "2026-12-04",
 "top_day": "2026-12-06"
