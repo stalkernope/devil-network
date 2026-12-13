@@ -3,6 +3,7 @@
 "CVE-2026-114713",
 "CVE-2026-123039",
 "CVE-2026-132224",
+"CVE-2026-140097",
 "CVE-2026-19868",
 "CVE-2026-80325",
 "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
@@ -56,6 +57,7 @@
 "https://isc.sans.edu/diary/rss/33604",
 "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
 "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+"https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
 "https://securelist.com/auditteam-opsagent-forced-audit/122031/",
 "https://securelist.com/black-friday-threat-report-2026/122061/",
 "https://securelist.com/storm-2603-fileless-toolshell-attack/121467/",
@@ -166,6 +168,7 @@
 "https://www.securitylab.ru/news/579909.php",
 "https://www.securitylab.ru/news/584823.php",
 "https://www.securitylab.ru/news/584830.php",
+"https://www.securitylab.ru/news/585510.php",
 "https://www.securityweek.com/3-charged-in-scheme-to-use-ai-to-impersonate-ceos-and-attorneys-to-steal-129-million/",
 "https://www.securityweek.com/ai-agents-got-root-on-linux-via-948-kernel-flaws-in-openai-research/",
 "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
@@ -228,6 +231,7 @@
 "https://www.youtube.com/watch?v=Iv293b0fy_o",
 "https://www.youtube.com/watch?v=J9OIWnwuAeU",
 "https://www.youtube.com/watch?v=LxVW3b8jVdE",
+"https://www.youtube.com/watch?v=OURyWqHb5M4",
 "https://www.youtube.com/watch?v=PBLB1nZ2SZI",
 "https://www.youtube.com/watch?v=PjGlt3y-Nco",
 "https://www.youtube.com/watch?v=Q-e9L6ECpgM",
@@ -355,8 +359,8 @@
 "tg:true_secator/8902",
 "tg:true_secator/8906"
 ],
-"last_post": "2026-12-13T03:11:17.626311+00:00",
-"n": 341,
+"last_post": "2026-12-13T17:52:37.638573+00:00",
+"n": 344,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -372,120 +376,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-05T04:44:59.604884+00:00",
-"title": "Minecraft VM Interface",
-"link": "https://www.youtube.com/shorts/GX-jicl6zig",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"interface",
-"minecraft"
-],
-"cve": []
-},
-{
-"t": "2026-12-05T04:45:03.923540+00:00",
-"title": "Bronx Man Arrested in $6 Million Fake Coinbase Support Scam",
-"link": "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
-"score": 12.1,
-"tags": "#даркнет #утечки",
-"kind": "rss",
-"tok": [
-"arrested",
-"bronx",
-"coinbase",
-"fake",
-"million",
-"scam",
-"support"
-],
-"cve": []
-},
-{
-"t": "2026-12-05T04:45:08.202726+00:00",
-"title": "ZA: Regulator Orders SASSA to Destroy 7.15 Million Records",
-"link": "https://databreaches.net/2026/12/04/za-regulator-orders-sassa-to-destroy-7-15-million-records/",
-"score": 10.45,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"destroy",
-"million",
-"orders",
-"records",
-"regulator",
-"sassa"
-],
-"cve": []
-},
-{
-"t": "2026-12-05T13:52:12.897749+00:00",
-"title": "Вот парадокс: BreachForums взломан Breached . В подпольной экосистеме разгорелся…",
-"link": "https://t.me/true_secator/8880",
-"score": 10.07,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"breached",
-"breachforums",
-"администраторы",
-"взломали",
-"взломан",
-"данные",
-"конкурентов",
-"нешуточный",
-"парадокс",
-"подпольной",
-"после",
-"разгорелся",
-"своих",
-"скандал",
-"слили",
-"того",
-"форума",
-"хакерского",
-"экосистеме"
-],
-"cve": []
-},
-{
-"t": "2026-12-05T13:52:17.456226+00:00",
-"title": "Эй, прошло много времени.",
-"link": "https://www.youtube.com/watch?v=tWIv2mgeLxw",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"been",
-"while"
-],
-"cve": []
-},
-{
-"t": "2026-12-05T13:52:22.869326+00:00",
-"title": "CVE-2026-80325: Ping Identity PingIDM — Ping Identity PingIDM Неверное назначение разрешений для уязвимости критического ресурса",
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-"score": 8.81,
-"tags": "#уязвимости #CVE",
-"kind": "kev",
-"tok": [
-"assignment",
-"critical",
-"cve-2026-80325",
-"identity",
-"incorrect",
-"permission",
-"ping",
-"pingidm",
-"resource",
-"vulnerability"
-],
-"cve": [
-"cve-2026-80325"
-]
-},
 {
 "t": "2026-12-05T21:48:59.376742+00:00",
 "title": "Утечка данных бухгалтерского органа Гонконга раскрыла записи 110 000 человек",
@@ -1441,12 +1331,68 @@
 "cve-2026-105519",
 "cve-2026-142748"
 ]
+},
+{
+"t": "2026-12-13T17:52:28.862682+00:00",
+"title": "Запрет на взлом шифров развяжет руки хакерам: криптографы восстали против ограничений OpenAI и Anthropic",
+"link": "https://www.securitylab.ru/news/585510.php",
+"score": 8.25,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"anthropic",
+"openai",
+"взлом",
+"восстали",
+"запрет",
+"криптографы",
+"ограничений",
+"против",
+"развяжет",
+"руки",
+"хакерам",
+"шифров"
+],
+"cve": []
+},
+{
+"t": "2026-12-13T17:52:32.797360+00:00",
+"title": "Санкционированная биржа Cryptomus проводит ребрендинг и использует модель ботнета",
+"link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+"score": 6.82,
+"tags": "#расследования #хакеры",
+"kind": "rss",
+"tok": [
+"botnet",
+"cryptomus",
+"embraces",
+"exchange",
+"model",
+"rebrands",
+"sanctioned"
+],
+"cve": []
+},
+{
+"t": "2026-12-13T17:52:37.638508+00:00",
+"title": "Зритель спас мне жизнь - Numberphile",
+"link": "https://www.youtube.com/watch?v=OURyWqHb5M4",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"life",
+"numberphile",
+"saved",
+"viewer"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-12",
 "quiz": "2026-12-05",
-"term": "2026-12-04",
+"term": "2026-12-13",
 "top_day": "2026-12-06"
 }
 }
