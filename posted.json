@@ -49,6 +49,7 @@
 "https://habr.com/ru/articles/1109554/?utm_campaign=1109554&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1112924/?utm_campaign=1112924&utm_source=habrahabr&utm_medium=rss",
 "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
+"https://hackread.com/kazu-ransomware-arrest-morocco-managemyhealth-breach/",
 "https://hackread.com/woolworths-database-breach-14m-customer-records/",
 "https://isc.sans.edu/diary/rss/33498",
 "https://isc.sans.edu/diary/rss/33588",
@@ -205,6 +206,7 @@
 "https://www.youtube.com/shorts/fUpxDhC_I5k",
 "https://www.youtube.com/shorts/iJU6csQs_no",
 "https://www.youtube.com/shorts/k9Tf0Hq8Viw",
+"https://www.youtube.com/shorts/mOwEPoZfSpA",
 "https://www.youtube.com/shorts/n8V1TlUGGc4",
 "https://www.youtube.com/shorts/oslcU6TyxxU",
 "https://www.youtube.com/shorts/pqTjVXF_1jc",
@@ -268,6 +270,7 @@
 "https://xakep.ru/2026/11/11/worse_query/",
 "https://xakep.ru/2026/11/13/n-able-0days/",
 "https://xakep.ru/2026/12/09/g-skill-site-malware/",
+"https://xakep.ru/2026/12/11/cve-2026-105519/",
 "tg:durov/553",
 "tg:durov/554",
 "tg:durov/556",
@@ -298,6 +301,7 @@
 "tg:tginfo/4462",
 "tg:tginfo/4463",
 "tg:tginfo/4465",
+"tg:tginfo/4467",
 "tg:true_secator/8779",
 "tg:true_secator/8782",
 "tg:true_secator/8784",
@@ -351,8 +355,8 @@
 "tg:true_secator/8902",
 "tg:true_secator/8906"
 ],
-"last_post": "2026-12-12T11:23:55.358052+00:00",
-"n": 338,
+"last_post": "2026-12-13T03:11:17.626311+00:00",
+"n": 341,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -368,135 +372,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-04T16:43:17.521766+00:00",
-"title": "Woolworths Confirms Breach of Database With 14 Million Customer Records",
-"link": "https://hackread.com/woolworths-database-breach-14m-customer-records/",
-"score": 10.2,
-"tags": "#даркнет #утечки",
-"kind": "rss",
-"tok": [
-"breach",
-"confirms",
-"customer",
-"database",
-"million",
-"records",
-"with",
-"woolworths"
-],
-"cve": []
-},
-{
-"t": "2026-12-04T16:43:21.243047+00:00",
-"title": "Три Zero-Click атаки под общим названием ReLeak обходят защиту от внедрения подсказок в…",
-"link": "https://t.me/true_secator/8881",
-"score": 6.1,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"copilot",
-"microsoft",
-"releak",
-"zero-click",
-"атаки",
-"внедрения",
-"внутренних",
-"защиту",
-"извлекать",
-"информацию",
-"како",
-"конфиденциальную",
-"названием",
-"обходят",
-"общим",
-"писем",
-"подсказок",
-"позволяют",
-"электронных"
-],
-"cve": []
-},
-{
-"t": "2026-12-04T16:43:25.208208+00:00",
-"title": "Blind Ranking Numbers (Sophie Maclean)",
-"link": "https://www.youtube.com/shorts/k9Tf0Hq8Viw",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"blind",
-"maclean",
-"numbers",
-"ranking",
-"sophie"
-],
-"cve": []
-},
-{
-"t": "2026-12-04T23:34:07.300272+00:00",
-"title": "Веб-сайт G.SKILL взломан с целью распространения вредоносного ПО при загрузке программного обеспечения",
-"link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-"score": 10.65,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"distribute",
-"downloads",
-"hacked",
-"malware",
-"skill",
-"software",
-"website"
-],
-"cve": []
-},
-{
-"t": "2026-12-04T23:34:12.181254+00:00",
-"title": "Критическая уязвимость JetBrains TeamCity использована для взлома агентов сборки",
-"link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-"score": 9.86,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"agents",
-"build",
-"critical",
-"exploited",
-"flaw",
-"hijack",
-"jetbrains",
-"teamcity"
-],
-"cve": [
-"cve-2026-136858"
-]
-},
-{
-"t": "2026-12-04T23:34:16.046249+00:00",
-"title": "АНБ США призывает федеральные ведомства и их подрядчиков начинать немедленно переходить…",
-"link": "https://t.me/true_secator/8882",
-"score": 3.66,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"алгоритмов",
-"ведомства",
-"использование",
-"криптографии",
-"криптографических",
-"начинать",
-"немедленно",
-"переходить",
-"подрядчиков",
-"постквантовой",
-"призывает",
-"противосто",
-"разработанных",
-"федеральные"
-],
-"cve": []
-},
 {
 "t": "2026-12-05T04:44:59.604884+00:00",
 "title": "Minecraft VM Interface",
@@ -1502,6 +1377,70 @@
 "over"
 ],
 "cve": []
+},
+{
+"t": "2026-12-13T03:11:09.994254+00:00",
+"title": "Приём платежей для онлайн-проектов: что предлагает platega.io Если вы запустили…",
+"link": "https://t.me/tginfo/4467",
+"score": 3.63,
+"tags": "#telegram #новости",
+"kind": "tg",
+"tok": [
+"platega",
+"telegram-бота",
+"если",
+"запустили",
+"можно",
+"монетизации",
+"настроить",
+"нужно",
+"онлайн-проектов",
+"онлайн-сервис",
+"оплаты",
+"платеж",
+"платежей",
+"предлагает",
+"принимать",
+"приём",
+"сайт"
+],
+"cve": []
+},
+{
+"t": "2026-12-13T03:11:14.196368+00:00",
+"title": "Слепые рейтинговые цифры (Саймон Сингх) - Numberphile",
+"link": "https://www.youtube.com/shorts/mOwEPoZfSpA",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"blind",
+"numberphile",
+"numbers",
+"ranking",
+"simon",
+"singh"
+],
+"cve": []
+},
+{
+"t": "2026-12-13T03:11:17.626241+00:00",
+"title": "Microsoft экстренно патчит еще одну 0-day-уязвимость в IIS",
+"link": "https://xakep.ru/2026/12/11/cve-2026-105519/",
+"score": 9.97,
+"tags": "#хакинг #новости",
+"kind": "rss",
+"tok": [
+"0-day-уязвимость",
+"microsoft",
+"одну",
+"патчит",
+"экстренно"
+],
+"cve": [
+"cve-2026-105519",
+"cve-2026-142748"
+]
 }
 ],
 "rubrics": {
