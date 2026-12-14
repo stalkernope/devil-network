@@ -12,6 +12,7 @@
 "https://cointelegraph.com/markets/bitcoin-etfs-third-largest-weekly-outflows-1-8-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/american-bitcoins-126m-profit-masks-mining-pressure-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/bitmine-6b-net-loss-eth-treasury-holdings?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/coinone-data-breach-phishing-identity-theft-customer-information?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -162,6 +163,7 @@
 "https://www.ransomware.live/id/RmluYWwgTm90aWNlIEJlZm9yZSBQdWJsaWNhdGlvbkBldmVyZXN0",
 "https://www.ransomware.live/id/TW9tZW50dW0gVGVsZWNvbUBFbmRab25l",
 "https://www.ransomware.live/id/TmF0aW9uYWwgSW5zdHJ1bWVudHMgQ29ycG9yYXRpb25ATjBu",
+"https://www.ransomware.live/id/UHJlZmFjZTogRGF0YSBCcmVhY2hlc0BIWUZMT0NL",
 "https://www.ransomware.live/id/VGV4YXMgSEhTQyAtIEZpbmFsIFdhcm5pbmcgJiBTYW1wbGVAQllPRA",
 "https://www.ransomware.live/id/VW5rbm93biAtIEdlcm1hbnlAVmV4eSBSYW5zb213YXJl",
 "https://www.securitylab.ru/news/579843.php",
@@ -275,6 +277,7 @@
 "https://xakep.ru/2026/11/13/n-able-0days/",
 "https://xakep.ru/2026/12/09/g-skill-site-malware/",
 "https://xakep.ru/2026/12/11/cve-2026-105519/",
+"https://xakep.ru/2026/12/14/hylo-exploit-bounty/",
 "tg:durov/553",
 "tg:durov/554",
 "tg:durov/556",
@@ -359,8 +362,8 @@
 "tg:true_secator/8902",
 "tg:true_secator/8906"
 ],
-"last_post": "2026-12-13T17:52:37.638573+00:00",
-"n": 344,
+"last_post": "2026-12-14T07:31:16.177283+00:00",
+"n": 347,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -376,115 +379,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-05T21:48:59.376742+00:00",
-"title": "Утечка данных бухгалтерского органа Гонконга раскрыла записи 110 000 человек",
-"link": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
-"score": 12.16,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"accounting",
-"body",
-"breach",
-"data",
-"exposes",
-"hong",
-"kong",
-"people",
-"records"
-],
-"cve": []
-},
-{
-"t": "2026-12-05T21:49:04.279720+00:00",
-"title": "Миллионы ПЛК подвергаются риску из-за 40 новых ошибок CODESYS",
-"link": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-"score": 8.62,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"bugs",
-"codesys",
-"from",
-"millions",
-"plcs",
-"risk"
-],
-"cve": []
-},
-{
-"t": "2026-12-05T21:49:18.169003+00:00",
-"title": "Вы проводите испытания своих хакботов под давлением/стендовыми испытаниями?",
-"link": "https://www.youtube.com/watch?v=jpKo5huNNxY",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"bench",
-"hackbots",
-"pressure",
-"test",
-"your"
-],
-"cve": []
-},
-{
-"t": "2026-12-06T03:04:16.231955+00:00",
-"title": "Mixpanel сообщает о новом нарушении безопасности, затрагивающем клиентов",
-"link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-"score": 8.97,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"breach",
-"customers",
-"discloses",
-"impacting",
-"mixpanel",
-"security"
-],
-"cve": []
-},
-{
-"t": "2026-12-06T03:04:22.017047+00:00",
-"title": "Правоохранительные органы ликвидировали кокаиновую сеть из Эквадора в Европу",
-"link": "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-dismantle-cocaine-network-ecuador-to-europe",
-"score": 7.15,
-"tags": "#даркнет #аресты #расследование",
-"kind": "rss",
-"tok": [
-"cocaine",
-"dismantle",
-"ecuador",
-"enforcement",
-"europe",
-"from",
-"network"
-],
-"cve": []
-},
-{
-"t": "2026-12-06T03:04:25.786491+00:00",
-"title": "Иран ограничивает снятие средств с банковских счетов на 8 криптовалютных биржах, поскольку риал ослабевает по отношению к доллару",
-"link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-"score": 7.08,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"against",
-"bank",
-"crypto",
-"dollar",
-"exchanges",
-"iran",
-"restricts",
-"rial",
-"weakens",
-"withdrawals"
-],
-"cve": []
-},
 {
 "t": "2026-12-06T11:58:14.232810+00:00",
 "title": "Minecraft встречает информационную безопасность",
@@ -1387,10 +1281,64 @@
 "viewer"
 ],
 "cve": []
+},
+{
+"t": "2026-12-14T07:31:07.706780+00:00",
+"title": "🏴‍☠️ Hyflock только что опубликовал новую жертву: Предисловие: Утечки данных",
+"link": "https://www.ransomware.live/id/UHJlZmFjZTogRGF0YSBCcmVhY2hlc0BIWUZMT0NL",
+"score": 10.44,
+"tags": "#ransomware #даркнет",
+"kind": "rss",
+"tok": [
+"breaches",
+"data",
+"hyflock",
+"just",
+"preface",
+"published",
+"victim"
+],
+"cve": []
+},
+{
+"t": "2026-12-14T07:31:12.529431+00:00",
+"title": "Владельцы биткойнов за неделю вывели 30 миллиардов долларов с квантово-уязвимых адресов",
+"link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"score": 9.08,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"addresses",
+"bitcoin",
+"holders",
+"moved",
+"quantum-vulnerable",
+"week"
+],
+"cve": []
+},
+{
+"t": "2026-12-14T07:31:16.177212+00:00",
+"title": "Криптопроект Hylo предложил хакеру 10% за возвращение средств после взлома на $9,86 млн",
+"link": "https://xakep.ru/2026/12/14/hylo-exploit-bounty/",
+"score": 8.97,
+"tags": "#хакинг #новости",
+"kind": "rss",
+"tok": [
+"hylo",
+"взлома",
+"возвращение",
+"криптопроект",
+"после",
+"предложил",
+"средств",
+"хакеру"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-12",
+"tip": "2026-12-14",
 "quiz": "2026-12-05",
 "term": "2026-12-13",
 "top_day": "2026-12-06"
