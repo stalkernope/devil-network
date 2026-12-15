@@ -50,6 +50,7 @@
 "https://habr.com/ru/articles/1105240/?utm_campaign=1105240&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1109554/?utm_campaign=1109554&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1112924/?utm_campaign=1112924&utm_source=habrahabr&utm_medium=rss",
+"https://hackread.com/akira-ransomware-hosting-provider-arrested-romania/",
 "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
 "https://hackread.com/kazu-ransomware-arrest-morocco-managemyhealth-breach/",
 "https://hackread.com/woolworths-database-breach-14m-customer-records/",
@@ -191,6 +192,7 @@
 "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/",
 "https://www.theverge.com/games/1036279/gta-vi-sales",
 "https://www.theverge.com/tech/1042409/1password-data-breach-leak",
+"https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
 "https://www.trmlabs.com/resources/blog/north-korea-has-stolen-usd-128-billion-in-crypto-usd-74-billion-of-it-in-2026",
 "https://www.youtube.com/shorts/-m7pPKq-f2o",
 "https://www.youtube.com/shorts/-mhIHhRz2Ew",
@@ -221,6 +223,7 @@
 "https://www.youtube.com/watch?v=-j15pqyZBZs",
 "https://www.youtube.com/watch?v=06Qjai8RQKw",
 "https://www.youtube.com/watch?v=3BmzS53iHiw",
+"https://www.youtube.com/watch?v=5SMxQaghDhU",
 "https://www.youtube.com/watch?v=5UFdprGfzhM",
 "https://www.youtube.com/watch?v=9U1b9RsmdWk",
 "https://www.youtube.com/watch?v=AdeIrffwzCY",
@@ -362,8 +365,8 @@
 "tg:true_secator/8902",
 "tg:true_secator/8906"
 ],
-"last_post": "2026-12-14T07:31:16.177283+00:00",
-"n": 347,
+"last_post": "2026-12-15T04:04:44.616391+00:00",
+"n": 350,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -379,163 +382,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-06T11:58:14.232810+00:00",
-"title": "Minecraft встречает информационную безопасность",
-"link": "https://www.youtube.com/shorts/J1DpMXlboWA",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"infosec",
-"meets",
-"minecraft"
-],
-"cve": []
-},
-{
-"t": "2026-12-06T11:58:18.469841+00:00",
-"title": "Обнаруженные ИИ слабости криптографии не являются «непосредственной угрозой», говорят Anthropic и OpenAI",
-"link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-"score": 10.7,
-"tags": "#крипта #web3",
-"kind": "rss",
-"tok": [
-"ai-found",
-"anthropic",
-"cryptography",
-"immediate",
-"openai",
-"threat",
-"weaknesses"
-],
-"cve": []
-},
-{
-"t": "2026-12-06T11:58:23.803973+00:00",
-"title": "Правоохранительные органы проследили за криптовалютной индустрией незаконного потокового вещания стоимостью в миллиарды евро",
-"link": "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-follow-crypto-money-trail-behind-billion-euro-illegal-streaming-industry",
-"score": 9.74,
-"tags": "#даркнет #аресты #расследование",
-"kind": "rss",
-"tok": [
-"behind",
-"billion-euro",
-"crypto",
-"enforcement",
-"follow",
-"illegal",
-"industry",
-"money",
-"streaming",
-"trail"
-],
-"cve": []
-},
-{
-"t": "2026-12-06T20:20:35.358620+00:00",
-"title": "Операция OPSON XV ликвидирует сети мошенничества с продуктами питания, конфисковав контрафактную продукцию на сумму 79 миллионов евро",
-"link": "https://www.europol.europa.eu/media-press/newsroom/news/operation-opson-xv-dismantles-food-fraud-networks-seizing-eur-79-million-in-counterfeit-products",
-"score": 9.84,
-"tags": "#даркнет #аресты #расследование",
-"kind": "rss",
-"tok": [
-"counterfeit",
-"dismantles",
-"food",
-"fraud",
-"million",
-"networks",
-"operation",
-"opson",
-"products",
-"seizing"
-],
-"cve": []
-},
-{
-"t": "2026-12-06T20:20:39.850439+00:00",
-"title": "Кибербезопасность никогда не останавливается",
-"link": "https://www.youtube.com/shorts/pqTjVXF_1jc",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"cybersecurity",
-"never",
-"stops"
-],
-"cve": []
-},
-{
-"t": "2026-12-06T20:20:45.876572+00:00",
-"title": "Гонконг: Расследуется утечка данных баптистской больницы Гонконга",
-"link": "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
-"score": 7.52,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"baptist",
-"breaches",
-"data",
-"hong",
-"hospital",
-"investigation",
-"kong",
-"under"
-],
-"cve": []
-},
-{
-"t": "2026-12-07T01:59:47.367086+00:00",
-"title": "Liberty Mutual investigates data breach after hackers email customers",
-"link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-"score": 11.69,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"after",
-"breach",
-"customers",
-"data",
-"email",
-"hackers",
-"investigates",
-"liberty",
-"mutual"
-],
-"cve": []
-},
-{
-"t": "2026-12-07T01:59:51.226169+00:00",
-"title": "19 arrested in EUR 153 million fuel fraud crackdown",
-"link": "https://www.europol.europa.eu/media-press/newsroom/news/19-arrested-in-eur-153-million-fuel-fraud-crackdown",
-"score": 10.68,
-"tags": "#даркнет #аресты #расследование",
-"kind": "rss",
-"tok": [
-"arrested",
-"crackdown",
-"fraud",
-"fuel",
-"million"
-],
-"cve": []
-},
-{
-"t": "2026-12-07T01:59:55.622508+00:00",
-"title": "Gaps Between Gaps - Numberphile",
-"link": "https://www.youtube.com/watch?v=Iv293b0fy_o",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"between",
-"gaps",
-"numberphile"
-],
-"cve": []
-},
 {
 "t": "2026-12-07T11:23:11.290381+00:00",
 "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
@@ -1333,6 +1179,57 @@
 "предложил",
 "средств",
 "хакеру"
+],
+"cve": []
+},
+{
+"t": "2026-12-15T04:04:35.924703+00:00",
+"title": "HackTheBox - Connected",
+"link": "https://www.youtube.com/watch?v=5SMxQaghDhU",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"connected",
+"hackthebox"
+],
+"cve": []
+},
+{
+"t": "2026-12-15T04:04:40.320838+00:00",
+"title": "Suspected Akira Ransomware Hosting Provider Arrested in Romania",
+"link": "https://hackread.com/akira-ransomware-hosting-provider-arrested-romania/",
+"score": 13.3,
+"tags": "#даркнет #утечки",
+"kind": "rss",
+"tok": [
+"akira",
+"arrested",
+"hosting",
+"provider",
+"ransomware",
+"romania",
+"suspected"
+],
+"cve": []
+},
+{
+"t": "2026-12-15T04:04:44.616358+00:00",
+"title": "A Record Year for Crypto Hacks, With Nearly USD 9 Billion Stolen | TRM Labs",
+"link": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+"score": 13.13,
+"tags": "#расследование #крипта",
+"kind": "rss",
+"tok": [
+"billion",
+"crypto",
+"hacks",
+"labs",
+"nearly",
+"record",
+"stolen",
+"with",
+"year"
 ],
 "cve": []
 }
