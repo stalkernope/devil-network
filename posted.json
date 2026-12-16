@@ -178,6 +178,7 @@
 "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
 "https://www.securityweek.com/brava-security-emerges-from-stealth-with-15-million-in-funding/",
 "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
+"https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
 "https://www.securityweek.com/exploited-outlook-zero-day-among-1094-flaws-patched-by-microsoft/",
 "https://www.securityweek.com/fbi-says-us-seized-1-2-billion-worth-of-cryptocurrency-stolen-from-binance/",
 "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
@@ -220,6 +221,7 @@
 "https://www.youtube.com/shorts/qh8Z6maFt4c",
 "https://www.youtube.com/shorts/v9sfKhXDOn0",
 "https://www.youtube.com/shorts/yydGYEnRKzg",
+"https://www.youtube.com/watch?v=-6PtAO-ERRA",
 "https://www.youtube.com/watch?v=-j15pqyZBZs",
 "https://www.youtube.com/watch?v=06Qjai8RQKw",
 "https://www.youtube.com/watch?v=3BmzS53iHiw",
@@ -281,6 +283,7 @@
 "https://xakep.ru/2026/12/09/g-skill-site-malware/",
 "https://xakep.ru/2026/12/11/cve-2026-105519/",
 "https://xakep.ru/2026/12/14/hylo-exploit-bounty/",
+"https://xakep.ru/2026/12/15/apexx-hack/",
 "tg:durov/553",
 "tg:durov/554",
 "tg:durov/556",
@@ -363,10 +366,12 @@
 "tg:true_secator/8891",
 "tg:true_secator/8896",
 "tg:true_secator/8902",
-"tg:true_secator/8906"
+"tg:true_secator/8906",
+"tg:true_secator/8915",
+"tg:true_secator/8916"
 ],
-"last_post": "2026-12-15T04:04:44.616391+00:00",
-"n": 350,
+"last_post": "2026-12-16T00:24:54.382322+00:00",
+"n": 353,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -382,80 +387,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-07T11:23:11.290381+00:00",
-"title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-"link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-"score": 12.13,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"actively",
-"azure",
-"cisa",
-"exploited",
-"microsoft",
-"vulnerability",
-"warns"
-],
-"cve": [
-"cve-2026-139934"
-]
-},
-{
-"t": "2026-12-07T11:23:15.781070+00:00",
-"title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-"link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-"score": 11.56,
-"tags": "#новости #кибербезопасность",
-"kind": "rss",
-"tok": [
-"active",
-"attack",
-"available",
-"cve-2026-145693",
-"exchange",
-"microsoft",
-"patch",
-"under",
-"with",
-"zero-day"
-],
-"cve": [
-"cve-2026-145693",
-"cve-2026-145693"
-]
-},
-{
-"t": "2026-12-07T11:23:19.568142+00:00",
-"title": "Новый способ связи с администрацией Telegram На сайте Telegram появилась новая страница…",
-"link": "https://t.me/tginfo/4465",
-"score": 7.65,
-"tags": "#telegram #новости",
-"kind": "tg",
-"tok": [
-"https",
-"telegram",
-"администрацией",
-"аккаунтам",
-"аккаунты",
-"были",
-"доступ",
-"которые",
-"новая",
-"новый",
-"пользователей",
-"потеряли",
-"появилась",
-"сайте",
-"своим",
-"связи",
-"скомпрометированы",
-"способ",
-"страница"
-],
-"cve": []
-},
 {
 "t": "2026-12-08T00:42:26.355278+00:00",
 "title": "Самое Гениальное Ограбление Банка в Истории",
@@ -1230,6 +1161,71 @@
 "stolen",
 "with",
 "year"
+],
+"cve": []
+},
+{
+"t": "2026-12-16T00:24:46.318440+00:00",
+"title": "Силовики частично добрались и до Akira , что удалось в ходе предпринятой международной…",
+"link": "https://t.me/true_secator/8915",
+"score": 6.37,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"akira",
+"dystopia",
+"operation",
+"добрались",
+"европола",
+"евроюста",
+"координации",
+"международной",
+"операции",
+"правоохранительных",
+"предпринятой",
+"силовики",
+"стран",
+"структур",
+"удалось",
+"участием",
+"ходе",
+"частично"
+],
+"cve": []
+},
+{
+"t": "2026-12-16T00:24:50.958417+00:00",
+"title": "How Hackers Turn AI Security Tools Into Weapons | Threat Wire",
+"link": "https://www.youtube.com/watch?v=-6PtAO-ERRA",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"hackers",
+"into",
+"security",
+"threat",
+"tools",
+"turn",
+"weapons",
+"wire"
+],
+"cve": []
+},
+{
+"t": "2026-12-16T00:24:54.382274+00:00",
+"title": "Хакеры похитили данные 500 000 пассажиров авиакомпании Ryanair",
+"link": "https://xakep.ru/2026/12/15/apexx-hack/",
+"score": 11.39,
+"tags": "#хакинг #новости",
+"kind": "rss",
+"tok": [
+"ryanair",
+"авиакомпании",
+"данные",
+"пассажиров",
+"похитили",
+"хакеры"
 ],
 "cve": []
 }
