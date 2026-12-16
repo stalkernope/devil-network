@@ -79,6 +79,7 @@
 "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
 "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
 "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
+"https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
 "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
 "https://therecord.media/city-of-osaka-japan-email-data-breach",
@@ -207,6 +208,7 @@
 "https://www.youtube.com/shorts/J1DpMXlboWA",
 "https://www.youtube.com/shorts/M7RDtnWsV4U",
 "https://www.youtube.com/shorts/PSDdF_Naz_M",
+"https://www.youtube.com/shorts/TNzjxU_yfbY",
 "https://www.youtube.com/shorts/Tr6yWDB0f0c",
 "https://www.youtube.com/shorts/WHOxCLffxP8",
 "https://www.youtube.com/shorts/eoE8WQALJrc",
@@ -368,10 +370,11 @@
 "tg:true_secator/8902",
 "tg:true_secator/8906",
 "tg:true_secator/8915",
-"tg:true_secator/8916"
+"tg:true_secator/8916",
+"tg:true_secator/8917"
 ],
-"last_post": "2026-12-16T00:24:54.382322+00:00",
-"n": 353,
+"last_post": "2026-12-16T11:53:26.826476+00:00",
+"n": 356,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -387,122 +390,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-08T00:42:26.355278+00:00",
-"title": "Самое Гениальное Ограбление Банка в Истории",
-"link": "https://www.youtube.com/watch?v=jNYTD00SXxM",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"банка",
-"гениальное",
-"истории",
-"ограбление",
-"самое"
-],
-"cve": []
-},
-{
-"t": "2026-12-08T00:42:30.463802+00:00",
-"title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-"link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-"score": 13.57,
-"tags": "#крипта #web3",
-"kind": "rss",
-"tok": [
-"awakens",
-"bitcoin",
-"called",
-"craig",
-"dormant",
-"fraud",
-"million",
-"moves",
-"wright"
-],
-"cve": []
-},
-{
-"t": "2026-12-08T00:42:34.569353+00:00",
-"title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
-"link": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
-"score": 10.81,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"billion",
-"hits",
-"method",
-"million",
-"security",
-"series",
-"valuation",
-"with"
-],
-"cve": []
-},
-{
-"t": "2026-12-08T11:20:14.017390+00:00",
-"title": "Ловушка с открытым исходным кодом под названием ArtexPot теперь задействуется в отношении…",
-"link": "https://t.me/true_secator/8887",
-"score": 8.23,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"artex",
-"artexpot",
-"взлома",
-"задействуется",
-"используя",
-"исходным",
-"кодом",
-"ловушка",
-"названием",
-"ответного",
-"открытым",
-"отношении",
-"платформе",
-"проникновение",
-"теперь",
-"тестирования",
-"уязвимость",
-"фреймворка"
-],
-"cve": []
-},
-{
-"t": "2026-12-08T11:20:18.794545+00:00",
-"title": "ContinuumCon in 2027!",
-"link": "https://www.youtube.com/watch?v=cmRi26X8i00",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"2027",
-"continuumcon"
-],
-"cve": []
-},
-{
-"t": "2026-12-08T11:20:23.377291+00:00",
-"title": "Australia Post discloses data breach affecting 5 million customers",
-"link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-"score": 10.68,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"affecting",
-"australia",
-"breach",
-"customers",
-"data",
-"discloses",
-"million",
-"post"
-],
-"cve": []
-},
 {
 "t": "2026-12-08T22:35:26.830953+00:00",
 "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
@@ -1228,10 +1115,89 @@
 "хакеры"
 ],
 "cve": []
+},
+{
+"t": "2026-12-16T11:53:19.533299+00:00",
+"title": "GitLab исправляет критическую уязвимость ExifTool, которая могла сделать возможным выполнение кода через созданные изображения",
+"link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+"score": 10.71,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"code",
+"could",
+"crafted",
+"critical",
+"enable",
+"execution",
+"exiftool",
+"flaw",
+"gitlab",
+"images",
+"patches",
+"that"
+],
+"cve": [
+"cve-2026-151084",
+"cve-2026-151084"
+]
+},
+{
+"t": "2026-12-16T11:53:22.985704+00:00",
+"title": "Спустя пять дней после публичного раскрытия хакеры воспользовались критической…",
+"link": "https://t.me/true_secator/8917",
+"score": 9.87,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"cve-2026-123903",
+"cvss",
+"vcenter",
+"vmware",
+"атаки",
+"аутентиф",
+"воспользовались",
+"дней",
+"критической",
+"обход",
+"после",
+"представляет",
+"применением",
+"публичного",
+"пять",
+"раскрытия",
+"собой",
+"спустя",
+"уязвимостью",
+"хакеры",
+"ходе"
+],
+"cve": [
+"cve-2026-123903",
+"cve-2026-123903",
+"cve-2026-123903",
+"cve-2026-123903",
+"cve-2026-123903",
+"cve-2026-123890"
+]
+},
+{
+"t": "2026-12-16T11:53:26.826418+00:00",
+"title": "Трюк с доставкой CrocoRat",
+"link": "https://www.youtube.com/shorts/TNzjxU_yfbY",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"crocorat",
+"delivery",
+"trick"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-14",
+"tip": "2026-12-16",
 "quiz": "2026-12-05",
 "term": "2026-12-13",
 "top_day": "2026-12-06"
