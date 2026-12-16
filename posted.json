@@ -15,6 +15,7 @@
 "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/bitmine-6b-net-loss-eth-treasury-holdings?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/coinone-data-breach-phishing-identity-theft-customer-information?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/us-seeks-11b-crypto-stolen-north-korea-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/wrapped-monero-token-crashes-998-amid-suspected-135m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -79,6 +80,7 @@
 "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
 "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
 "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
+"https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
 "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
 "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
@@ -371,10 +373,11 @@
 "tg:true_secator/8906",
 "tg:true_secator/8915",
 "tg:true_secator/8916",
-"tg:true_secator/8917"
+"tg:true_secator/8917",
+"tg:true_secator/8920"
 ],
-"last_post": "2026-12-16T11:53:26.826476+00:00",
-"n": 356,
+"last_post": "2026-12-16T20:54:34.782906+00:00",
+"n": 359,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1194,12 +1197,85 @@
 "trick"
 ],
 "cve": []
+},
+{
+"t": "2026-12-16T20:54:27.778732+00:00",
+"title": "Cisco раскрывает активно эксплуатируемую уязвимость CVSS 10.0 VPN RCE в межсетевых экранах ASA и FTD",
+"link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+"score": 14.59,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"actively",
+"cisco",
+"cvss",
+"discloses",
+"exploited",
+"firewalls",
+"flaw"
+],
+"cve": [
+"cve-2026-131524"
+]
+},
+{
+"t": "2026-12-16T20:54:31.347942+00:00",
+"title": "Drift Foundation заявляет, что усилия по восстановлению будут продолжены, несмотря на закрытие Velocity",
+"link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"score": 11.59,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"closure",
+"continue",
+"despite",
+"drift",
+"efforts",
+"foundation",
+"recovery",
+"says",
+"velocity",
+"will"
+],
+"cve": []
+},
+{
+"t": "2026-12-16T20:54:34.782827+00:00",
+"title": "Злоумышленники используют недавно исправленную уязвимость в межсетевом экране…",
+"link": "https://t.me/true_secator/8920",
+"score": 4.83,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"fortinet",
+"fortiweb",
+"lava",
+"активность",
+"веб-приложений",
+"вредоносную",
+"злоумышленники",
+"используют",
+"исправленную",
+"исследователи",
+"которой",
+"межсетевом",
+"недавно",
+"обнаружили",
+"предоставить",
+"уязвимость",
+"цель",
+"экране"
+],
+"cve": [
+"cve-2026-142383",
+"cve-2025-64446"
+]
 }
 ],
 "rubrics": {
 "tip": "2026-12-16",
 "quiz": "2026-12-05",
 "term": "2026-12-13",
-"top_day": "2026-12-06"
+"top_day": "2026-12-16"
 }
 }
