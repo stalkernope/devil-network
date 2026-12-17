@@ -15,6 +15,7 @@
 "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/bitmine-6b-net-loss-eth-treasury-holdings?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/coinone-data-breach-phishing-identity-theft-customer-information?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/us-seeks-11b-crypto-stolen-north-korea-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -262,6 +263,7 @@
 "https://www.youtube.com/watch?v=cN4Uez-PZmM",
 "https://www.youtube.com/watch?v=c_ioEqX7NFE",
 "https://www.youtube.com/watch?v=cmRi26X8i00",
+"https://www.youtube.com/watch?v=d7V_0Csi1fY",
 "https://www.youtube.com/watch?v=exEBYWtSkM0",
 "https://www.youtube.com/watch?v=jNYTD00SXxM",
 "https://www.youtube.com/watch?v=jpKo5huNNxY",
@@ -382,10 +384,12 @@
 "tg:true_secator/8917",
 "tg:true_secator/8918",
 "tg:true_secator/8919",
-"tg:true_secator/8920"
+"tg:true_secator/8920",
+"tg:true_secator/8921",
+"tg:true_secator/8922"
 ],
-"last_post": "2026-12-17T07:48:55.093036+00:00",
-"n": 365,
+"last_post": "2026-12-17T14:57:26.304224+00:00",
+"n": 368,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1284,11 +1288,74 @@
 "хостинг-провайдер"
 ],
 "cve": []
+},
+{
+"t": "2026-12-17T14:57:18.375656+00:00",
+"title": "Кража криптовалюты достигнет рекордных 10 миллиардов долларов в 2026 году, поскольку ИИ меняет угрозы безопасности: Chainaанализ",
+"link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"score": 11.53,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"2026",
+"chainalysis",
+"crypto",
+"hits",
+"record",
+"reshapes",
+"security",
+"theft",
+"threats"
+],
+"cve": []
+},
+{
+"t": "2026-12-17T14:57:22.051225+00:00",
+"title": "Федеральное управление информационной безопасности Германии (BSI) рассылает…",
+"link": "https://t.me/true_secator/8922",
+"score": 3.11,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"android",
+"keenadu",
+"безопасности",
+"вредоносным",
+"германии",
+"зараженных",
+"информационной",
+"наруш",
+"непосредственно",
+"после",
+"предупреждения",
+"рассылает",
+"того",
+"удалось",
+"управление",
+"устройства",
+"федеральное"
+],
+"cve": []
+},
+{
+"t": "2026-12-17T14:57:26.304151+00:00",
+"title": "КАК ФСБ НАШЛИ КОРОЛЯ ДАРКНЕТА СПУСТЯ 13 ЛЕТ",
+"link": "https://www.youtube.com/watch?v=d7V_0Csi1fY",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"даркнета",
+"короля",
+"нашли",
+"спустя"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-17",
-"quiz": "2026-12-05",
+"quiz": "2026-12-17",
 "term": "2026-12-13",
 "top_day": "2026-12-16"
 }
