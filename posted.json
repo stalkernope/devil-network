@@ -89,6 +89,7 @@
 "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
 "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+"https://therecord.media/canada-alberta-cyberattack-data",
 "https://therecord.media/city-of-osaka-japan-email-data-breach",
 "https://therecord.media/queens-library-ransomware-causes-disruptions",
 "https://therecord.media/stolen-binance-crypto-recovered-doj-facestealer-disrupted",
@@ -159,6 +160,7 @@
 "https://www.europol.europa.eu/media-press/newsroom/news/64-million-victim-datasets-secured-in-international-operation-against-malware-networks",
 "https://www.europol.europa.eu/media-press/newsroom/news/almost-50-arrested-police-target-western-balkan-network-linked-to-killings",
 "https://www.europol.europa.eu/media-press/newsroom/news/european-and-ecuadorian-cooperation-leads-to-20-arrests-in-major-hit-against-drug-trafficking",
+"https://www.europol.europa.eu/media-press/newsroom/news/fake-carriers-real-losses-organised-crime-exploits-europes-freight-platforms",
 "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-dismantle-cocaine-network-ecuador-to-europe",
 "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-follow-crypto-money-trail-behind-billion-euro-illegal-streaming-industry",
 "https://www.europol.europa.eu/media-press/newsroom/news/operation-opson-xv-dismantles-food-fraud-networks-seizing-eur-79-million-in-counterfeit-products",
@@ -386,10 +388,11 @@
 "tg:true_secator/8919",
 "tg:true_secator/8920",
 "tg:true_secator/8921",
-"tg:true_secator/8922"
+"tg:true_secator/8922",
+"tg:true_secator/8923"
 ],
-"last_post": "2026-12-17T14:57:26.304224+00:00",
-"n": 368,
+"last_post": "2026-12-17T19:39:51.502306+00:00",
+"n": 371,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1351,12 +1354,86 @@
 "спустя"
 ],
 "cve": []
+},
+{
+"t": "2026-12-17T19:39:43.652745+00:00",
+"title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+"link": "https://therecord.media/canada-alberta-cyberattack-data",
+"score": 10.81,
+"tags": "#даркнет #кибервойна",
+"kind": "rss",
+"tok": [
+"alberta",
+"canada",
+"citizen",
+"cyberattack",
+"data",
+"during",
+"province",
+"says",
+"stolen"
+],
+"cve": []
+},
+{
+"t": "2026-12-17T19:39:47.835592+00:00",
+"title": "Fake carriers, real losses: organised crime exploits Europe's freight platforms",
+"link": "https://www.europol.europa.eu/media-press/newsroom/news/fake-carriers-real-losses-organised-crime-exploits-europes-freight-platforms",
+"score": 9.93,
+"tags": "#даркнет #аресты #расследование",
+"kind": "rss",
+"tok": [
+"carriers",
+"crime",
+"europe",
+"exploits",
+"fake",
+"freight",
+"losses",
+"organised",
+"platforms",
+"real"
+],
+"cve": []
+},
+{
+"t": "2026-12-17T19:39:51.502224+00:00",
+"title": "В среду Microsoft предупредила клиентов о том, что злоумышленники теперь используют…",
+"link": "https://t.me/true_secator/8923",
+"score": 8.39,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"http",
+"microsoft",
+"windows",
+"высокой",
+"драйвере",
+"злоумышленники",
+"используют",
+"исправленную",
+"клиентов",
+"недавно",
+"получила",
+"предупредила",
+"серьезности",
+"среду",
+"степени",
+"теперь",
+"уязвимость",
+"ядра"
+],
+"cve": [
+"cve-2026-145705",
+"cve-2026-145705",
+"cve-2026-145705"
+]
 }
 ],
 "rubrics": {
 "tip": "2026-12-17",
 "quiz": "2026-12-17",
 "term": "2026-12-13",
-"top_day": "2026-12-16"
+"top_day": "2026-12-17"
 }
 }
