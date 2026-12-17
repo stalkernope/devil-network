@@ -52,6 +52,7 @@
 "https://habr.com/ru/articles/1105240/?utm_campaign=1105240&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1109554/?utm_campaign=1109554&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1112924/?utm_campaign=1112924&utm_source=habrahabr&utm_medium=rss",
+"https://habr.com/ru/articles/1121176/?utm_campaign=1121176&utm_source=habrahabr&utm_medium=rss",
 "https://hackread.com/akira-ransomware-hosting-provider-arrested-romania/",
 "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
 "https://hackread.com/kazu-ransomware-arrest-morocco-managemyhealth-breach/",
@@ -82,7 +83,9 @@
 "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
 "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
 "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+"https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
 "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+"https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
 "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
 "https://therecord.media/city-of-osaka-japan-email-data-breach",
@@ -377,10 +380,12 @@
 "tg:true_secator/8915",
 "tg:true_secator/8916",
 "tg:true_secator/8917",
+"tg:true_secator/8918",
+"tg:true_secator/8919",
 "tg:true_secator/8920"
 ],
-"last_post": "2026-12-17T01:43:57.171265+00:00",
-"n": 362,
+"last_post": "2026-12-17T07:48:55.093036+00:00",
+"n": 365,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -396,67 +401,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-09T07:12:06.691507+00:00",
-"title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-"link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-"score": 11.55,
-"tags": "#расследования #хакеры",
-"kind": "rss",
-"tok": [
-"exchange",
-"flaws",
-"microsoft",
-"patches",
-"warns",
-"zero-day"
-],
-"cve": []
-},
-{
-"t": "2026-12-09T07:12:11.105588+00:00",
-"title": "Two convicted child sexual offenders arrested thanks to EU Most Wanted campaign",
-"link": "https://www.europol.europa.eu/media-press/newsroom/news/two-convicted-child-sexual-offenders-arrested-thanks-to-eu-most-wanted-campaign",
-"score": 7.91,
-"tags": "#даркнет #аресты #расследование",
-"kind": "rss",
-"tok": [
-"arrested",
-"campaign",
-"child",
-"convicted",
-"most",
-"offenders",
-"sexual",
-"thanks",
-"wanted"
-],
-"cve": []
-},
-{
-"t": "2026-12-09T07:12:14.830890+00:00",
-"title": "Locked out of your Telegram account? We’ve set up a recovery page to help you get back…",
-"link": "https://t.me/durov/583",
-"score": 6.23,
-"tags": "#telegram #Дуров",
-"kind": "tg",
-"tok": [
-"account",
-"back",
-"finally",
-"from",
-"help",
-"https",
-"locked",
-"page",
-"recovery",
-"restore",
-"retire",
-"telegram",
-"your"
-],
-"cve": []
-},
 {
 "t": "2026-12-09T22:32:09.696055+00:00",
 "title": "Исправления NemesIIS недостаточно",
@@ -1267,10 +1211,83 @@
 "wave"
 ],
 "cve": []
+},
+{
+"t": "2026-12-17T07:48:46.673739+00:00",
+"title": "Продолжаем обзор Kaspersky Security Bulletin 2026 с аналитикой по самым важным событиям и…",
+"link": "https://t.me/true_secator/8919",
+"score": 2.48,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"2026",
+"apt-атак",
+"bulletin",
+"great",
+"kaspersky",
+"security",
+"активность",
+"аналитикой",
+"важным",
+"кибербезопасности",
+"команды",
+"мире",
+"обзор",
+"отслеживают",
+"продолжаем",
+"самым",
+"сложных",
+"событиям",
+"трендам",
+"целевых",
+"эксперты"
+],
+"cve": []
+},
+{
+"t": "2026-12-17T07:48:51.680011+00:00",
+"title": "Drupal предупреждает об активно используемой критической ошибке JSON:API, которая может раскрыть данные с ограниченным доступом",
+"link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+"score": 12.91,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"actively",
+"critical",
+"data",
+"drupal",
+"exploited",
+"expose",
+"flaw",
+"json",
+"restricted",
+"that",
+"warns"
+],
+"cve": []
+},
+{
+"t": "2026-12-17T07:48:55.092967+00:00",
+"title": "Хостинг-провайдер AdminVPS сообщил об инциденте с уязвимостью в личном кабинете клиентов",
+"link": "https://habr.com/ru/articles/1121176/?utm_campaign=1121176&utm_source=habrahabr&utm_medium=rss",
+"score": 10.9,
+"tags": "#ИБ",
+"kind": "rss",
+"tok": [
+"adminvps",
+"инциденте",
+"кабинете",
+"клиентов",
+"личном",
+"сообщил",
+"уязвимостью",
+"хостинг-провайдер"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-16",
+"tip": "2026-12-17",
 "quiz": "2026-12-05",
 "term": "2026-12-13",
 "top_day": "2026-12-16"
