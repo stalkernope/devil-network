@@ -8,6 +8,7 @@
 "CVE-2026-80325",
 "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
 "https://cointelegraph.com/magazine/binances-65b-freeze-order-hong-kong-suspicious-of-hype-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/markets/bitcoin-etfs-13b-biggest-weekly-outflow-late-june?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/markets/bitcoin-etfs-third-largest-weekly-outflows-1-8-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -150,6 +151,7 @@
 "https://www.coindesk.com/policy/2026/11/12/north-korea-s-binance-hack-faces-u-s-crackdown-as-doj-targets-usd1-2-billion-in-stolen-crypto",
 "https://www.coindesk.com/tech/2026/11/16/lighter-suspends-all-withdrawals-after-usd10-4-million-crypto-exploit",
 "https://www.coindesk.com/tech/2026/11/22/bitcoin-s-quantum-security-challenge-extends-to-bridges-custodians-and-millions-of-coins",
+"https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
 "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
 "https://www.darkreading.com/mobile-security/arcticrat-cybercrime-gang-profiles-victim-finances-ai",
 "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
@@ -262,6 +264,7 @@
 "https://www.youtube.com/watch?v=ZCu5KGpCl68",
 "https://www.youtube.com/watch?v=_pOVxB2pi4c",
 "https://www.youtube.com/watch?v=abDF1dmWFdE",
+"https://www.youtube.com/watch?v=c6LI4LrQDDM",
 "https://www.youtube.com/watch?v=cN4Uez-PZmM",
 "https://www.youtube.com/watch?v=c_ioEqX7NFE",
 "https://www.youtube.com/watch?v=cmRi26X8i00",
@@ -391,8 +394,8 @@
 "tg:true_secator/8922",
 "tg:true_secator/8923"
 ],
-"last_post": "2026-12-17T19:39:51.502306+00:00",
-"n": 371,
+"last_post": "2026-12-17T23:07:07.707652+00:00",
+"n": 374,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -408,57 +411,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-09T22:32:09.696055+00:00",
-"title": "Исправления NemesIIS недостаточно",
-"link": "https://www.youtube.com/shorts/Tr6yWDB0f0c",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"enough",
-"nemesiis",
-"patching"
-],
-"cve": []
-},
-{
-"t": "2026-12-09T22:32:15.003603+00:00",
-"title": "Генеральный прокурор Канзаса урегулировал иск о нарушении данных с Университетом Бейкера на сумму 50 000 долларов",
-"link": "https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/",
-"score": 10.82,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"attorney",
-"baker",
-"breach",
-"data",
-"general",
-"kansas",
-"lawsuit",
-"settles",
-"university",
-"with"
-],
-"cve": []
-},
-{
-"t": "2026-12-09T22:32:18.481670+00:00",
-"title": "Сайт G.Skill взломали для распространения малвари",
-"link": "https://xakep.ru/2026/12/09/g-skill-site-malware/",
-"score": 8.99,
-"tags": "#хакинг #новости",
-"kind": "rss",
-"tok": [
-"skill",
-"взломали",
-"малвари",
-"распространения",
-"сайт"
-],
-"cve": []
-},
 {
 "t": "2026-12-10T10:50:50.394687+00:00",
 "title": "Новичок среди вымогателей под названием Emperador использует подписанный Microsoft…",
@@ -1428,6 +1380,63 @@
 "cve-2026-145705",
 "cve-2026-145705"
 ]
+},
+{
+"t": "2026-12-17T23:06:57.418298+00:00",
+"title": "У программного обеспечения, работающего в Интернете, есть проблемы с безопасностью | Угроза провода",
+"link": "https://www.youtube.com/watch?v=c6LI4LrQDDM",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"internet",
+"problem",
+"running",
+"security",
+"software",
+"threat",
+"wire"
+],
+"cve": []
+},
+{
+"t": "2026-12-17T23:07:01.785419+00:00",
+"title": "Рекордный сбор северокорейских хакеров в 8 миллиардов долларов, IPO ИИ может ударить по криптовалюте: Asia Express",
+"link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"score": 12.14,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"asia",
+"could",
+"crypto",
+"express",
+"hackers",
+"haul",
+"ipos",
+"korean",
+"north",
+"record"
+],
+"cve": []
+},
+{
+"t": "2026-12-17T23:07:07.707583+00:00",
+"title": "Abbott пострадала от утечки данных более 14 миллионов раз и отзыва устройств класса 1",
+"link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+"score": 10.39,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"abbott",
+"breach",
+"class",
+"data",
+"device",
+"recall",
+"suffers"
+],
+"cve": []
 }
 ],
 "rubrics": {
