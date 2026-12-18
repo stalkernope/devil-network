@@ -103,6 +103,7 @@
 "https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations/",
 "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
 "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
+"https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
 "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/",
 "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
 "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
@@ -198,6 +199,7 @@
 "https://www.securityweek.com/exploited-outlook-zero-day-among-1094-flaws-patched-by-microsoft/",
 "https://www.securityweek.com/fbi-says-us-seized-1-2-billion-worth-of-cryptocurrency-stolen-from-binance/",
 "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+"https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
 "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
 "https://www.securityweek.com/in-other-news-trezor-implant-llmjacking-bills-hit-1m-sap-flaws-weaponized-within-days/",
 "https://www.securityweek.com/is-ai-making-us-worse-at-cybersecurity/",
@@ -398,10 +400,11 @@
 "tg:true_secator/8921",
 "tg:true_secator/8922",
 "tg:true_secator/8923",
-"tg:true_secator/8924"
+"tg:true_secator/8924",
+"tg:true_secator/8927"
 ],
-"last_post": "2026-12-18T08:40:10.219943+00:00",
-"n": 380,
+"last_post": "2026-12-18T15:23:00.745777+00:00",
+"n": 383,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -417,66 +420,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-10T10:50:50.394687+00:00",
-"title": "Новичок среди вымогателей под названием Emperador использует подписанный Microsoft…",
-"link": "https://t.me/true_secator/8896",
-"score": 5.61,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"emperador",
-"microsoft",
-"systemkiller",
-"безопасности",
-"вымогателей",
-"инструмент",
-"использует",
-"который",
-"названием",
-"новичок",
-"отключать",
-"подписанный",
-"прежде",
-"продукты",
-"производителей",
-"способен",
-"среди",
-"шифровать"
-],
-"cve": []
-},
-{
-"t": "2026-12-10T10:50:55.062429+00:00",
-"title": "nemesIIS",
-"link": "https://www.youtube.com/watch?v=wQmqdYomwac",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"nemesiis"
-],
-"cve": []
-},
-{
-"t": "2026-12-10T10:50:59.117819+00:00",
-"title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-"link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-"score": 14.84,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"attacks",
-"cisco",
-"email",
-"exploited",
-"gateway",
-"secure",
-"warns",
-"zero-day"
-],
-"cve": []
-},
 {
 "t": "2026-12-11T04:16:02.549142+00:00",
 "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
@@ -1559,12 +1502,81 @@
 "stripe"
 ],
 "cve": []
+},
+{
+"t": "2026-12-18T15:22:52.873771+00:00",
+"title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+"link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+"score": 11.65,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"390k",
+"affects",
+"breach",
+"crypto",
+"deloitte",
+"gemini",
+"google",
+"news",
+"other",
+"record",
+"theft",
+"titanium"
+],
+"cve": []
+},
+{
+"t": "2026-12-18T15:22:57.376296+00:00",
+"title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+"link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+"score": 9.16,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"attacks",
+"barracuda",
+"exploited",
+"vulnerability",
+"zero-day"
+],
+"cve": []
+},
+{
+"t": "2026-12-18T15:23:00.745693+00:00",
+"title": "Ранее уже упоминали, но остановимся подробнее. В начале этого месяца была обнаружена…",
+"link": "https://t.me/true_secator/8927",
+"score": 6.8,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"была",
+"внедрять",
+"вредоносным",
+"драйвер",
+"использовать",
+"клавиатуры",
+"месяца",
+"начале",
+"обнаружена",
+"остановимся",
+"подробнее",
+"позволяющая",
+"ранее",
+"распространенный",
+"сайтам",
+"серьезная",
+"упоминали",
+"уязвимость",
+"этого"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-18",
 "quiz": "2026-12-17",
-"term": "2026-12-13",
+"term": "2026-12-18",
 "top_day": "2026-12-17"
 }
 }
