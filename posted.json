@@ -99,6 +99,7 @@
 "https://therecord.media/us-issues-more-sanctions-against-prince-group-scammers",
 "https://www.bleepingcomputer.com/news/apple/railway-breach-leads-to-740-000-in-fraudulent-ai-charges/",
 "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
+"https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
 "https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations/",
 "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
 "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
@@ -134,6 +135,7 @@
 "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
 "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
 "https://www.bleepingcomputer.com/news/security/zyxel-fixes-zero-day-exploited-to-hack-nearly-1-000-network-switches/",
+"https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/",
 "https://www.chainalysis.com/blog/chainalysis-response-mercado-bitcoin/",
 "https://www.coindesk.com/business/2026/11/07/gnosis-pay-breach-exposes-card-numbers-home-addresses-and-linked-crypto-wallets",
 "https://www.coindesk.com/business/2026/11/07/u-s-treasury-moves-to-cut-off-crypto-exchange-mexc-over-usd16-billion-in-alleged-illicit-flows",
@@ -224,6 +226,7 @@
 "https://www.youtube.com/shorts/TNzjxU_yfbY",
 "https://www.youtube.com/shorts/Tr6yWDB0f0c",
 "https://www.youtube.com/shorts/WHOxCLffxP8",
+"https://www.youtube.com/shorts/Z7rI-vjfLvo",
 "https://www.youtube.com/shorts/eoE8WQALJrc",
 "https://www.youtube.com/shorts/fQiZUwyzT1w",
 "https://www.youtube.com/shorts/fUpxDhC_I5k",
@@ -397,8 +400,8 @@
 "tg:true_secator/8923",
 "tg:true_secator/8924"
 ],
-"last_post": "2026-12-18T02:22:27.589987+00:00",
-"n": 377,
+"last_post": "2026-12-18T08:40:10.219943+00:00",
+"n": 380,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1507,10 +1510,59 @@
 "wallet"
 ],
 "cve": []
+},
+{
+"t": "2026-12-18T08:40:01.960768+00:00",
+"title": "1Password links November security breach to fake job interview",
+"link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+"score": 9.5,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"1password",
+"breach",
+"fake",
+"interview",
+"links",
+"november",
+"security"
+],
+"cve": []
+},
+{
+"t": "2026-12-18T08:40:06.362313+00:00",
+"title": "Crypto Theft Tops $10 Billion Amid Rising Nation-State and AI Threats",
+"link": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/",
+"score": 7.84,
+"tags": "#расследование #крипта #даркнет",
+"kind": "rss",
+"tok": [
+"amid",
+"billion",
+"crypto",
+"nation-state",
+"rising",
+"theft",
+"threats",
+"tops"
+],
+"cve": []
+},
+{
+"t": "2026-12-18T08:40:10.219880+00:00",
+"title": "Stripe as C2?",
+"link": "https://www.youtube.com/shorts/Z7rI-vjfLvo",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"stripe"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-17",
+"tip": "2026-12-18",
 "quiz": "2026-12-17",
 "term": "2026-12-13",
 "top_day": "2026-12-17"
