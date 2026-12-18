@@ -49,6 +49,7 @@
 "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
 "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
 "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+"https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
 "https://habr.com/ru/articles/1104742/?utm_campaign=1104742&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1104926/?utm_campaign=1104926&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1105192/?utm_campaign=1105192&utm_source=habrahabr&utm_medium=rss",
@@ -91,6 +92,7 @@
 "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
 "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+"https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
 "https://therecord.media/canada-alberta-cyberattack-data",
 "https://therecord.media/city-of-osaka-japan-email-data-breach",
 "https://therecord.media/queens-library-ransomware-causes-disruptions",
@@ -215,6 +217,7 @@
 "https://www.trmlabs.com/resources/blog/north-korea-has-stolen-usd-128-billion-in-crypto-usd-74-billion-of-it-in-2026",
 "https://www.youtube.com/shorts/-m7pPKq-f2o",
 "https://www.youtube.com/shorts/-mhIHhRz2Ew",
+"https://www.youtube.com/shorts/1Wr-ofTIT8s",
 "https://www.youtube.com/shorts/33_jJ4kIxfc",
 "https://www.youtube.com/shorts/4Wut2JZgJ8E",
 "https://www.youtube.com/shorts/5USn1bdtvJU",
@@ -403,8 +406,8 @@
 "tg:true_secator/8924",
 "tg:true_secator/8927"
 ],
-"last_post": "2026-12-18T15:23:00.745777+00:00",
-"n": 383,
+"last_post": "2026-12-18T23:32:56.677986+00:00",
+"n": 386,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1569,6 +1572,67 @@
 "упоминали",
 "уязвимость",
 "этого"
+],
+"cve": []
+},
+{
+"t": "2026-12-18T23:32:49.000825+00:00",
+"title": "NemesIIS добавлен в CISA KEV в прямом эфире",
+"link": "https://www.youtube.com/shorts/1Wr-ofTIT8s",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"added",
+"cisa",
+"live",
+"nemesiis",
+"stream"
+],
+"cve": []
+},
+{
+"t": "2026-12-18T23:32:52.495745+00:00",
+"title": "Британское налоговое агентство подверглось хакерской атаке и так и не сообщило 8,5 миллионам человек, что их данные были украдены",
+"link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+"score": 16.04,
+"tags": "#даркнет #кибервойна",
+"kind": "rss",
+"tok": [
+"agency",
+"british",
+"data",
+"hacked",
+"million",
+"never",
+"people",
+"stolen",
+"their",
+"told"
+],
+"cve": [
+"cve-2017-10271"
+]
+},
+{
+"t": "2026-12-18T23:32:56.677916+00:00",
+"title": "Крипто-кражи превысили рекордные 10 миллиардов долларов в 2026 году, большая часть из которых принадлежит Северной Корее",
+"link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+"score": 11.2,
+"tags": "#крипта #web3",
+"kind": "rss",
+"tok": [
+"2026",
+"behind",
+"billion",
+"crypto",
+"korea",
+"most",
+"north",
+"record",
+"thefts",
+"topped",
+"with"
 ],
 "cve": []
 }
