@@ -48,6 +48,7 @@
 "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
 "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
 "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+"https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
 "https://habr.com/ru/articles/1104742/?utm_campaign=1104742&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1104926/?utm_campaign=1104926&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1105192/?utm_campaign=1105192&utm_source=habrahabr&utm_medium=rss",
@@ -257,6 +258,7 @@
 "https://www.youtube.com/watch?v=PjGlt3y-Nco",
 "https://www.youtube.com/watch?v=Q-e9L6ECpgM",
 "https://www.youtube.com/watch?v=Q-vcYjBlAR0",
+"https://www.youtube.com/watch?v=Tu0mSjyghaU",
 "https://www.youtube.com/watch?v=UOmlck8Q148",
 "https://www.youtube.com/watch?v=ViT2FOEr6EI",
 "https://www.youtube.com/watch?v=XJ8zqsz4xvw",
@@ -392,10 +394,11 @@
 "tg:true_secator/8920",
 "tg:true_secator/8921",
 "tg:true_secator/8922",
-"tg:true_secator/8923"
+"tg:true_secator/8923",
+"tg:true_secator/8924"
 ],
-"last_post": "2026-12-17T23:07:07.707652+00:00",
-"n": 374,
+"last_post": "2026-12-18T02:22:27.589987+00:00",
+"n": 377,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1435,6 +1438,73 @@
 "device",
 "recall",
 "suffers"
+],
+"cve": []
+},
+{
+"t": "2026-12-18T02:22:19.416474+00:00",
+"title": "Исследователи F6 представили аналитику по ransomware на российском направлении за 2026…",
+"link": "https://t.me/true_secator/8924",
+"score": 6.01,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"2026",
+"ransomware",
+"аналитику",
+"атак",
+"вайперов",
+"впервые",
+"использованием",
+"исследователи",
+"количество",
+"компании",
+"направлении",
+"общее",
+"представили",
+"российские",
+"российском",
+"уменьшилось"
+],
+"cve": []
+},
+{
+"t": "2026-12-18T02:22:23.633185+00:00",
+"title": "Why the Internet Keeps Breaking | Threat Wire",
+"link": "https://www.youtube.com/watch?v=Tu0mSjyghaU",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"breaking",
+"internet",
+"keeps",
+"threat",
+"wire"
+],
+"cve": []
+},
+{
+"t": "2026-12-18T02:22:27.589906+00:00",
+"title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+"link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+"score": 10.09,
+"tags": "#крипта #web3",
+"kind": "rss",
+"tok": [
+"again",
+"bitcoin",
+"customer",
+"data",
+"exposed",
+"ledger",
+"maker",
+"reviews",
+"this",
+"through",
+"time",
+"vendor",
+"wallet"
 ],
 "cve": []
 }
