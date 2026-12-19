@@ -38,6 +38,7 @@
 "https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack/",
 "https://databreaches.net/2026/12/11/rockwood-teachers-report-thousands-stolen-from-anthem-health-savings-accounts/",
 "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/",
+"https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -295,6 +296,7 @@
 "https://www.youtube.com/watch?v=smdOz8LQNC0",
 "https://www.youtube.com/watch?v=tEfNgifejKc",
 "https://www.youtube.com/watch?v=tWIv2mgeLxw",
+"https://www.youtube.com/watch?v=uOl963VB3oA",
 "https://www.youtube.com/watch?v=vCAD3W43lIk",
 "https://www.youtube.com/watch?v=w2A52-dhO9E",
 "https://www.youtube.com/watch?v=wQmqdYomwac",
@@ -407,10 +409,11 @@
 "tg:true_secator/8923",
 "tg:true_secator/8924",
 "tg:true_secator/8926",
-"tg:true_secator/8927"
+"tg:true_secator/8927",
+"tg:true_secator/8928"
 ],
-"last_post": "2026-12-19T02:42:47.605519+00:00",
-"n": 389,
+"last_post": "2026-12-19T08:40:30.019771+00:00",
+"n": 392,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -426,75 +429,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-11T04:16:02.549142+00:00",
-"title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-"link": "https://isc.sans.edu/diary/rss/33604",
-"score": 12.32,
-"tags": "#угрозы",
-"kind": "rss",
-"tok": [
-"10th",
-"best",
-"gift",
-"give",
-"holiday",
-"network",
-"season",
-"secure",
-"this"
-],
-"cve": [
-"cve-2024-12847"
-]
-},
-{
-"t": "2026-12-11T04:16:06.308556+00:00",
-"title": "В продолжение материала: Turntag - это небольшой набор скриптов на Python , построенных…",
-"link": "https://t.me/true_secator/8902",
-"score": 6.08,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"python",
-"rockwell",
-"turntag",
-"библиотеки",
-"взаимодействия",
-"доступной",
-"использует",
-"контроллерами",
-"материала",
-"набор",
-"небольшой",
-"никаких",
-"основе",
-"построенных",
-"продолжение",
-"свободно",
-"скриптов"
-],
-"cve": []
-},
-{
-"t": "2026-12-11T04:16:11.048871+00:00",
-"title": "Stop Lateral Movement at the First Switch (with live demo)",
-"link": "https://www.youtube.com/watch?v=_pOVxB2pi4c",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"demo",
-"first",
-"lateral",
-"live",
-"movement",
-"stop",
-"switch",
-"with"
-],
-"cve": []
-},
 {
 "t": "2026-12-11T21:16:40.906709+00:00",
 "title": "Учителя Роквуда сообщают о краже тысяч со счетов медицинских сбережений Anthem",
@@ -1703,10 +1637,83 @@
 "quest"
 ],
 "cve": []
+},
+{
+"t": "2026-12-19T08:40:21.862464+00:00",
+"title": "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs",
+"link": "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/",
+"score": 7.51,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"after",
+"breaches",
+"call",
+"data",
+"hackers",
+"lawsuits",
+"logs",
+"numbers",
+"over",
+"pays",
+"security",
+"settle",
+"social",
+"took"
+],
+"cve": []
+},
+{
+"t": "2026-12-19T08:40:25.354339+00:00",
+"title": "В среду Redis (Remote Dictionary Server) подтвердила, что стала жертвой кибератаки. Атака…",
+"link": "https://t.me/true_secator/8928",
+"score": 3.45,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"dictionary",
+"redis",
+"remote",
+"server",
+"атака",
+"декабря",
+"доступ",
+"жертвой",
+"злоумышленник",
+"кибератаки",
+"когда",
+"началась",
+"подтвердила",
+"получил",
+"результатами",
+"сервису",
+"среду",
+"стала",
+"тестирован",
+"управления"
+],
+"cve": []
+},
+{
+"t": "2026-12-19T08:40:30.019702+00:00",
+"title": "This Malware Hides Inside a Google DNS Lookup",
+"link": "https://www.youtube.com/watch?v=uOl963VB3oA",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"google",
+"hides",
+"inside",
+"lookup",
+"malware",
+"this"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-18",
+"tip": "2026-12-19",
 "quiz": "2026-12-17",
 "term": "2026-12-18",
 "top_day": "2026-12-17"
