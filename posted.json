@@ -72,6 +72,7 @@
 "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
 "https://securelist.com/auditteam-opsagent-forced-audit/122031/",
 "https://securelist.com/black-friday-threat-report-2026/122061/",
+"https://securelist.com/industrial-threat-report-q3-2026/122383/",
 "https://securelist.com/storm-2603-fileless-toolshell-attack/121467/",
 "https://techcrunch.com/2026/11/07/binance-cfo-is-leaving-to-pursue-a-new-venture-after-6-3-billion-hack/",
 "https://techcrunch.com/2026/11/08/the-ex-secret-service-agent-who-flipped-a-hacker-is-now-raising-a-second-250m-cybersecurity-fund/",
@@ -92,6 +93,7 @@
 "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
 "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
 "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+"https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
 "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
 "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
@@ -249,6 +251,7 @@
 "https://www.youtube.com/shorts/oslcU6TyxxU",
 "https://www.youtube.com/shorts/pqTjVXF_1jc",
 "https://www.youtube.com/shorts/qh8Z6maFt4c",
+"https://www.youtube.com/shorts/tzsInx2b0wY",
 "https://www.youtube.com/shorts/v9sfKhXDOn0",
 "https://www.youtube.com/shorts/yydGYEnRKzg",
 "https://www.youtube.com/watch?v=-6PtAO-ERRA",
@@ -418,8 +421,8 @@
 "tg:true_secator/8927",
 "tg:true_secator/8928"
 ],
-"last_post": "2026-12-19T18:54:22.652729+00:00",
-"n": 398,
+"last_post": "2026-12-19T21:56:40.930154+00:00",
+"n": 401,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -435,88 +438,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-11T21:16:40.906709+00:00",
-"title": "Учителя Роквуда сообщают о краже тысяч со счетов медицинских сбережений Anthem",
-"link": "https://databreaches.net/2026/12/11/rockwood-teachers-report-thousands-stolen-from-anthem-health-savings-accounts/",
-"score": 13.84,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"accounts",
-"anthem",
-"from",
-"health",
-"report",
-"rockwood",
-"savings",
-"stolen",
-"teachers",
-"thousands"
-],
-"cve": []
-},
-{
-"t": "2026-12-11T21:16:44.899757+00:00",
-"title": "Хакеры используют критическую уязвимость Vite для развертывания Havoc с помощью шелл-кода, скрытого в данных о химическом составе батареи",
-"link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-"score": 11.06,
-"tags": "#новости #кибербезопасность",
-"kind": "rss",
-"tok": [
-"battery",
-"chemistry",
-"critical",
-"data",
-"deploy",
-"exploit",
-"flaw",
-"hackers",
-"havoc",
-"hidden",
-"shellcode",
-"vite"
-],
-"cve": [
-"cve-2026-140097"
-]
-},
-{
-"t": "2026-12-11T21:16:48.713635+00:00",
-"title": "Продолжаем отслеживать наиболее трендовые и актуальные угрозы: 1. Cisco устранила еще…",
-"link": "https://t.me/true_secator/8906",
-"score": 11.86,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"0-day",
-"cisco",
-"cve-2026-131530",
-"email",
-"gateway",
-"secure",
-"актуальные",
-"злоумышленник",
-"наиболее",
-"неаутентифицированным",
-"одну",
-"отслеживать",
-"позволяет",
-"продолжаем",
-"трендовые",
-"угрозы",
-"удаленным",
-"устранила"
-],
-"cve": [
-"cve-2026-131530",
-"cve-2026-147577",
-"cve-2026-145717",
-"cve-2026-144435",
-"cve-2026-0342",
-"cve-2026-126124"
-]
-},
 {
 "t": "2026-12-12T11:23:45.998496+00:00",
 "title": "Должен ли Левент Альпёге выиграть медаль Филдса? - Числофил",
@@ -1836,6 +1757,57 @@
 "netherlands",
 "shore",
 "smugglers"
+],
+"cve": []
+},
+{
+"t": "2026-12-19T21:56:30.910496+00:00",
+"title": "Google нашел новый способ вызвать критическую ошибку ядра Linux без многопутевого TCP",
+"link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+"score": 6.77,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"critical",
+"finds",
+"flaw",
+"google",
+"kernel",
+"linux",
+"multipath",
+"trigger",
+"without"
+],
+"cve": []
+},
+{
+"t": "2026-12-19T21:56:35.775406+00:00",
+"title": "Логика промышленного управления",
+"link": "https://www.youtube.com/shorts/tzsInx2b0wY",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"control",
+"industrial",
+"logic"
+],
+"cve": []
+},
+{
+"t": "2026-12-19T21:56:40.930086+00:00",
+"title": "Ландшафт угроз для систем промышленной автоматизации. 3 квартал 2026 г.",
+"link": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
+"score": 6.08,
+"tags": "#вирусы #исследования",
+"kind": "rss",
+"tok": [
+"2026",
+"automation",
+"industrial",
+"landscape",
+"systems",
+"threat"
 ],
 "cve": []
 }
