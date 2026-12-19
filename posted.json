@@ -129,6 +129,7 @@
 "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
 "https://www.bleepingcomputer.com/news/security/new-windows-signdrop-zero-day-gives-hackers-system-privileges/",
 "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-infects-major-brands-sites-with-malware/",
+"https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
 "https://www.bleepingcomputer.com/news/security/sega-newsletter-data-breach-exposes-22-million-email-addresses/",
 "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/",
 "https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/",
@@ -274,6 +275,7 @@
 "https://www.youtube.com/watch?v=ZCu5KGpCl68",
 "https://www.youtube.com/watch?v=_pOVxB2pi4c",
 "https://www.youtube.com/watch?v=abDF1dmWFdE",
+"https://www.youtube.com/watch?v=bjT93NoS_ZA",
 "https://www.youtube.com/watch?v=c6LI4LrQDDM",
 "https://www.youtube.com/watch?v=cN4Uez-PZmM",
 "https://www.youtube.com/watch?v=c_ioEqX7NFE",
@@ -404,10 +406,11 @@
 "tg:true_secator/8922",
 "tg:true_secator/8923",
 "tg:true_secator/8924",
+"tg:true_secator/8926",
 "tg:true_secator/8927"
 ],
-"last_post": "2026-12-18T23:32:56.677986+00:00",
-"n": 386,
+"last_post": "2026-12-19T02:42:47.605519+00:00",
+"n": 389,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1633,6 +1636,71 @@
 "thefts",
 "topped",
 "with"
+],
+"cve": []
+},
+{
+"t": "2026-12-19T02:42:39.030966+00:00",
+"title": "Исследователи Лаборатории Касперского в новом отчете изучили цифровые следы Silver Fox в…",
+"link": "https://t.me/true_secator/8926",
+"score": 6.73,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"2026",
+"silver",
+"активных",
+"беларуси",
+"выявили",
+"года",
+"группировок",
+"зараж",
+"изучили",
+"исследователи",
+"касперского",
+"лаборатории",
+"мониторинга",
+"новом",
+"октябре",
+"отчете",
+"подозрительную",
+"следы",
+"ходе",
+"цепочку",
+"цифровые"
+],
+"cve": []
+},
+{
+"t": "2026-12-19T02:42:43.650876+00:00",
+"title": "OSINT Capture the Flag!",
+"link": "https://www.youtube.com/watch?v=bjT93NoS_ZA",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"capture",
+"flag",
+"osint"
+],
+"cve": []
+},
+{
+"t": "2026-12-19T02:42:47.605452+00:00",
+"title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+"link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+"score": 9.48,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"breach",
+"data",
+"diagnostics",
+"exposes",
+"health",
+"million",
+"patients",
+"quest"
 ],
 "cve": []
 }
