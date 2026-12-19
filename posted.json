@@ -125,6 +125,7 @@
 "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
 "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
 "https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/",
+"https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
 "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
 "https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million/",
 "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
@@ -171,6 +172,7 @@
 "https://www.europol.europa.eu/media-press/newsroom/news/27-arrests-and-248-potential-victims-identified-in-action-week-against-labour-exploitation",
 "https://www.europol.europa.eu/media-press/newsroom/news/64-million-victim-datasets-secured-in-international-operation-against-malware-networks",
 "https://www.europol.europa.eu/media-press/newsroom/news/almost-50-arrested-police-target-western-balkan-network-linked-to-killings",
+"https://www.europol.europa.eu/media-press/newsroom/news/english-channel-migrant-smugglers-on-shore-12-arrests-across-france-germany-netherlands-uk",
 "https://www.europol.europa.eu/media-press/newsroom/news/european-and-ecuadorian-cooperation-leads-to-20-arrests-in-major-hit-against-drug-trafficking",
 "https://www.europol.europa.eu/media-press/newsroom/news/fake-carriers-real-losses-organised-crime-exploits-europes-freight-platforms",
 "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-dismantle-cocaine-network-ecuador-to-europe",
@@ -236,6 +238,7 @@
 "https://www.youtube.com/shorts/Tr6yWDB0f0c",
 "https://www.youtube.com/shorts/WHOxCLffxP8",
 "https://www.youtube.com/shorts/Z7rI-vjfLvo",
+"https://www.youtube.com/shorts/cK5fpqPtX6E",
 "https://www.youtube.com/shorts/eoE8WQALJrc",
 "https://www.youtube.com/shorts/fQiZUwyzT1w",
 "https://www.youtube.com/shorts/fUpxDhC_I5k",
@@ -415,8 +418,8 @@
 "tg:true_secator/8927",
 "tg:true_secator/8928"
 ],
-"last_post": "2026-12-19T14:42:45.441088+00:00",
-"n": 395,
+"last_post": "2026-12-19T18:54:22.652729+00:00",
+"n": 398,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1781,12 +1784,66 @@
 "cve-2026-43499",
 "cve-2026-43284"
 ]
+},
+{
+"t": "2026-12-19T18:54:14.424012+00:00",
+"title": "Catching ClickFix Chains",
+"link": "https://www.youtube.com/shorts/cK5fpqPtX6E",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"catching",
+"chains",
+"clickfix"
+],
+"cve": []
+},
+{
+"t": "2026-12-19T18:54:18.588444+00:00",
+"title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+"link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+"score": 10.49,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"2003",
+"accounts",
+"back",
+"breach",
+"dating",
+"impacts",
+"konami",
+"million"
+],
+"cve": []
+},
+{
+"t": "2026-12-19T18:54:22.652654+00:00",
+"title": "English Channel migrant smugglers on shore – 12 arrests across France, Germany, Netherlands and the UK",
+"link": "https://www.europol.europa.eu/media-press/newsroom/news/english-channel-migrant-smugglers-on-shore-12-arrests-across-france-germany-netherlands-uk",
+"score": 7.84,
+"tags": "#даркнет #аресты #расследование",
+"kind": "rss",
+"tok": [
+"across",
+"arrests",
+"channel",
+"english",
+"france",
+"germany",
+"migrant",
+"netherlands",
+"shore",
+"smugglers"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-19",
 "quiz": "2026-12-19",
 "term": "2026-12-18",
-"top_day": "2026-12-17"
+"top_day": "2026-12-19"
 }
 }
