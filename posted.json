@@ -39,6 +39,7 @@
 "https://databreaches.net/2026/12/11/rockwood-teachers-report-thousands-stolen-from-anthem-health-savings-accounts/",
 "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/",
 "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/",
+"https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -58,6 +59,7 @@
 "https://habr.com/ru/articles/1109554/?utm_campaign=1109554&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1112924/?utm_campaign=1112924&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1121176/?utm_campaign=1121176&utm_source=habrahabr&utm_medium=rss",
+"https://habr.com/ru/articles/1122392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122392",
 "https://hackread.com/akira-ransomware-hosting-provider-arrested-romania/",
 "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
 "https://hackread.com/kazu-ransomware-arrest-morocco-managemyhealth-breach/",
@@ -408,12 +410,13 @@
 "tg:true_secator/8922",
 "tg:true_secator/8923",
 "tg:true_secator/8924",
+"tg:true_secator/8925",
 "tg:true_secator/8926",
 "tg:true_secator/8927",
 "tg:true_secator/8928"
 ],
-"last_post": "2026-12-19T08:40:30.019771+00:00",
-"n": 392,
+"last_post": "2026-12-19T14:42:45.441088+00:00",
+"n": 395,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1710,11 +1713,79 @@
 "this"
 ],
 "cve": []
+},
+{
+"t": "2026-12-19T14:42:38.535334+00:00",
+"title": "Never-before-seen cyberweapon used in US water system attacks",
+"link": "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/",
+"score": 8.06,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"attacks",
+"cyberweapon",
+"never-before-seen",
+"system",
+"used",
+"water"
+],
+"cve": []
+},
+{
+"t": "2026-12-19T14:42:41.919577+00:00",
+"title": "Представлен открытый проект TeleDrive для использования Telegram как бесплатное облачное хранилище",
+"link": "https://habr.com/ru/articles/1122392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122392",
+"score": 7.95,
+"tags": "#IT #новости",
+"kind": "rss",
+"tok": [
+"teledrive",
+"telegram",
+"бесплатное",
+"использования",
+"облачное",
+"открытый",
+"представлен",
+"проект",
+"хранилище"
+],
+"cve": []
+},
+{
+"t": "2026-12-19T14:42:45.440987+00:00",
+"title": "Новая вредоносная ПО для Android под названием GhostBroker распространяется через…",
+"link": "https://t.me/true_secator/8925",
+"score": 0.85,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"android",
+"ghostbroker",
+"root-прав",
+"более",
+"включает",
+"вредоносная",
+"инвестплатформу",
+"компани",
+"мошенническую",
+"названием",
+"новая",
+"получения",
+"распространяется",
+"устройствах",
+"фейковая",
+"через",
+"эксплойтов"
+],
+"cve": [
+"cve-2026-43499",
+"cve-2026-43284"
+]
 }
 ],
 "rubrics": {
 "tip": "2026-12-19",
-"quiz": "2026-12-17",
+"quiz": "2026-12-19",
 "term": "2026-12-18",
 "top_day": "2026-12-17"
 }
