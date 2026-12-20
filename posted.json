@@ -65,6 +65,7 @@
 "https://habr.com/ru/articles/1112924/?utm_campaign=1112924&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1121176/?utm_campaign=1121176&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1122392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122392",
+"https://habr.com/ru/articles/1122600/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122600",
 "https://hackread.com/akira-ransomware-hosting-provider-arrested-romania/",
 "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
 "https://hackread.com/kazu-ransomware-arrest-morocco-managemyhealth-breach/",
@@ -204,6 +205,7 @@
 "https://www.securitylab.ru/news/584823.php",
 "https://www.securitylab.ru/news/584830.php",
 "https://www.securitylab.ru/news/585510.php",
+"https://www.securitylab.ru/news/585752.php",
 "https://www.securityweek.com/3-charged-in-scheme-to-use-ai-to-impersonate-ceos-and-attorneys-to-steal-129-million/",
 "https://www.securityweek.com/ai-agents-got-root-on-linux-via-948-kernel-flaws-in-openai-research/",
 "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
@@ -297,6 +299,7 @@
 "https://www.youtube.com/watch?v=d7V_0Csi1fY",
 "https://www.youtube.com/watch?v=exEBYWtSkM0",
 "https://www.youtube.com/watch?v=iji9WEyrr18",
+"https://www.youtube.com/watch?v=ipwxobkLiEA",
 "https://www.youtube.com/watch?v=jNYTD00SXxM",
 "https://www.youtube.com/watch?v=jpKo5huNNxY",
 "https://www.youtube.com/watch?v=kx94I2FuOUk",
@@ -427,8 +430,8 @@
 "tg:true_secator/8927",
 "tg:true_secator/8928"
 ],
-"last_post": "2026-12-20T05:42:11.502368+00:00",
-"n": 407,
+"last_post": "2026-12-20T11:14:02.559534+00:00",
+"n": 410,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1930,10 +1933,63 @@
 "cve": [
 "cve-2026-152079"
 ]
+},
+{
+"t": "2026-12-20T11:13:55.626979+00:00",
+"title": "HackTheBox - Энигма",
+"link": "https://www.youtube.com/watch?v=ipwxobkLiEA",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"enigma",
+"hackthebox"
+],
+"cve": []
+},
+{
+"t": "2026-12-20T11:13:59.039546+00:00",
+"title": "Баннер согласия на cookie теперь работает на хакеров. Новые скиммеры научились гибко подстраиваться под выбор пользователя",
+"link": "https://www.securitylab.ru/news/585752.php",
+"score": 8.86,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"cookie",
+"баннер",
+"выбор",
+"гибко",
+"научились",
+"новые",
+"подстраиваться",
+"пользователя",
+"работает",
+"скиммеры",
+"согласия",
+"теперь",
+"хакеров"
+],
+"cve": []
+},
+{
+"t": "2026-12-20T11:14:02.559433+00:00",
+"title": "Луна, вампиры и их фамильяры, или волшебная таблетка ИИ",
+"link": "https://habr.com/ru/articles/1122600/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122600",
+"score": 8.56,
+"tags": "#IT #новости",
+"kind": "rss",
+"tok": [
+"вампиры",
+"волшебная",
+"луна",
+"таблетка",
+"фамильяры"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-19",
+"tip": "2026-12-20",
 "quiz": "2026-12-19",
 "term": "2026-12-18",
 "top_day": "2026-12-19"
