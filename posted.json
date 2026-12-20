@@ -39,7 +39,9 @@
 "https://databreaches.net/2026/12/11/rockwood-teachers-report-thousands-stolen-from-anthem-health-savings-accounts/",
 "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/",
 "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/",
+"https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
 "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/",
+"https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -291,6 +293,7 @@
 "https://www.youtube.com/watch?v=cmRi26X8i00",
 "https://www.youtube.com/watch?v=d7V_0Csi1fY",
 "https://www.youtube.com/watch?v=exEBYWtSkM0",
+"https://www.youtube.com/watch?v=iji9WEyrr18",
 "https://www.youtube.com/watch?v=jNYTD00SXxM",
 "https://www.youtube.com/watch?v=jpKo5huNNxY",
 "https://www.youtube.com/watch?v=kx94I2FuOUk",
@@ -421,8 +424,8 @@
 "tg:true_secator/8927",
 "tg:true_secator/8928"
 ],
-"last_post": "2026-12-19T21:56:40.930154+00:00",
-"n": 401,
+"last_post": "2026-12-20T00:40:25.429170+00:00",
+"n": 404,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1808,6 +1811,59 @@
 "landscape",
 "systems",
 "threat"
+],
+"cve": []
+},
+{
+"t": "2026-12-20T00:40:14.179217+00:00",
+"title": "Провинция заявляет, что около 350 000 жителей Альберты могут пострадать от кибератаки",
+"link": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
+"score": 6.4,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"about",
+"affected",
+"albertans",
+"cyberattack",
+"province",
+"says"
+],
+"cve": []
+},
+{
+"t": "2026-12-20T00:40:19.915042+00:00",
+"title": "Oxnard Union подтверждает утечку данных через две недели после кибератаки",
+"link": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
+"score": 6.31,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"after",
+"breach",
+"confirms",
+"cyberattack",
+"data",
+"oxnard",
+"union",
+"weeks"
+],
+"cve": []
+},
+{
+"t": "2026-12-20T00:40:25.429094+00:00",
+"title": "Почему все думали, что ИИ взломал шифрование | Угроза провода",
+"link": "https://www.youtube.com/watch?v=iji9WEyrr18",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"broken",
+"encryption",
+"everyone",
+"thought",
+"threat",
+"wire"
 ],
 "cve": []
 }
