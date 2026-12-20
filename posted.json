@@ -4,6 +4,7 @@
 "CVE-2026-123039",
 "CVE-2026-132224",
 "CVE-2026-140097",
+"CVE-2026-146879",
 "CVE-2026-152079",
 "CVE-2026-19868",
 "CVE-2026-80325",
@@ -22,6 +23,7 @@
 "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/us-seeks-11b-crypto-stolen-north-korea-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/wrapped-monero-token-crashes-998-amid-suspected-135m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://darknetdiaries.com/episode/182/",
 "https://databreaches.net/2026/11/04/lab-1-warns-breach-data-now-exposes-thousands-more-firms/",
 "https://databreaches.net/2026/11/06/state-attorneys-general-secure-up-to-10-million-and-corrective-action-plan-from-perry-johnson-companies-after-2023-breach/",
@@ -245,6 +247,7 @@
 "https://www.youtube.com/shorts/PSDdF_Naz_M",
 "https://www.youtube.com/shorts/TNzjxU_yfbY",
 "https://www.youtube.com/shorts/Tr6yWDB0f0c",
+"https://www.youtube.com/shorts/UMQ9dMYlIIQ",
 "https://www.youtube.com/shorts/WHOxCLffxP8",
 "https://www.youtube.com/shorts/Z7rI-vjfLvo",
 "https://www.youtube.com/shorts/cK5fpqPtX6E",
@@ -430,8 +433,8 @@
 "tg:true_secator/8927",
 "tg:true_secator/8928"
 ],
-"last_post": "2026-12-20T11:14:02.559534+00:00",
-"n": 410,
+"last_post": "2026-12-20T16:13:07.741003+00:00",
+"n": 413,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -447,57 +450,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-12T11:23:45.998496+00:00",
-"title": "Должен ли Левент Альпёге выиграть медаль Филдса? - Числофил",
-"link": "https://www.youtube.com/watch?v=Q-vcYjBlAR0",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"fields",
-"levent",
-"medal",
-"numberphile",
-"should"
-],
-"cve": []
-},
-{
-"t": "2026-12-12T11:23:49.447282+00:00",
-"title": "Международная полиция ликвидировала программу-вымогатель Chaos, арестовала 4 человека",
-"link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-"score": 14.0,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"arrest",
-"chaos",
-"down",
-"international",
-"police",
-"ransomware",
-"take"
-],
-"cve": []
-},
-{
-"t": "2026-12-12T11:23:55.358010+00:00",
-"title": "«Кадзу» арестован в Марокко за кибератаку ManageMyHealth",
-"link": "https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack/",
-"score": 12.91,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"arrested",
-"cyberattack",
-"kazu",
-"managemyhealth",
-"morocco",
-"over"
-],
-"cve": []
-},
 {
 "t": "2026-12-13T03:11:09.994254+00:00",
 "title": "Приём платежей для онлайн-проектов: что предлагает platega.io Если вы запустили…",
@@ -1986,12 +1938,63 @@
 "фамильяры"
 ],
 "cve": []
+},
+{
+"t": "2026-12-20T16:12:58.486944+00:00",
+"title": "CVE-2026-146879: Mitel MiCollab — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+"score": 7.74,
+"tags": "#уязвимости #CVE",
+"kind": "kev",
+"tok": [
+"credentials",
+"cve-2026-146879",
+"hard-coded",
+"micollab",
+"mitel",
+"vulnerability"
+],
+"cve": [
+"cve-2026-146879"
+]
+},
+{
+"t": "2026-12-20T16:13:03.643515+00:00",
+"title": "Blind Ranking Numbers (Ed Copeland)",
+"link": "https://www.youtube.com/shorts/UMQ9dMYlIIQ",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"blind",
+"copeland",
+"numbers",
+"ranking"
+],
+"cve": []
+},
+{
+"t": "2026-12-20T16:13:07.740925+00:00",
+"title": "How the fight against financial crime is helping criminals",
+"link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"score": 7.39,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"against",
+"crime",
+"criminals",
+"fight",
+"financial",
+"helping"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-20",
 "quiz": "2026-12-19",
-"term": "2026-12-18",
+"term": "2026-12-20",
 "top_day": "2026-12-19"
 }
 }
