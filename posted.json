@@ -4,6 +4,7 @@
 "CVE-2026-123039",
 "CVE-2026-132224",
 "CVE-2026-140097",
+"CVE-2026-152079",
 "CVE-2026-19868",
 "CVE-2026-80325",
 "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
@@ -40,6 +41,8 @@
 "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/",
 "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/",
 "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
+"https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
+"https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
 "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/",
 "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
@@ -424,8 +427,8 @@
 "tg:true_secator/8927",
 "tg:true_secator/8928"
 ],
-"last_post": "2026-12-20T00:40:25.429170+00:00",
-"n": 404,
+"last_post": "2026-12-20T05:42:11.502368+00:00",
+"n": 407,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1866,6 +1869,67 @@
 "wire"
 ],
 "cve": []
+},
+{
+"t": "2026-12-20T05:42:04.119107+00:00",
+"title": "Генеральный прокурор Джеймс получил 1,1 миллиона долларов и реформы кибербезопасности от Evolve Bank после утечки данных",
+"link": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
+"score": 10.19,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"after",
+"attorney",
+"bank",
+"breach",
+"cybersecurity",
+"data",
+"evolve",
+"from",
+"general",
+"james",
+"million",
+"reforms",
+"secures"
+],
+"cve": []
+},
+{
+"t": "2026-12-20T05:42:07.631646+00:00",
+"title": "Утечка данных Deloitte раскрыла информацию почти 390 000 сотрудников",
+"link": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
+"score": 6.09,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"breach",
+"data",
+"deloitte",
+"employees",
+"exposed",
+"info",
+"nearly"
+],
+"cve": []
+},
+{
+"t": "2026-12-20T05:42:11.502288+00:00",
+"title": "CVE-2026-152079: Acronis Acronis Backup — уязвимость внедрения команд ОС Acronis Backup",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+"score": 5.85,
+"tags": "#уязвимости #CVE",
+"kind": "kev",
+"tok": [
+"acronis",
+"backup",
+"command",
+"cve-2026-152079",
+"injection",
+"vulnerability"
+],
+"cve": [
+"cve-2026-152079"
+]
 }
 ],
 "rubrics": {
