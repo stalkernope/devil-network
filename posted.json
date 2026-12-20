@@ -59,6 +59,7 @@
 "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
 "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
 "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+"https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
 "https://habr.com/ru/articles/1104742/?utm_campaign=1104742&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1104926/?utm_campaign=1104926&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1105192/?utm_campaign=1105192&utm_source=habrahabr&utm_medium=rss",
@@ -132,6 +133,7 @@
 "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
 "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft/",
 "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+"https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
 "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
 "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
 "https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/",
@@ -260,6 +262,7 @@
 "https://www.youtube.com/shorts/n8V1TlUGGc4",
 "https://www.youtube.com/shorts/oslcU6TyxxU",
 "https://www.youtube.com/shorts/pqTjVXF_1jc",
+"https://www.youtube.com/shorts/qgrZ2Em2sp8",
 "https://www.youtube.com/shorts/qh8Z6maFt4c",
 "https://www.youtube.com/shorts/tzsInx2b0wY",
 "https://www.youtube.com/shorts/v9sfKhXDOn0",
@@ -433,8 +436,8 @@
 "tg:true_secator/8927",
 "tg:true_secator/8928"
 ],
-"last_post": "2026-12-20T16:13:07.741003+00:00",
-"n": 413,
+"last_post": "2026-12-20T20:09:22.843212+00:00",
+"n": 416,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -1989,12 +1992,62 @@
 "helping"
 ],
 "cve": []
+},
+{
+"t": "2026-12-20T20:09:14.900292+00:00",
+"title": "Хакера осудили за поддерживаемую Россией атаку на энергетический сектор США",
+"link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+"score": 7.4,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"attacks",
+"energy",
+"hacker",
+"russian-backed",
+"sector",
+"sentenced"
+],
+"cve": []
+},
+{
+"t": "2026-12-20T20:09:18.551045+00:00",
+"title": "Северная Корея может опустошить криптовалютную биржу за считанные минуты. Обналичивание по-прежнему занимает месяцы",
+"link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+"score": 6.67,
+"tags": "#крипта #web3",
+"kind": "rss",
+"tok": [
+"cashing",
+"crypto",
+"drain",
+"exchange",
+"korea",
+"minutes",
+"months",
+"north",
+"still",
+"takes"
+],
+"cve": []
+},
+{
+"t": "2026-12-20T20:09:22.843147+00:00",
+"title": "Промежуточный DNS TXT",
+"link": "https://www.youtube.com/shorts/qgrZ2Em2sp8",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"staging"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-20",
 "quiz": "2026-12-19",
 "term": "2026-12-20",
-"top_day": "2026-12-19"
+"top_day": "2026-12-20"
 }
 }
