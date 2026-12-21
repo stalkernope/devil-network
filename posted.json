@@ -228,6 +228,7 @@
 "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
 "https://www.securityweek.com/in-other-news-trezor-implant-llmjacking-bills-hit-1m-sap-flaws-weaponized-within-days/",
 "https://www.securityweek.com/is-ai-making-us-worse-at-cybersecurity/",
+"https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
 "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/",
 "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
 "https://www.securityweek.com/oracle-patches-640-vulnerabilities-with-november-2026-cspu/",
@@ -305,6 +306,7 @@
 "https://www.youtube.com/watch?v=abDF1dmWFdE",
 "https://www.youtube.com/watch?v=bjT93NoS_ZA",
 "https://www.youtube.com/watch?v=c6LI4LrQDDM",
+"https://www.youtube.com/watch?v=c9PXZNY2zQ8",
 "https://www.youtube.com/watch?v=cN4Uez-PZmM",
 "https://www.youtube.com/watch?v=c_ioEqX7NFE",
 "https://www.youtube.com/watch?v=cmRi26X8i00",
@@ -440,10 +442,11 @@
 "tg:true_secator/8925",
 "tg:true_secator/8926",
 "tg:true_secator/8927",
-"tg:true_secator/8928"
+"tg:true_secator/8928",
+"tg:true_secator/8929"
 ],
-"last_post": "2026-12-21T02:42:48.712419+00:00",
-"n": 422,
+"last_post": "2026-12-21T09:46:07.532476+00:00",
+"n": 425,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -459,70 +462,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-13T03:11:09.994254+00:00",
-"title": "Приём платежей для онлайн-проектов: что предлагает platega.io Если вы запустили…",
-"link": "https://t.me/tginfo/4467",
-"score": 3.63,
-"tags": "#telegram #новости",
-"kind": "tg",
-"tok": [
-"platega",
-"telegram-бота",
-"если",
-"запустили",
-"можно",
-"монетизации",
-"настроить",
-"нужно",
-"онлайн-проектов",
-"онлайн-сервис",
-"оплаты",
-"платеж",
-"платежей",
-"предлагает",
-"принимать",
-"приём",
-"сайт"
-],
-"cve": []
-},
-{
-"t": "2026-12-13T03:11:14.196368+00:00",
-"title": "Слепые рейтинговые цифры (Саймон Сингх) - Numberphile",
-"link": "https://www.youtube.com/shorts/mOwEPoZfSpA",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"blind",
-"numberphile",
-"numbers",
-"ranking",
-"simon",
-"singh"
-],
-"cve": []
-},
-{
-"t": "2026-12-13T03:11:17.626241+00:00",
-"title": "Microsoft экстренно патчит еще одну 0-day-уязвимость в IIS",
-"link": "https://xakep.ru/2026/12/11/cve-2026-105519/",
-"score": 9.97,
-"tags": "#хакинг #новости",
-"kind": "rss",
-"tok": [
-"0-day-уязвимость",
-"microsoft",
-"одну",
-"патчит",
-"экстренно"
-],
-"cve": [
-"cve-2026-105519",
-"cve-2026-142748"
-]
-},
 {
 "t": "2026-12-13T17:52:28.862682+00:00",
 "title": "Запрет на взлом шифров развяжет руки хакерам: криптографы восстали против ограничений OpenAI и Anthropic",
@@ -2161,10 +2100,74 @@
 "cve": [
 "cve-2026-146859"
 ]
+},
+{
+"t": "2026-12-21T09:45:56.532770+00:00",
+"title": "PHP выпустила обновления для устранения ряда уязвимостей, включая две критические,…",
+"link": "https://t.me/true_secator/8929",
+"score": 5.37,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"apache",
+"веб-серверах",
+"включая",
+"выполнять",
+"выпустила",
+"злоумышленникам",
+"которые",
+"критические",
+"неавторизованным",
+"обновления",
+"однако",
+"позволяют",
+"ряда",
+"удаленно",
+"устранения",
+"уязвимостей"
+],
+"cve": [
+"cve-2026-151113",
+"cve-2026-150630",
+"cve-2026-151113",
+"cve-2026-150630"
+]
+},
+{
+"t": "2026-12-21T09:46:01.654091+00:00",
+"title": "Подкаст Payload 013 — Наследование привилегий через MCP",
+"link": "https://www.youtube.com/watch?v=c9PXZNY2zQ8",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"inheritance",
+"payload",
+"podcast",
+"privilege"
+],
+"cve": []
+},
+{
+"t": "2026-12-21T09:46:07.532401+00:00",
+"title": "Утечка данных Konami может затронуть 2,2 миллиона записей",
+"link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+"score": 12.81,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"affect",
+"breach",
+"data",
+"konami",
+"million",
+"records"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-20",
+"tip": "2026-12-21",
 "quiz": "2026-12-19",
 "term": "2026-12-20",
 "top_day": "2026-12-20"
