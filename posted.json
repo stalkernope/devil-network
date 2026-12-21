@@ -4,6 +4,7 @@
 "CVE-2026-123039",
 "CVE-2026-132224",
 "CVE-2026-140097",
+"CVE-2026-146859",
 "CVE-2026-146879",
 "CVE-2026-152070",
 "CVE-2026-152079",
@@ -233,6 +234,7 @@
 "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
 "https://www.securityweek.com/russian-apt-poses-as-employee-of-hacked-firm-to-breach-another-us-organization/",
 "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/",
+"https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
 "https://www.theverge.com/games/1036279/gta-vi-sales",
 "https://www.theverge.com/tech/1042409/1password-data-breach-leak",
 "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
@@ -245,6 +247,7 @@
 "https://www.youtube.com/shorts/5USn1bdtvJU",
 "https://www.youtube.com/shorts/9FVcrVMnZNw",
 "https://www.youtube.com/shorts/A2AIKTxvdU4",
+"https://www.youtube.com/shorts/AFCkfNi4eHQ",
 "https://www.youtube.com/shorts/F4duxQ4mMrg",
 "https://www.youtube.com/shorts/GX-jicl6zig",
 "https://www.youtube.com/shorts/J1DpMXlboWA",
@@ -439,8 +442,8 @@
 "tg:true_secator/8927",
 "tg:true_secator/8928"
 ],
-"last_post": "2026-12-20T23:36:06.437064+00:00",
-"n": 419,
+"last_post": "2026-12-21T02:42:48.712419+00:00",
+"n": 422,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -2104,6 +2107,59 @@
 ],
 "cve": [
 "cve-2026-152070"
+]
+},
+{
+"t": "2026-12-21T02:42:40.223595+00:00",
+"title": "Malware Packaging Explained",
+"link": "https://www.youtube.com/shorts/AFCkfNi4eHQ",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"explained",
+"malware",
+"packaging"
+],
+"cve": []
+},
+{
+"t": "2026-12-21T02:42:44.416499+00:00",
+"title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+"link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+"score": 6.37,
+"tags": "#IT #гаджеты",
+"kind": "rss",
+"tok": [
+"daughter",
+"experimental",
+"model",
+"openai",
+"poetry",
+"says",
+"trained",
+"unexpectedly",
+"wrote"
+],
+"cve": []
+},
+{
+"t": "2026-12-21T02:42:48.712336+00:00",
+"title": "CVE-2026-146859: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+"score": 5.79,
+"tags": "#уязвимости #CVE",
+"kind": "kev",
+"tok": [
+"command",
+"cve-2026-146859",
+"injection",
+"micollab",
+"mitel",
+"vulnerability"
+],
+"cve": [
+"cve-2026-146859"
 ]
 }
 ],
