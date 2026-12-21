@@ -74,6 +74,7 @@
 "https://habr.com/ru/articles/1122392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122392",
 "https://habr.com/ru/articles/1122600/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122600",
 "https://hackread.com/akira-ransomware-hosting-provider-arrested-romania/",
+"https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
 "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
 "https://hackread.com/kazu-ransomware-arrest-morocco-managemyhealth-breach/",
 "https://hackread.com/woolworths-database-breach-14m-customer-records/",
@@ -280,6 +281,7 @@
 "https://www.youtube.com/watch?v=3BmzS53iHiw",
 "https://www.youtube.com/watch?v=5SMxQaghDhU",
 "https://www.youtube.com/watch?v=5UFdprGfzhM",
+"https://www.youtube.com/watch?v=71h5lav3Gss",
 "https://www.youtube.com/watch?v=9U1b9RsmdWk",
 "https://www.youtube.com/watch?v=AdeIrffwzCY",
 "https://www.youtube.com/watch?v=CfPeBaxwi-0",
@@ -443,10 +445,11 @@
 "tg:true_secator/8926",
 "tg:true_secator/8927",
 "tg:true_secator/8928",
-"tg:true_secator/8929"
+"tg:true_secator/8929",
+"tg:true_secator/8932"
 ],
-"last_post": "2026-12-21T09:46:07.532476+00:00",
-"n": 425,
+"last_post": "2026-12-21T19:42:56.036559+00:00",
+"n": 428,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -462,62 +465,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-13T17:52:28.862682+00:00",
-"title": "Запрет на взлом шифров развяжет руки хакерам: криптографы восстали против ограничений OpenAI и Anthropic",
-"link": "https://www.securitylab.ru/news/585510.php",
-"score": 8.25,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"anthropic",
-"openai",
-"взлом",
-"восстали",
-"запрет",
-"криптографы",
-"ограничений",
-"против",
-"развяжет",
-"руки",
-"хакерам",
-"шифров"
-],
-"cve": []
-},
-{
-"t": "2026-12-13T17:52:32.797360+00:00",
-"title": "Санкционированная биржа Cryptomus проводит ребрендинг и использует модель ботнета",
-"link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-"score": 6.82,
-"tags": "#расследования #хакеры",
-"kind": "rss",
-"tok": [
-"botnet",
-"cryptomus",
-"embraces",
-"exchange",
-"model",
-"rebrands",
-"sanctioned"
-],
-"cve": []
-},
-{
-"t": "2026-12-13T17:52:37.638508+00:00",
-"title": "Зритель спас мне жизнь - Numberphile",
-"link": "https://www.youtube.com/watch?v=OURyWqHb5M4",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"life",
-"numberphile",
-"saved",
-"viewer"
-],
-"cve": []
-},
 {
 "t": "2026-12-14T07:31:07.706780+00:00",
 "title": "🏴‍☠️ Hyflock только что опубликовал новую жертву: Предисловие: Утечки данных",
@@ -2164,12 +2111,79 @@
 "records"
 ],
 "cve": []
+},
+{
+"t": "2026-12-21T19:42:47.420176+00:00",
+"title": "Ardian Confirms CRM Breach as WhiteArmor Hackers Claim 500GB Data Theft",
+"link": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
+"score": 11.05,
+"tags": "#даркнет #утечки",
+"kind": "rss",
+"tok": [
+"500gb",
+"ardian",
+"breach",
+"claim",
+"confirms",
+"data",
+"hackers",
+"theft",
+"whitearmor"
+],
+"cve": []
+},
+{
+"t": "2026-12-21T19:42:51.241252+00:00",
+"title": "Злоумышленники в настоящее время активно нацелились на уязвимость SAP NetWeaver…",
+"link": "https://t.me/true_secator/8932",
+"score": 7.11,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"netweaver",
+"активно",
+"аутентификацию",
+"время",
+"выдавать",
+"других",
+"злоумышленники",
+"которая",
+"максимальной",
+"настоящее",
+"нацелились",
+"обходить",
+"позволяет",
+"пользователей",
+"себя",
+"серьезности",
+"степени",
+"уязвимость"
+],
+"cve": [
+"cve-2026-120017",
+"cve-2026-120017",
+"cve-2026-120017"
+]
+},
+{
+"t": "2026-12-21T19:42:56.036482+00:00",
+"title": "Spots & Stripes - Numberphile",
+"link": "https://www.youtube.com/watch?v=71h5lav3Gss",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"numberphile",
+"spots",
+"stripes"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-21",
 "quiz": "2026-12-19",
 "term": "2026-12-20",
-"top_day": "2026-12-20"
+"top_day": "2026-12-21"
 }
 }
