@@ -51,6 +51,7 @@
 "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
 "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/",
 "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
+"https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -326,6 +327,7 @@
 "https://www.youtube.com/watch?v=jpKo5huNNxY",
 "https://www.youtube.com/watch?v=kx94I2FuOUk",
 "https://www.youtube.com/watch?v=li_MPYRKcK4",
+"https://www.youtube.com/watch?v=myTip5n2v4w",
 "https://www.youtube.com/watch?v=p2AAz24AzU4",
 "https://www.youtube.com/watch?v=pIUXSsrDgBI",
 "https://www.youtube.com/watch?v=pPIfPh8VCcI",
@@ -453,10 +455,11 @@
 "tg:true_secator/8928",
 "tg:true_secator/8929",
 "tg:true_secator/8931",
-"tg:true_secator/8932"
+"tg:true_secator/8932",
+"tg:true_secator/8936"
 ],
-"last_post": "2026-12-22T08:37:57.986719+00:00",
-"n": 434,
+"last_post": "2026-12-22T16:13:45.965914+00:00",
+"n": 437,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -2257,12 +2260,80 @@
 "people"
 ],
 "cve": []
+},
+{
+"t": "2026-12-22T16:13:36.758164+00:00",
+"title": "Исследователи Positive Technologies в ноябре 2026 года выявили ранее не описанное…",
+"link": "https://t.me/true_secator/8936",
+"score": 4.63,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"2026",
+"amnesia",
+"positive",
+"technologies",
+"windows",
+"брендом",
+"вредоносное",
+"выявили",
+"года",
+"исследователи",
+"компонент",
+"многофункциональное",
+"написан",
+"ноябре",
+"описанное",
+"основной",
+"ранее",
+"систем"
+],
+"cve": []
+},
+{
+"t": "2026-12-22T16:13:41.575892+00:00",
+"title": "How NVIDIA Locks Down AI Agents in Hardware (with demos)",
+"link": "https://www.youtube.com/watch?v=myTip5n2v4w",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"agents",
+"demos",
+"down",
+"hardware",
+"locks",
+"nvidia",
+"with"
+],
+"cve": []
+},
+{
+"t": "2026-12-22T16:13:45.965839+00:00",
+"title": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
+"link": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
+"score": 10.78,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"allegations",
+"breach",
+"cover-up",
+"data",
+"exposes",
+"hmrc",
+"million",
+"outrage",
+"spark",
+"taxpayers"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-22",
 "quiz": "2026-12-19",
-"term": "2026-12-20",
+"term": "2026-12-22",
 "top_day": "2026-12-21"
 }
 }
