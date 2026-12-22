@@ -70,6 +70,7 @@
 "https://habr.com/ru/articles/1105240/?utm_campaign=1105240&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1109554/?utm_campaign=1109554&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1112924/?utm_campaign=1112924&utm_source=habrahabr&utm_medium=rss",
+"https://habr.com/ru/articles/1112938/?utm_campaign=1112938&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1121176/?utm_campaign=1121176&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1122392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122392",
 "https://habr.com/ru/articles/1122600/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122600",
@@ -197,6 +198,7 @@
 "https://www.europol.europa.eu/media-press/newsroom/news/operation-opson-xv-dismantles-food-fraud-networks-seizing-eur-79-million-in-counterfeit-products",
 "https://www.europol.europa.eu/media-press/newsroom/news/ordering-violence-abroad-five-suspects-arrested-in-spain-morocco-and-france",
 "https://www.europol.europa.eu/media-press/newsroom/news/two-convicted-child-sexual-offenders-arrested-thanks-to-eu-most-wanted-campaign",
+"https://www.kaspersky.ru/blog/coruna-darksword-iphone-social-media-hijacking/43592/",
 "https://www.malwarebytes.com/blog/ai/2026/11/deepfake-elon-musk-nearly-costs-viewers-4-7-million-in-crypto",
 "https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack",
 "https://www.malwarebytes.com/blog/data-breaches/2026/11/hackers-leak-data-linked-to-visa-mastercard-and-jpmorgan-customers",
@@ -446,10 +448,11 @@
 "tg:true_secator/8927",
 "tg:true_secator/8928",
 "tg:true_secator/8929",
+"tg:true_secator/8931",
 "tg:true_secator/8932"
 ],
-"last_post": "2026-12-21T19:42:56.036559+00:00",
-"n": 428,
+"last_post": "2026-12-22T01:54:06.913736+00:00",
+"n": 431,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -2176,6 +2179,72 @@
 "numberphile",
 "spots",
 "stripes"
+],
+"cve": []
+},
+{
+"t": "2026-12-22T01:53:59.835954+00:00",
+"title": "Как я создавал Телеграм бота по закону",
+"link": "https://habr.com/ru/articles/1112938/?utm_campaign=1112938&utm_source=habrahabr&utm_medium=rss",
+"score": 10.25,
+"tags": "#ИБ",
+"kind": "rss",
+"tok": [
+"бота",
+"закону",
+"создавал",
+"телеграм"
+],
+"cve": []
+},
+{
+"t": "2026-12-22T01:54:03.261590+00:00",
+"title": "Coruna и DarkSword крадут аккаунты в Instagram и Telegram - Блог Касперского",
+"link": "https://www.kaspersky.ru/blog/coruna-darksword-iphone-social-media-hijacking/43592/",
+"score": 10.05,
+"tags": "#мошенничество #безопасность",
+"kind": "rss",
+"tok": [
+"coruna",
+"darksword",
+"instagram",
+"telegram",
+"аккаунты",
+"блог",
+"касперского",
+"крадут"
+],
+"cve": []
+},
+{
+"t": "2026-12-22T01:54:06.913557+00:00",
+"title": "Уязвимость в расширении для браузера 1Password (в его дефолтной конфигурации) может…",
+"link": "https://t.me/true_secator/8931",
+"score": 8.4,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"1password",
+"адресов",
+"браузера",
+"данных",
+"дефолтной",
+"имен",
+"карт",
+"конфигурации",
+"кредитных",
+"любой",
+"может",
+"пользователей",
+"посещаемый",
+"почты",
+"привести",
+"расширении",
+"сайт",
+"утечке",
+"уязвимость",
+"через",
+"электронной"
 ],
 "cve": []
 }
