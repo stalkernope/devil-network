@@ -77,6 +77,7 @@
 "https://hackread.com/akira-ransomware-hosting-provider-arrested-romania/",
 "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
 "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
+"https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
 "https://hackread.com/kazu-ransomware-arrest-morocco-managemyhealth-breach/",
 "https://hackread.com/woolworths-database-breach-14m-customer-records/",
 "https://isc.sans.edu/diary/rss/33498",
@@ -105,6 +106,7 @@
 "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
 "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
 "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
+"https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
 "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
 "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
 "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
@@ -220,6 +222,7 @@
 "https://www.securityweek.com/3-charged-in-scheme-to-use-ai-to-impersonate-ceos-and-attorneys-to-steal-129-million/",
 "https://www.securityweek.com/ai-agents-got-root-on-linux-via-948-kernel-flaws-in-openai-research/",
 "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
+"https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
 "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
 "https://www.securityweek.com/brava-security-emerges-from-stealth-with-15-million-in-funding/",
 "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
@@ -316,6 +319,7 @@
 "https://www.youtube.com/watch?v=cmRi26X8i00",
 "https://www.youtube.com/watch?v=d7V_0Csi1fY",
 "https://www.youtube.com/watch?v=exEBYWtSkM0",
+"https://www.youtube.com/watch?v=foMfdPinVoA",
 "https://www.youtube.com/watch?v=iji9WEyrr18",
 "https://www.youtube.com/watch?v=ipwxobkLiEA",
 "https://www.youtube.com/watch?v=jNYTD00SXxM",
@@ -451,8 +455,8 @@
 "tg:true_secator/8931",
 "tg:true_secator/8932"
 ],
-"last_post": "2026-12-22T01:54:06.913736+00:00",
-"n": 431,
+"last_post": "2026-12-22T08:37:57.986719+00:00",
+"n": 434,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -468,60 +472,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-14T07:31:07.706780+00:00",
-"title": "🏴‍☠️ Hyflock только что опубликовал новую жертву: Предисловие: Утечки данных",
-"link": "https://www.ransomware.live/id/UHJlZmFjZTogRGF0YSBCcmVhY2hlc0BIWUZMT0NL",
-"score": 10.44,
-"tags": "#ransomware #даркнет",
-"kind": "rss",
-"tok": [
-"breaches",
-"data",
-"hyflock",
-"just",
-"preface",
-"published",
-"victim"
-],
-"cve": []
-},
-{
-"t": "2026-12-14T07:31:12.529431+00:00",
-"title": "Владельцы биткойнов за неделю вывели 30 миллиардов долларов с квантово-уязвимых адресов",
-"link": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"score": 9.08,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"addresses",
-"bitcoin",
-"holders",
-"moved",
-"quantum-vulnerable",
-"week"
-],
-"cve": []
-},
-{
-"t": "2026-12-14T07:31:16.177212+00:00",
-"title": "Криптопроект Hylo предложил хакеру 10% за возвращение средств после взлома на $9,86 млн",
-"link": "https://xakep.ru/2026/12/14/hylo-exploit-bounty/",
-"score": 8.97,
-"tags": "#хакинг #новости",
-"kind": "rss",
-"tok": [
-"hylo",
-"взлома",
-"возвращение",
-"криптопроект",
-"после",
-"предложил",
-"средств",
-"хакеру"
-],
-"cve": []
-},
 {
 "t": "2026-12-15T04:04:35.924703+00:00",
 "title": "HackTheBox - Connected",
@@ -2247,10 +2197,70 @@
 "электронной"
 ],
 "cve": []
+},
+{
+"t": "2026-12-22T08:37:49.830739+00:00",
+"title": "Как Русский Хакер Научился Обманывать Казино по Всему Миру",
+"link": "https://www.youtube.com/watch?v=foMfdPinVoA",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"всему",
+"казино",
+"миру",
+"научился",
+"обманывать",
+"русский",
+"хакер"
+],
+"cve": []
+},
+{
+"t": "2026-12-22T08:37:53.972963+00:00",
+"title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+"link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+"score": 11.27,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"apple",
+"attacks",
+"exploitation",
+"iphone",
+"patches",
+"suspected",
+"targeted",
+"vulnerability",
+"zero-day"
+],
+"cve": [
+"cve-2026-145459"
+]
+},
+{
+"t": "2026-12-22T08:37:57.986629+00:00",
+"title": "Guitar Center Data Breach Exposes Financial Information of 4.4 Million People",
+"link": "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
+"score": 9.93,
+"tags": "#даркнет #утечки",
+"kind": "rss",
+"tok": [
+"breach",
+"center",
+"data",
+"exposes",
+"financial",
+"guitar",
+"information",
+"million",
+"people"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-21",
+"tip": "2026-12-22",
 "quiz": "2026-12-19",
 "term": "2026-12-20",
 "top_day": "2026-12-21"
