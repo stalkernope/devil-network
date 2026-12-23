@@ -53,6 +53,7 @@
 "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
 "https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/",
 "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
+"https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -152,6 +153,7 @@
 "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
 "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
 "https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million/",
+"https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
 "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
 "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
 "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
@@ -230,6 +232,7 @@
 "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
 "https://www.securityweek.com/brava-security-emerges-from-stealth-with-15-million-in-funding/",
 "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
+"https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
 "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
 "https://www.securityweek.com/exploited-outlook-zero-day-among-1094-flaws-patched-by-microsoft/",
 "https://www.securityweek.com/fbi-says-us-seized-1-2-billion-worth-of-cryptocurrency-stolen-from-binance/",
@@ -464,8 +467,8 @@
 "tg:true_secator/8936",
 "tg:true_secator/8938"
 ],
-"last_post": "2026-12-23T01:47:52.489988+00:00",
-"n": 443,
+"last_post": "2026-12-23T08:31:17.888081+00:00",
+"n": 446,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -481,57 +484,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-15T04:04:35.924703+00:00",
-"title": "HackTheBox - Connected",
-"link": "https://www.youtube.com/watch?v=5SMxQaghDhU",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"connected",
-"hackthebox"
-],
-"cve": []
-},
-{
-"t": "2026-12-15T04:04:40.320838+00:00",
-"title": "Suspected Akira Ransomware Hosting Provider Arrested in Romania",
-"link": "https://hackread.com/akira-ransomware-hosting-provider-arrested-romania/",
-"score": 13.3,
-"tags": "#даркнет #утечки",
-"kind": "rss",
-"tok": [
-"akira",
-"arrested",
-"hosting",
-"provider",
-"ransomware",
-"romania",
-"suspected"
-],
-"cve": []
-},
-{
-"t": "2026-12-15T04:04:44.616358+00:00",
-"title": "A Record Year for Crypto Hacks, With Nearly USD 9 Billion Stolen | TRM Labs",
-"link": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
-"score": 13.13,
-"tags": "#расследование #крипта",
-"kind": "rss",
-"tok": [
-"billion",
-"crypto",
-"hacks",
-"labs",
-"nearly",
-"record",
-"stolen",
-"with",
-"year"
-],
-"cve": []
-},
 {
 "t": "2026-12-16T00:24:46.318440+00:00",
 "title": "Силовики частично добрались и до Akira , что удалось в ходе предпринятой международной…",
@@ -2475,10 +2427,63 @@
 "через"
 ],
 "cve": []
+},
+{
+"t": "2026-12-23T08:31:09.526026+00:00",
+"title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+"link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+"score": 12.33,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"attacks",
+"critical",
+"linked",
+"trellix",
+"vulnerabilities",
+"zero-day"
+],
+"cve": []
+},
+{
+"t": "2026-12-23T08:31:13.892764+00:00",
+"title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+"link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+"score": 10.61,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"crypto",
+"guilty",
+"heist",
+"laundering",
+"million",
+"pleads",
+"stolen"
+],
+"cve": []
+},
+{
+"t": "2026-12-23T08:31:17.888000+00:00",
+"title": "Yazio data breach exposes personal data of 26.5 million users",
+"link": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
+"score": 9.51,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"breach",
+"data",
+"exposes",
+"million",
+"personal",
+"users",
+"yazio"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-22",
+"tip": "2026-12-23",
 "quiz": "2026-12-19",
 "term": "2026-12-22",
 "top_day": "2026-12-21"
