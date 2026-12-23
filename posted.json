@@ -248,6 +248,7 @@
 "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
 "https://www.securityweek.com/russian-apt-poses-as-employee-of-hacked-firm-to-breach-another-us-organization/",
 "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/",
+"https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
 "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
 "https://www.theverge.com/games/1036279/gta-vi-sales",
 "https://www.theverge.com/tech/1042409/1password-data-breach-leak",
@@ -363,6 +364,7 @@
 "https://xakep.ru/2026/12/11/cve-2026-105519/",
 "https://xakep.ru/2026/12/14/hylo-exploit-bounty/",
 "https://xakep.ru/2026/12/15/apexx-hack/",
+"https://xakep.ru/2026/12/23/1password-side-channel/",
 "tg:durov/553",
 "tg:durov/554",
 "tg:durov/556",
@@ -465,10 +467,11 @@
 "tg:true_secator/8931",
 "tg:true_secator/8932",
 "tg:true_secator/8936",
-"tg:true_secator/8938"
+"tg:true_secator/8938",
+"tg:true_secator/8941"
 ],
-"last_post": "2026-12-23T08:31:17.888081+00:00",
-"n": 446,
+"last_post": "2026-12-23T16:00:42.976836+00:00",
+"n": 449,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -2480,12 +2483,80 @@
 "yazio"
 ],
 "cve": []
+},
+{
+"t": "2026-12-23T16:00:35.414248+00:00",
+"title": "Исследователи Лаборатории Касперского проанализировали новый образец Rekoobe , который…",
+"link": "https://t.me/true_secator/8941",
+"score": 4.61,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"gert",
+"rekoobe",
+"атаках",
+"замечен",
+"инцидент",
+"исследователи",
+"касперского",
+"команда",
+"который",
+"лаборатории",
+"любопытный",
+"недавнего",
+"новый",
+"обнаружила",
+"образец",
+"проанализировали",
+"реагирования",
+"реальных",
+"ходе"
+],
+"cve": []
+},
+{
+"t": "2026-12-23T16:00:39.593084+00:00",
+"title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+"link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+"score": 9.32,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"breach",
+"million",
+"puts",
+"records",
+"risk",
+"sompo",
+"vendor"
+],
+"cve": []
+},
+{
+"t": "2026-12-23T16:00:42.976738+00:00",
+"title": "Уязвимость в расширении 1Password могла привести к утечке данных из хранилища паролей",
+"link": "https://xakep.ru/2026/12/23/1password-side-channel/",
+"score": 9.07,
+"tags": "#хакинг #новости",
+"kind": "rss",
+"tok": [
+"1password",
+"данных",
+"могла",
+"паролей",
+"привести",
+"расширении",
+"утечке",
+"уязвимость",
+"хранилища"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-23",
 "quiz": "2026-12-19",
-"term": "2026-12-22",
+"term": "2026-12-23",
 "top_day": "2026-12-21"
 }
 }
