@@ -132,6 +132,7 @@
 "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
 "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
 "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+"https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
 "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/",
 "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
 "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
@@ -365,6 +366,7 @@
 "https://xakep.ru/2026/12/14/hylo-exploit-bounty/",
 "https://xakep.ru/2026/12/15/apexx-hack/",
 "https://xakep.ru/2026/12/23/1password-side-channel/",
+"https://xakep.ru/2026/12/23/booking-leak-2/",
 "tg:durov/553",
 "tg:durov/554",
 "tg:durov/556",
@@ -468,10 +470,12 @@
 "tg:true_secator/8932",
 "tg:true_secator/8936",
 "tg:true_secator/8938",
-"tg:true_secator/8941"
+"tg:true_secator/8941",
+"tg:true_secator/8942",
+"tg:true_secator/8943"
 ],
-"last_post": "2026-12-23T16:00:42.976836+00:00",
-"n": 449,
+"last_post": "2026-12-23T21:21:10.662711+00:00",
+"n": 452,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -2549,6 +2553,72 @@
 "утечке",
 "уязвимость",
 "хранилища"
+],
+"cve": []
+},
+{
+"t": "2026-12-23T21:21:03.494571+00:00",
+"title": "Casio заявляет, что взлом Yotpo раскрыл 1,35 миллиона записей клиентов",
+"link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+"score": 10.75,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"breach",
+"casio",
+"customer",
+"exposed",
+"million",
+"records",
+"says",
+"yotpo"
+],
+"cve": []
+},
+{
+"t": "2026-12-23T21:21:07.227561+00:00",
+"title": "Под эксплуатацией критическая уязвимость обхода аутентификации Keycloak , которая…",
+"link": "https://t.me/true_secator/8942",
+"score": 4.91,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"keycloak",
+"администраторов",
+"аутентификации",
+"включая",
+"записи",
+"захватывать",
+"зная",
+"которая",
+"критическая",
+"обхода",
+"паролей",
+"позволяет",
+"пользователей",
+"учетные",
+"уязвимость",
+"эксплуатацией"
+],
+"cve": [
+"cve-2026-127227"
+]
+},
+{
+"t": "2026-12-23T21:21:10.662621+00:00",
+"title": "Взлом подрядчика Booking.com привел к утечке персональных данных",
+"link": "https://xakep.ru/2026/12/23/booking-leak-2/",
+"score": 9.65,
+"tags": "#хакинг #новости",
+"kind": "rss",
+"tok": [
+"booking",
+"взлом",
+"данных",
+"персональных",
+"подрядчика",
+"привел",
+"утечке"
 ],
 "cve": []
 }
