@@ -83,6 +83,7 @@
 "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
 "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
 "https://hackread.com/kazu-ransomware-arrest-morocco-managemyhealth-breach/",
+"https://hackread.com/node-js-rce-exploit-found-after-flaw-disclosure/",
 "https://hackread.com/woolworths-database-breach-14m-customer-records/",
 "https://isc.sans.edu/diary/rss/33498",
 "https://isc.sans.edu/diary/rss/33588",
@@ -117,6 +118,7 @@
 "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
 "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
 "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+"https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
 "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
 "https://therecord.media/canada-alberta-cyberattack-data",
@@ -169,6 +171,7 @@
 "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
 "https://www.bleepingcomputer.com/news/security/vanderbilt-university-hit-in-byod-ransomware-attack-data-theft-claimed/",
 "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
+"https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
 "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
 "https://www.bleepingcomputer.com/news/security/zyxel-fixes-zero-day-exploited-to-hack-nearly-1-000-network-switches/",
 "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/",
@@ -213,6 +216,7 @@
 "https://www.malwarebytes.com/blog/bugs/2026/11/drupal-sites-are-being-hijacked-and-a-follow-up-flaw-is-already-under-attack",
 "https://www.malwarebytes.com/blog/data-breaches/2026/11/hackers-leak-data-linked-to-visa-mastercard-and-jpmorgan-customers",
 "https://www.malwarebytes.com/blog/data-breaches/2026/11/two-exposed-databases-held-over-3-5-billion-records",
+"https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
 "https://www.malwarebytes.com/blog/news/2026/11/13-3-million-peoples-medical-data-exposed-companies-pay-300000",
 "https://www.ransomware.live/id/Rm94Y29ubkBXaGl0ZWFybW9y",
 "https://www.ransomware.live/id/RmluYWwgTm90aWNlIEJlZm9yZSBQdWJsaWNhdGlvbkBldmVyZXN0",
@@ -477,8 +481,8 @@
 "tg:true_secator/8942",
 "tg:true_secator/8943"
 ],
-"last_post": "2026-12-24T01:44:10.696922+00:00",
-"n": 455,
+"last_post": "2026-12-24T07:56:00.395668+00:00",
+"n": 458,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -2637,10 +2641,69 @@
 "cve-2026-83549",
 "cve-2026-102255"
 ]
+},
+{
+"t": "2026-12-24T07:55:53.338860+00:00",
+"title": "Украденные идентификационные данные клиентов Coinbase могут способствовать мошенничеству с личными данными",
+"link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
+"score": 7.37,
+"tags": "#мошенничество #фишинг",
+"kind": "rss",
+"tok": [
+"coinbase",
+"could",
+"customers",
+"details",
+"fraud",
+"fuel",
+"identity",
+"stolen"
+],
+"cve": []
+},
+{
+"t": "2026-12-24T07:55:56.856918+00:00",
+"title": "Эксплойт Node.js RCE обнаружен всего через три дня после раскрытия уязвимости",
+"link": "https://hackread.com/node-js-rce-exploit-found-after-flaw-disclosure/",
+"score": 6.71,
+"tags": "#даркнет #утечки",
+"kind": "rss",
+"tok": [
+"after",
+"days",
+"disclosure",
+"exploit",
+"flaw",
+"found",
+"just",
+"node",
+"three"
+],
+"cve": [
+"cve-2026-143945"
+]
+},
+{
+"t": "2026-12-24T07:56:00.395587+00:00",
+"title": "W3C сбрасывает все пароли учетных записей после того, как хакеры взломали ее системы",
+"link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+"score": 6.27,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"account",
+"after",
+"breach",
+"hackers",
+"passwords",
+"resets",
+"systems"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-23",
+"tip": "2026-12-24",
 "quiz": "2026-12-19",
 "term": "2026-12-23",
 "top_day": "2026-12-21"
