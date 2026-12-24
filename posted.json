@@ -154,6 +154,7 @@
 "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
 "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
 "https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/",
+"https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
 "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
 "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
 "https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million/",
@@ -373,6 +374,7 @@
 "https://xakep.ru/2026/12/15/apexx-hack/",
 "https://xakep.ru/2026/12/23/1password-side-channel/",
 "https://xakep.ru/2026/12/23/booking-leak-2/",
+"https://xakep.ru/2026/12/24/w3c-leak/",
 "tg:durov/553",
 "tg:durov/554",
 "tg:durov/556",
@@ -479,10 +481,11 @@
 "tg:true_secator/8939",
 "tg:true_secator/8941",
 "tg:true_secator/8942",
-"tg:true_secator/8943"
+"tg:true_secator/8943",
+"tg:true_secator/8945"
 ],
-"last_post": "2026-12-24T07:56:00.395668+00:00",
-"n": 458,
+"last_post": "2026-12-24T15:33:45.109481+00:00",
+"n": 461,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -498,85 +501,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-16T11:53:19.533299+00:00",
-"title": "GitLab исправляет критическую уязвимость ExifTool, которая могла сделать возможным выполнение кода через созданные изображения",
-"link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-"score": 10.71,
-"tags": "#новости #кибербезопасность",
-"kind": "rss",
-"tok": [
-"code",
-"could",
-"crafted",
-"critical",
-"enable",
-"execution",
-"exiftool",
-"flaw",
-"gitlab",
-"images",
-"patches",
-"that"
-],
-"cve": [
-"cve-2026-151084",
-"cve-2026-151084"
-]
-},
-{
-"t": "2026-12-16T11:53:22.985704+00:00",
-"title": "Спустя пять дней после публичного раскрытия хакеры воспользовались критической…",
-"link": "https://t.me/true_secator/8917",
-"score": 9.87,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"cve-2026-123903",
-"cvss",
-"vcenter",
-"vmware",
-"атаки",
-"аутентиф",
-"воспользовались",
-"дней",
-"критической",
-"обход",
-"после",
-"представляет",
-"применением",
-"публичного",
-"пять",
-"раскрытия",
-"собой",
-"спустя",
-"уязвимостью",
-"хакеры",
-"ходе"
-],
-"cve": [
-"cve-2026-123903",
-"cve-2026-123903",
-"cve-2026-123903",
-"cve-2026-123903",
-"cve-2026-123903",
-"cve-2026-123890"
-]
-},
-{
-"t": "2026-12-16T11:53:26.826418+00:00",
-"title": "Трюк с доставкой CrocoRat",
-"link": "https://www.youtube.com/shorts/TNzjxU_yfbY",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"crocorat",
-"delivery",
-"trick"
-],
-"cve": []
-},
 {
 "t": "2026-12-16T20:54:27.778732+00:00",
 "title": "Cisco раскрывает активно эксплуатируемую уязвимость CVSS 10.0 VPN RCE в межсетевых экранах ASA и FTD",
@@ -2700,12 +2624,80 @@
 "systems"
 ],
 "cve": []
+},
+{
+"t": "2026-12-24T15:33:37.732557+00:00",
+"title": "MongoDB предупреждает о критической уязвимости в Ops Manager , которая позволяет…",
+"link": "https://t.me/true_secator/8945",
+"score": 6.63,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"manager",
+"mongodb",
+"администратора",
+"владельца",
+"глобального",
+"записи",
+"злоумышленникам",
+"которая",
+"критической",
+"пароль",
+"платформа",
+"позволяет",
+"полные",
+"получить",
+"права",
+"предупреждает",
+"сбросить",
+"учетной",
+"уязвимости"
+],
+"cve": [
+"cve-2026-155101",
+"cve-2026-155101",
+"cve-2025-14847"
+]
+},
+{
+"t": "2026-12-24T15:33:41.222395+00:00",
+"title": "Хакеры взломали W3C. Организация сбрасывает все пароли",
+"link": "https://xakep.ru/2026/12/24/w3c-leak/",
+"score": 14.43,
+"tags": "#хакинг #новости",
+"kind": "rss",
+"tok": [
+"взломали",
+"организация",
+"пароли",
+"сбрасывает",
+"хакеры"
+],
+"cve": []
+},
+{
+"t": "2026-12-24T15:33:45.109387+00:00",
+"title": "KFC Japan предупреждает об утечке данных, затронувшей до 17,45 миллиона клиентов",
+"link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+"score": 9.94,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"affecting",
+"breach",
+"customers",
+"data",
+"japan",
+"million",
+"warns"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-24",
 "quiz": "2026-12-19",
-"term": "2026-12-23",
+"term": "2026-12-24",
 "top_day": "2026-12-21"
 }
 }
