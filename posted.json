@@ -8,6 +8,7 @@
 "CVE-2026-146879",
 "CVE-2026-152070",
 "CVE-2026-152079",
+"CVE-2026-156441",
 "CVE-2026-19868",
 "CVE-2026-80325",
 "https://3dnews.ru/1152892/utechka-topliva-sorvala-16y-zapusk-starship-za-schitanie-minuti-do-starta",
@@ -232,6 +233,7 @@
 "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
 "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
 "https://www.securityweek.com/brava-security-emerges-from-stealth-with-15-million-in-funding/",
+"https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
 "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
 "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
 "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
@@ -470,12 +472,13 @@
 "tg:true_secator/8932",
 "tg:true_secator/8936",
 "tg:true_secator/8938",
+"tg:true_secator/8939",
 "tg:true_secator/8941",
 "tg:true_secator/8942",
 "tg:true_secator/8943"
 ],
-"last_post": "2026-12-23T21:21:10.662711+00:00",
-"n": 452,
+"last_post": "2026-12-24T01:44:10.696922+00:00",
+"n": 455,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -491,71 +494,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-16T00:24:46.318440+00:00",
-"title": "Силовики частично добрались и до Akira , что удалось в ходе предпринятой международной…",
-"link": "https://t.me/true_secator/8915",
-"score": 6.37,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"akira",
-"dystopia",
-"operation",
-"добрались",
-"европола",
-"евроюста",
-"координации",
-"международной",
-"операции",
-"правоохранительных",
-"предпринятой",
-"силовики",
-"стран",
-"структур",
-"удалось",
-"участием",
-"ходе",
-"частично"
-],
-"cve": []
-},
-{
-"t": "2026-12-16T00:24:50.958417+00:00",
-"title": "How Hackers Turn AI Security Tools Into Weapons | Threat Wire",
-"link": "https://www.youtube.com/watch?v=-6PtAO-ERRA",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"hackers",
-"into",
-"security",
-"threat",
-"tools",
-"turn",
-"weapons",
-"wire"
-],
-"cve": []
-},
-{
-"t": "2026-12-16T00:24:54.382274+00:00",
-"title": "Хакеры похитили данные 500 000 пассажиров авиакомпании Ryanair",
-"link": "https://xakep.ru/2026/12/15/apexx-hack/",
-"score": 11.39,
-"tags": "#хакинг #новости",
-"kind": "rss",
-"tok": [
-"ryanair",
-"авиакомпании",
-"данные",
-"пассажиров",
-"похитили",
-"хакеры"
-],
-"cve": []
-},
 {
 "t": "2026-12-16T11:53:19.533299+00:00",
 "title": "GitLab исправляет критическую уязвимость ExifTool, которая могла сделать возможным выполнение кода через созданные изображения",
@@ -2621,6 +2559,84 @@
 "утечке"
 ],
 "cve": []
+},
+{
+"t": "2026-12-24T01:44:02.624150+00:00",
+"title": "CISA призывает к срочному исправлению уязвимости ServiceNow, используемой как нулевой день",
+"link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+"score": 8.13,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"calls",
+"cisa",
+"exploited",
+"flaw",
+"patching",
+"servicenow",
+"urgent",
+"zero-day"
+],
+"cve": []
+},
+{
+"t": "2026-12-24T01:44:07.262938+00:00",
+"title": "CVE-2026-156441: Quantum CatDV — на сервере Quantum CatDV отсутствует аутентификация из-за уязвимости критической функции.",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+"score": 8.0,
+"tags": "#уязвимости #CVE",
+"kind": "kev",
+"tok": [
+"authentication",
+"catdv",
+"critical",
+"cve-2026-156441",
+"function",
+"missing",
+"quantum",
+"server",
+"vulnerability"
+],
+"cve": [
+"cve-2026-156441"
+]
+},
+{
+"t": "2026-12-24T01:44:10.696814+00:00",
+"title": "SonicWall предупредила клиентов, что злоумышленники нацелены на критическую уязвимость…",
+"link": "https://t.me/true_secator/8939",
+"score": 6.48,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"cve-2026-152654",
+"rest",
+"sma1000",
+"sonicwall",
+"аутентификации",
+"была",
+"затрагивает",
+"злоумышленники",
+"исправлена",
+"клиентов",
+"которая",
+"критическую",
+"нацелены",
+"обхода",
+"предупредила",
+"прошлый",
+"уязвимость",
+"четверг"
+],
+"cve": [
+"cve-2026-152654",
+"cve-2026-152654",
+"cve-2026-15409",
+"cve-2026-15410",
+"cve-2026-83548",
+"cve-2026-83549",
+"cve-2026-102255"
+]
 }
 ],
 "rubrics": {
