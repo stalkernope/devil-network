@@ -166,6 +166,7 @@
 "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-infects-major-brands-sites-with-malware/",
 "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
 "https://www.bleepingcomputer.com/news/security/sega-newsletter-data-breach-exposes-22-million-email-addresses/",
+"https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
 "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/",
 "https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/",
 "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
@@ -344,6 +345,7 @@
 "https://www.youtube.com/watch?v=kx94I2FuOUk",
 "https://www.youtube.com/watch?v=li_MPYRKcK4",
 "https://www.youtube.com/watch?v=myTip5n2v4w",
+"https://www.youtube.com/watch?v=n9-g-LlRF0E",
 "https://www.youtube.com/watch?v=p2AAz24AzU4",
 "https://www.youtube.com/watch?v=pIUXSsrDgBI",
 "https://www.youtube.com/watch?v=pPIfPh8VCcI",
@@ -482,10 +484,11 @@
 "tg:true_secator/8941",
 "tg:true_secator/8942",
 "tg:true_secator/8943",
-"tg:true_secator/8945"
+"tg:true_secator/8945",
+"tg:true_secator/8946"
 ],
-"last_post": "2026-12-24T15:33:45.109481+00:00",
-"n": 461,
+"last_post": "2026-12-24T20:53:05.530518+00:00",
+"n": 464,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -2692,12 +2695,75 @@
 "warns"
 ],
 "cve": []
+},
+{
+"t": "2026-12-24T20:52:57.220628+00:00",
+"title": "Singapore healthcare data breach impacts 1.1 million people",
+"link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+"score": 10.67,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"breach",
+"data",
+"healthcare",
+"impacts",
+"million",
+"people",
+"singapore"
+],
+"cve": []
+},
+{
+"t": "2026-12-24T20:53:00.853238+00:00",
+"title": "Разработчики PaperCut предупреждают, что хакеры используют инструменты ИИ для…",
+"link": "https://t.me/true_secator/8946",
+"score": 7.32,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"papercut",
+"атак",
+"доступных",
+"инструменты",
+"интернета",
+"используют",
+"многоступенчатых",
+"предупреждают",
+"разработчики",
+"связанных",
+"серверах",
+"сложных",
+"уязвимостей",
+"хакеры",
+"цепочек",
+"эксплуатацией"
+],
+"cve": []
+},
+{
+"t": "2026-12-24T20:53:05.530428+00:00",
+"title": "Why Big Tech Is Suddenly Racing to Replace Encryption | Threat Wire",
+"link": "https://www.youtube.com/watch?v=n9-g-LlRF0E",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"encryption",
+"racing",
+"replace",
+"suddenly",
+"tech",
+"threat",
+"wire"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-24",
 "quiz": "2026-12-19",
 "term": "2026-12-24",
-"top_day": "2026-12-21"
+"top_day": "2026-12-24"
 }
 }
