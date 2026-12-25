@@ -13,6 +13,7 @@
 "CVE-2026-80325",
 "https://3dnews.ru/1152892/utechka-topliva-sorvala-16y-zapusk-starship-za-schitanie-minuti-do-starta",
 "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
+"https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/magazine/binances-65b-freeze-order-hong-kong-suspicious-of-hype-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -80,6 +81,7 @@
 "https://habr.com/ru/articles/1121176/?utm_campaign=1121176&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1122392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122392",
 "https://habr.com/ru/articles/1122600/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122600",
+"https://habr.com/ru/articles/1124962/?utm_campaign=1124962&utm_source=habrahabr&utm_medium=rss",
 "https://hackread.com/akira-ransomware-hosting-provider-arrested-romania/",
 "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
 "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
@@ -166,6 +168,7 @@
 "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
 "https://www.bleepingcomputer.com/news/security/new-windows-signdrop-zero-day-gives-hackers-system-privileges/",
 "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-infects-major-brands-sites-with-malware/",
+"https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
 "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
 "https://www.bleepingcomputer.com/news/security/sega-newsletter-data-breach-exposes-22-million-email-addresses/",
 "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -490,8 +493,8 @@
 "tg:true_secator/8946",
 "tg:true_secator/8947"
 ],
-"last_post": "2026-12-25T01:09:36.392004+00:00",
-"n": 467,
+"last_post": "2026-12-25T07:41:31.980728+00:00",
+"n": 470,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -507,62 +510,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-17T01:43:49.027376+00:00",
-"title": "AI Copilot is Leaking Data",
-"link": "https://www.youtube.com/watch?v=UOmlck8Q148",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"copilot",
-"data",
-"leaking"
-],
-"cve": []
-},
-{
-"t": "2026-12-17T01:43:53.124438+00:00",
-"title": "Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs",
-"link": "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/",
-"score": 11.26,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"access",
-"allegedly",
-"credentials",
-"districts",
-"exclusive",
-"found",
-"hacked",
-"infostealer",
-"leaked",
-"linked",
-"logs",
-"school",
-"small"
-],
-"cve": []
-},
-{
-"t": "2026-12-17T01:43:57.171201+00:00",
-"title": "US Justice Department confirms cyberattack amid AI hacking wave",
-"link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-"score": 11.08,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"amid",
-"confirms",
-"cyberattack",
-"department",
-"hacking",
-"justice",
-"wave"
-],
-"cve": []
-},
 {
 "t": "2026-12-17T07:48:46.673739+00:00",
 "title": "Продолжаем обзор Kaspersky Security Bulletin 2026 с аналитикой по самым важным событиям и…",
@@ -2757,10 +2704,67 @@
 "широко"
 ],
 "cve": []
+},
+{
+"t": "2026-12-25T07:41:24.998215+00:00",
+"title": "6 самых больших вопросов о криптобезопасности в этом году",
+"link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"score": 11.87,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"biggest",
+"crypto",
+"questions",
+"security",
+"this",
+"year"
+],
+"cve": []
+},
+{
+"t": "2026-12-25T07:41:28.341972+00:00",
+"title": "Почему рендер Markdown от LLM в браузере ломает безопасность: URL-парсер, DOMPurify, утечка через картинки и стриминг",
+"link": "https://habr.com/ru/articles/1124962/?utm_campaign=1124962&utm_source=habrahabr&utm_medium=rss",
+"score": 7.78,
+"tags": "#ИБ",
+"kind": "rss",
+"tok": [
+"dompurify",
+"markdown",
+"url-парсер",
+"безопасность",
+"браузере",
+"картинки",
+"ломает",
+"почему",
+"рендер",
+"стриминг",
+"утечка",
+"через"
+],
+"cve": []
+},
+{
+"t": "2026-12-25T07:41:31.980636+00:00",
+"title": "Серверы PaperCut NG и MF подверглись атакам нулевого дня с помощью ИИ",
+"link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+"score": 7.46,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"ai-assisted",
+"attacks",
+"papercut",
+"servers",
+"targeted",
+"zero-day"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-24",
+"tip": "2026-12-25",
 "quiz": "2026-12-19",
 "term": "2026-12-24",
 "top_day": "2026-12-24"
