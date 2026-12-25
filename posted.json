@@ -238,6 +238,7 @@
 "https://www.securitylab.ru/news/584830.php",
 "https://www.securitylab.ru/news/585510.php",
 "https://www.securitylab.ru/news/585752.php",
+"https://www.securitylab.ru/news/585926.php",
 "https://www.securityweek.com/3-charged-in-scheme-to-use-ai-to-impersonate-ceos-and-attorneys-to-steal-129-million/",
 "https://www.securityweek.com/ai-agents-got-root-on-linux-via-948-kernel-flaws-in-openai-research/",
 "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
@@ -382,6 +383,7 @@
 "https://xakep.ru/2026/12/23/1password-side-channel/",
 "https://xakep.ru/2026/12/23/booking-leak-2/",
 "https://xakep.ru/2026/12/24/w3c-leak/",
+"https://xakep.ru/2026/12/25/cve-2026-145459/",
 "tg:durov/553",
 "tg:durov/554",
 "tg:durov/556",
@@ -491,10 +493,11 @@
 "tg:true_secator/8943",
 "tg:true_secator/8945",
 "tg:true_secator/8946",
-"tg:true_secator/8947"
+"tg:true_secator/8947",
+"tg:true_secator/8950"
 ],
-"last_post": "2026-12-25T07:41:31.980728+00:00",
-"n": 470,
+"last_post": "2026-12-25T15:14:29.472131+00:00",
+"n": 473,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -510,142 +513,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-17T07:48:46.673739+00:00",
-"title": "Продолжаем обзор Kaspersky Security Bulletin 2026 с аналитикой по самым важным событиям и…",
-"link": "https://t.me/true_secator/8919",
-"score": 2.48,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"2026",
-"apt-атак",
-"bulletin",
-"great",
-"kaspersky",
-"security",
-"активность",
-"аналитикой",
-"важным",
-"кибербезопасности",
-"команды",
-"мире",
-"обзор",
-"отслеживают",
-"продолжаем",
-"самым",
-"сложных",
-"событиям",
-"трендам",
-"целевых",
-"эксперты"
-],
-"cve": []
-},
-{
-"t": "2026-12-17T07:48:51.680011+00:00",
-"title": "Drupal предупреждает об активно используемой критической ошибке JSON:API, которая может раскрыть данные с ограниченным доступом",
-"link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-"score": 12.91,
-"tags": "#новости #кибербезопасность",
-"kind": "rss",
-"tok": [
-"actively",
-"critical",
-"data",
-"drupal",
-"exploited",
-"expose",
-"flaw",
-"json",
-"restricted",
-"that",
-"warns"
-],
-"cve": []
-},
-{
-"t": "2026-12-17T07:48:55.092967+00:00",
-"title": "Хостинг-провайдер AdminVPS сообщил об инциденте с уязвимостью в личном кабинете клиентов",
-"link": "https://habr.com/ru/articles/1121176/?utm_campaign=1121176&utm_source=habrahabr&utm_medium=rss",
-"score": 10.9,
-"tags": "#ИБ",
-"kind": "rss",
-"tok": [
-"adminvps",
-"инциденте",
-"кабинете",
-"клиентов",
-"личном",
-"сообщил",
-"уязвимостью",
-"хостинг-провайдер"
-],
-"cve": []
-},
-{
-"t": "2026-12-17T14:57:18.375656+00:00",
-"title": "Кража криптовалюты достигнет рекордных 10 миллиардов долларов в 2026 году, поскольку ИИ меняет угрозы безопасности: Chainaанализ",
-"link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"score": 11.53,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"2026",
-"chainalysis",
-"crypto",
-"hits",
-"record",
-"reshapes",
-"security",
-"theft",
-"threats"
-],
-"cve": []
-},
-{
-"t": "2026-12-17T14:57:22.051225+00:00",
-"title": "Федеральное управление информационной безопасности Германии (BSI) рассылает…",
-"link": "https://t.me/true_secator/8922",
-"score": 3.11,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"android",
-"keenadu",
-"безопасности",
-"вредоносным",
-"германии",
-"зараженных",
-"информационной",
-"наруш",
-"непосредственно",
-"после",
-"предупреждения",
-"рассылает",
-"того",
-"удалось",
-"управление",
-"устройства",
-"федеральное"
-],
-"cve": []
-},
-{
-"t": "2026-12-17T14:57:26.304151+00:00",
-"title": "КАК ФСБ НАШЛИ КОРОЛЯ ДАРКНЕТА СПУСТЯ 13 ЛЕТ",
-"link": "https://www.youtube.com/watch?v=d7V_0Csi1fY",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"даркнета",
-"короля",
-"нашли",
-"спустя"
-],
-"cve": []
-},
 {
 "t": "2026-12-17T19:39:43.652745+00:00",
 "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
@@ -2761,12 +2628,80 @@
 "zero-day"
 ],
 "cve": []
+},
+{
+"t": "2026-12-25T15:14:22.500357+00:00",
+"title": "Исследователи F6 проанализировали инциденты 2026 года, выявленные угрозы и актуальные…",
+"link": "https://t.me/true_secator/8950",
+"score": 5.73,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"2026",
+"2027",
+"актуальные",
+"атак",
+"векторы",
+"выделив",
+"выявленные",
+"года",
+"годах",
+"динамике",
+"инциденты",
+"исследователи",
+"киберриски",
+"компаний",
+"месяцев",
+"проанализировали",
+"российских",
+"угрозы"
+],
+"cve": []
+},
+{
+"t": "2026-12-25T15:14:25.996182+00:00",
+"title": "Apple патчит 0-day-уязвимость, уже применявшуюся в атаках",
+"link": "https://xakep.ru/2026/12/25/cve-2026-145459/",
+"score": 9.46,
+"tags": "#хакинг #новости",
+"kind": "rss",
+"tok": [
+"0-day-уязвимость",
+"apple",
+"атаках",
+"патчит",
+"применявшуюся"
+],
+"cve": []
+},
+{
+"t": "2026-12-25T15:14:29.472041+00:00",
+"title": "Хакерам даже стараться не надо: интернет на $8,8 трлн держится на людях, которым платят одним «спасибо»",
+"link": "https://www.securitylab.ru/news/585926.php",
+"score": 7.59,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"даже",
+"держится",
+"интернет",
+"которым",
+"людях",
+"надо",
+"одним",
+"платят",
+"спасибо",
+"стараться",
+"трлн",
+"хакерам"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-25",
 "quiz": "2026-12-19",
-"term": "2026-12-24",
+"term": "2026-12-25",
 "top_day": "2026-12-24"
 }
 }
