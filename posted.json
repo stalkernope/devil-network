@@ -22,6 +22,7 @@
 "https://cointelegraph.com/news/american-bitcoins-126m-profit-masks-mining-pressure-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/bitmine-6b-net-loss-eth-treasury-holdings?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/coinone-data-breach-phishing-identity-theft-customer-information?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -65,6 +66,7 @@
 "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
 "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
 "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+"https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
 "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
 "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
 "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
@@ -485,10 +487,11 @@
 "tg:true_secator/8942",
 "tg:true_secator/8943",
 "tg:true_secator/8945",
-"tg:true_secator/8946"
+"tg:true_secator/8946",
+"tg:true_secator/8947"
 ],
-"last_post": "2026-12-24T20:53:05.530518+00:00",
-"n": 464,
+"last_post": "2026-12-25T01:09:36.392004+00:00",
+"n": 467,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -504,79 +507,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-16T20:54:27.778732+00:00",
-"title": "Cisco раскрывает активно эксплуатируемую уязвимость CVSS 10.0 VPN RCE в межсетевых экранах ASA и FTD",
-"link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-"score": 14.59,
-"tags": "#новости #кибербезопасность",
-"kind": "rss",
-"tok": [
-"actively",
-"cisco",
-"cvss",
-"discloses",
-"exploited",
-"firewalls",
-"flaw"
-],
-"cve": [
-"cve-2026-131524"
-]
-},
-{
-"t": "2026-12-16T20:54:31.347942+00:00",
-"title": "Drift Foundation заявляет, что усилия по восстановлению будут продолжены, несмотря на закрытие Velocity",
-"link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"score": 11.59,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"closure",
-"continue",
-"despite",
-"drift",
-"efforts",
-"foundation",
-"recovery",
-"says",
-"velocity",
-"will"
-],
-"cve": []
-},
-{
-"t": "2026-12-16T20:54:34.782827+00:00",
-"title": "Злоумышленники используют недавно исправленную уязвимость в межсетевом экране…",
-"link": "https://t.me/true_secator/8920",
-"score": 4.83,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"fortinet",
-"fortiweb",
-"lava",
-"активность",
-"веб-приложений",
-"вредоносную",
-"злоумышленники",
-"используют",
-"исправленную",
-"исследователи",
-"которой",
-"межсетевом",
-"недавно",
-"обнаружили",
-"предоставить",
-"уязвимость",
-"цель",
-"экране"
-],
-"cve": [
-"cve-2026-142383",
-"cve-2025-64446"
-]
-},
 {
 "t": "2026-12-17T01:43:49.027376+00:00",
 "title": "AI Copilot is Leaking Data",
@@ -2756,6 +2686,75 @@
 "tech",
 "threat",
 "wire"
+],
+"cve": []
+},
+{
+"t": "2026-12-25T01:09:28.553981+00:00",
+"title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+"link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+"score": 9.5,
+"tags": "#крипта #web3",
+"kind": "rss",
+"tok": [
+"2026",
+"crypto",
+"decrypt",
+"moments",
+"tech"
+],
+"cve": []
+},
+{
+"t": "2026-12-25T01:09:32.813599+00:00",
+"title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+"link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"score": 8.92,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"approvals",
+"butter",
+"exploit",
+"losses",
+"million",
+"network",
+"revoke",
+"token",
+"urges",
+"users"
+],
+"cve": []
+},
+{
+"t": "2026-12-25T01:09:36.391894+00:00",
+"title": "Уязвимость в проверке DNSSEC позволила трем широко используемым DNS-серверам - BIND, Knot…",
+"link": "https://t.me/true_secator/8947",
+"score": 5.35,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"bind",
+"dns-серверам",
+"dnssec",
+"knot",
+"powerdns",
+"recursor",
+"resolver",
+"адреса",
+"ауте",
+"возвращать",
+"имен",
+"используемым",
+"несуществующих",
+"ответы",
+"поддельные",
+"позволила",
+"помечать",
+"проверке",
+"трем",
+"уязвимость",
+"широко"
 ],
 "cve": []
 }
