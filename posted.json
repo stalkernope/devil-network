@@ -57,6 +57,7 @@
 "https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/",
 "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
 "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
+"https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -383,6 +384,7 @@
 "https://xakep.ru/2026/12/23/1password-side-channel/",
 "https://xakep.ru/2026/12/23/booking-leak-2/",
 "https://xakep.ru/2026/12/24/w3c-leak/",
+"https://xakep.ru/2026/12/25/au-services-offline/",
 "https://xakep.ru/2026/12/25/cve-2026-145459/",
 "tg:durov/553",
 "tg:durov/554",
@@ -494,10 +496,11 @@
 "tg:true_secator/8945",
 "tg:true_secator/8946",
 "tg:true_secator/8947",
-"tg:true_secator/8950"
+"tg:true_secator/8950",
+"tg:true_secator/8953"
 ],
-"last_post": "2026-12-25T15:14:29.472131+00:00",
-"n": 473,
+"last_post": "2026-12-25T20:38:57.560344+00:00",
+"n": 476,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -513,80 +516,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-17T19:39:43.652745+00:00",
-"title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-"link": "https://therecord.media/canada-alberta-cyberattack-data",
-"score": 10.81,
-"tags": "#даркнет #кибервойна",
-"kind": "rss",
-"tok": [
-"alberta",
-"canada",
-"citizen",
-"cyberattack",
-"data",
-"during",
-"province",
-"says",
-"stolen"
-],
-"cve": []
-},
-{
-"t": "2026-12-17T19:39:47.835592+00:00",
-"title": "Fake carriers, real losses: organised crime exploits Europe's freight platforms",
-"link": "https://www.europol.europa.eu/media-press/newsroom/news/fake-carriers-real-losses-organised-crime-exploits-europes-freight-platforms",
-"score": 9.93,
-"tags": "#даркнет #аресты #расследование",
-"kind": "rss",
-"tok": [
-"carriers",
-"crime",
-"europe",
-"exploits",
-"fake",
-"freight",
-"losses",
-"organised",
-"platforms",
-"real"
-],
-"cve": []
-},
-{
-"t": "2026-12-17T19:39:51.502224+00:00",
-"title": "В среду Microsoft предупредила клиентов о том, что злоумышленники теперь используют…",
-"link": "https://t.me/true_secator/8923",
-"score": 8.39,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"http",
-"microsoft",
-"windows",
-"высокой",
-"драйвере",
-"злоумышленники",
-"используют",
-"исправленную",
-"клиентов",
-"недавно",
-"получила",
-"предупредила",
-"серьезности",
-"среду",
-"степени",
-"теперь",
-"уязвимость",
-"ядра"
-],
-"cve": [
-"cve-2026-145705",
-"cve-2026-145705",
-"cve-2026-145705"
-]
-},
 {
 "t": "2026-12-17T23:06:57.418298+00:00",
 "title": "У программного обеспечения, работающего в Интернете, есть проблемы с безопасностью | Угроза провода",
@@ -2696,12 +2625,84 @@
 "хакерам"
 ],
 "cve": []
+},
+{
+"t": "2026-12-25T20:38:50.438044+00:00",
+"title": "Платежное агентство больницы Сеульского национального университета взломали… утекла некоторая информация о пациентах",
+"link": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
+"score": 9.2,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"agency",
+"hacked",
+"hospital",
+"information",
+"leaked",
+"national",
+"patient",
+"payment",
+"seoul",
+"some",
+"university"
+],
+"cve": []
+},
+{
+"t": "2026-12-25T20:38:54.108725+00:00",
+"title": "Исследователи Лаборатории Касперского рассказали и более того продемонстрировали, как…",
+"link": "https://t.me/true_secator/8953",
+"score": 3.19,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"2026",
+"google",
+"research",
+"более",
+"вишинговые",
+"выкатили",
+"года",
+"детектировать",
+"исследователи",
+"касперского",
+"лаборатории",
+"муху",
+"научить",
+"отчет",
+"письма",
+"продемонстрировали",
+"рассказали",
+"сентябре",
+"того"
+],
+"cve": []
+},
+{
+"t": "2026-12-25T20:38:57.560253+00:00",
+"title": "В Австралии останавливают работу онлайн-сервисов на время праздников, чтобы предотвратить атаки",
+"link": "https://xakep.ru/2026/12/25/au-services-offline/",
+"score": 7.17,
+"tags": "#хакинг #новости",
+"kind": "rss",
+"tok": [
+"австралии",
+"атаки",
+"время",
+"онлайн-сервисов",
+"останавливают",
+"праздников",
+"предотвратить",
+"работу",
+"чтобы"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-25",
 "quiz": "2026-12-19",
 "term": "2026-12-25",
-"top_day": "2026-12-24"
+"top_day": "2026-12-25"
 }
 }
