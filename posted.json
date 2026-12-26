@@ -28,6 +28,7 @@
 "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/us-seeks-11b-crypto-stolen-north-korea-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/wrapped-monero-token-crashes-998-amid-suspected-135m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -254,6 +255,7 @@
 "https://www.securityweek.com/fbi-says-us-seized-1-2-billion-worth-of-cryptocurrency-stolen-from-binance/",
 "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
 "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+"https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
 "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
 "https://www.securityweek.com/in-other-news-trezor-implant-llmjacking-bills-hit-1m-sap-flaws-weaponized-within-days/",
 "https://www.securityweek.com/is-ai-making-us-worse-at-cybersecurity/",
@@ -496,11 +498,12 @@
 "tg:true_secator/8945",
 "tg:true_secator/8946",
 "tg:true_secator/8947",
+"tg:true_secator/8948",
 "tg:true_secator/8950",
 "tg:true_secator/8953"
 ],
-"last_post": "2026-12-25T20:38:57.560344+00:00",
-"n": 476,
+"last_post": "2026-12-26T00:38:05.956262+00:00",
+"n": 479,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -516,63 +519,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-17T23:06:57.418298+00:00",
-"title": "У программного обеспечения, работающего в Интернете, есть проблемы с безопасностью | Угроза провода",
-"link": "https://www.youtube.com/watch?v=c6LI4LrQDDM",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"internet",
-"problem",
-"running",
-"security",
-"software",
-"threat",
-"wire"
-],
-"cve": []
-},
-{
-"t": "2026-12-17T23:07:01.785419+00:00",
-"title": "Рекордный сбор северокорейских хакеров в 8 миллиардов долларов, IPO ИИ может ударить по криптовалюте: Asia Express",
-"link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"score": 12.14,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"asia",
-"could",
-"crypto",
-"express",
-"hackers",
-"haul",
-"ipos",
-"korean",
-"north",
-"record"
-],
-"cve": []
-},
-{
-"t": "2026-12-17T23:07:07.707583+00:00",
-"title": "Abbott пострадала от утечки данных более 14 миллионов раз и отзыва устройств класса 1",
-"link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-"score": 10.39,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"abbott",
-"breach",
-"class",
-"data",
-"device",
-"recall",
-"suffers"
-],
-"cve": []
-},
 {
 "t": "2026-12-18T02:22:19.416474+00:00",
 "title": "Исследователи F6 представили аналитику по ransomware на российском направлении за 2026…",
@@ -2695,6 +2641,75 @@
 "предотвратить",
 "работу",
 "чтобы"
+],
+"cve": []
+},
+{
+"t": "2026-12-26T00:37:57.276846+00:00",
+"title": "Оператор Lido Launchnodes выйдет из валидаторов Ethereum из-за нарушения безопасности",
+"link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"score": 9.07,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"breach",
+"ethereum",
+"exit",
+"following",
+"launchnodes",
+"lido",
+"operator",
+"security",
+"validators"
+],
+"cve": []
+},
+{
+"t": "2026-12-26T00:38:02.372415+00:00",
+"title": "Другие новости: RSA Quantum Research, хакерские атаки на польские энергетические компании, неисправленная уязвимость Windows для малого и среднего бизнеса",
+"link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+"score": 6.17,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"energy",
+"firms",
+"flaw",
+"hacked",
+"news",
+"other",
+"polish",
+"quantum",
+"research",
+"unpatched",
+"windows"
+],
+"cve": []
+},
+{
+"t": "2026-12-26T00:38:05.956102+00:00",
+"title": "Исследователи BI.ZONE рассказали , как и на каких этапах атаки злоумышленники используют…",
+"link": "https://t.me/true_secator/8948",
+"score": 3.65,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"zone",
+"автоматизации",
+"активность",
+"атаки",
+"вредоносного",
+"злоумышленники",
+"используют",
+"исследователи",
+"каких",
+"компании",
+"нацеливаясь",
+"разбирая",
+"рассказали",
+"российские",
+"создания",
+"этапах"
 ],
 "cve": []
 }
