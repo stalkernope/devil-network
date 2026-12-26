@@ -2,6 +2,7 @@
 "seen": [
 "CVE-2026-114713",
 "CVE-2026-123039",
+"CVE-2026-125615",
 "CVE-2026-132224",
 "CVE-2026-140097",
 "CVE-2026-146859",
@@ -9,6 +10,7 @@
 "CVE-2026-152070",
 "CVE-2026-152079",
 "CVE-2026-156441",
+"CVE-2026-156442",
 "CVE-2026-19868",
 "CVE-2026-80325",
 "https://3dnews.ru/1152892/utechka-topliva-sorvala-16y-zapusk-starship-za-schitanie-minuti-do-starta",
@@ -125,6 +127,7 @@
 "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
 "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
 "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+"https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
 "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
 "https://therecord.media/canada-alberta-cyberattack-data",
@@ -502,8 +505,8 @@
 "tg:true_secator/8950",
 "tg:true_secator/8953"
 ],
-"last_post": "2026-12-26T00:38:05.956262+00:00",
-"n": 479,
+"last_post": "2026-12-26T06:44:52.128770+00:00",
+"n": 482,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -519,73 +522,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-18T02:22:19.416474+00:00",
-"title": "Исследователи F6 представили аналитику по ransomware на российском направлении за 2026…",
-"link": "https://t.me/true_secator/8924",
-"score": 6.01,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"2026",
-"ransomware",
-"аналитику",
-"атак",
-"вайперов",
-"впервые",
-"использованием",
-"исследователи",
-"количество",
-"компании",
-"направлении",
-"общее",
-"представили",
-"российские",
-"российском",
-"уменьшилось"
-],
-"cve": []
-},
-{
-"t": "2026-12-18T02:22:23.633185+00:00",
-"title": "Why the Internet Keeps Breaking | Threat Wire",
-"link": "https://www.youtube.com/watch?v=Tu0mSjyghaU",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"breaking",
-"internet",
-"keeps",
-"threat",
-"wire"
-],
-"cve": []
-},
-{
-"t": "2026-12-18T02:22:27.589906+00:00",
-"title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
-"link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
-"score": 10.09,
-"tags": "#крипта #web3",
-"kind": "rss",
-"tok": [
-"again",
-"bitcoin",
-"customer",
-"data",
-"exposed",
-"ledger",
-"maker",
-"reviews",
-"this",
-"through",
-"time",
-"vendor",
-"wallet"
-],
-"cve": []
-},
 {
 "t": "2026-12-18T08:40:01.960768+00:00",
 "title": "1Password links November security breach to fake job interview",
@@ -2712,10 +2648,73 @@
 "этапах"
 ],
 "cve": []
+},
+{
+"t": "2026-12-26T06:44:41.166849+00:00",
+"title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+"link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+"score": 6.36,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"cyber",
+"fraud",
+"identifies",
+"interpol-led",
+"million",
+"operation",
+"seizes",
+"suspects"
+],
+"cve": []
+},
+{
+"t": "2026-12-26T06:44:45.502634+00:00",
+"title": "CVE-2026-156442: Quantum CatDV — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+"score": 5.96,
+"tags": "#уязвимости #CVE",
+"kind": "kev",
+"tok": [
+"catdv",
+"command",
+"cve-2026-156442",
+"elements",
+"improper",
+"neutralization",
+"quantum",
+"server",
+"special",
+"used",
+"vulnerability"
+],
+"cve": [
+"cve-2026-156442"
+]
+},
+{
+"t": "2026-12-26T06:44:52.128680+00:00",
+"title": "CVE-2026-125615: Six Apart Movable Type — Six Apart Movable Type OS Command Injection Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+"score": 5.79,
+"tags": "#уязвимости #CVE",
+"kind": "kev",
+"tok": [
+"apart",
+"command",
+"cve-2026-125615",
+"injection",
+"movable",
+"type",
+"vulnerability"
+],
+"cve": [
+"cve-2026-125615"
+]
 }
 ],
 "rubrics": {
-"tip": "2026-12-25",
+"tip": "2026-12-26",
 "quiz": "2026-12-19",
 "term": "2026-12-25",
 "top_day": "2026-12-25"
