@@ -87,6 +87,7 @@
 "https://habr.com/ru/articles/1122392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122392",
 "https://habr.com/ru/articles/1122600/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122600",
 "https://habr.com/ru/articles/1124962/?utm_campaign=1124962&utm_source=habrahabr&utm_medium=rss",
+"https://habr.com/ru/articles/1125556/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125556",
 "https://hackread.com/akira-ransomware-hosting-provider-arrested-romania/",
 "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
 "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
@@ -109,6 +110,7 @@
 "https://techcrunch.com/2026/11/15/helsing-backer-plural-raises-1-1b-to-fund-europes-next-moonshots/",
 "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
 "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
+"https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
 "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
 "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html",
 "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
@@ -232,6 +234,7 @@
 "https://www.malwarebytes.com/blog/data-breaches/2026/11/two-exposed-databases-held-over-3-5-billion-records",
 "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
 "https://www.malwarebytes.com/blog/news/2026/11/13-3-million-peoples-medical-data-exposed-companies-pay-300000",
+"https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ",
 "https://www.ransomware.live/id/Rm94Y29ubkBXaGl0ZWFybW9y",
 "https://www.ransomware.live/id/RmluYWwgTm90aWNlIEJlZm9yZSBQdWJsaWNhdGlvbkBldmVyZXN0",
 "https://www.ransomware.live/id/TW9tZW50dW0gVGVsZWNvbUBFbmRab25l",
@@ -511,8 +514,8 @@
 "tg:true_secator/8950",
 "tg:true_secator/8953"
 ],
-"last_post": "2026-12-26T18:41:34.361080+00:00",
-"n": 488,
+"last_post": "2026-12-26T22:28:24.595401+00:00",
+"n": 491,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -2720,6 +2723,66 @@
 "users",
 "whatsapp",
 "wire"
+],
+"cve": []
+},
+{
+"t": "2026-12-26T22:28:15.934290+00:00",
+"title": "Сообщается, что северокорейские крипто-хаки основаны на искусственном интеллекте и социальной инженерии.",
+"link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+"score": 8.65,
+"tags": "#IT #стартапы",
+"kind": "rss",
+"tok": [
+"crypto",
+"engineering",
+"hacks",
+"korean",
+"north",
+"powered",
+"reportedly",
+"social"
+],
+"cve": []
+},
+{
+"t": "2026-12-26T22:28:19.276984+00:00",
+"title": "Запретил LLM считать цены и выбирать складские строки: как я переписал ИИ-подбор серверов по B2B-остаткам",
+"link": "https://habr.com/ru/articles/1125556/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125556",
+"score": 7.48,
+"tags": "#IT #новости",
+"kind": "rss",
+"tok": [
+"b2b-остаткам",
+"выбирать",
+"запретил",
+"ии-подбор",
+"переписал",
+"серверов",
+"складские",
+"строки",
+"считать",
+"цены"
+],
+"cve": []
+},
+{
+"t": "2026-12-26T22:28:24.595262+00:00",
+"title": "🏴‍☠️ Redwire только что опубликовал новую жертву: Blue Cross Blue Shield Северной Дакоты.",
+"link": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ",
+"score": 6.78,
+"tags": "#ransomware #даркнет",
+"kind": "rss",
+"tok": [
+"blue",
+"cross",
+"dakota",
+"just",
+"north",
+"published",
+"redwire",
+"shield",
+"victim"
 ],
 "cve": []
 }
