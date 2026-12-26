@@ -61,6 +61,7 @@
 "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
 "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
 "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
+"https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -244,6 +245,7 @@
 "https://www.securitylab.ru/news/585510.php",
 "https://www.securitylab.ru/news/585752.php",
 "https://www.securitylab.ru/news/585926.php",
+"https://www.securitylab.ru/news/585934.php",
 "https://www.securityweek.com/3-charged-in-scheme-to-use-ai-to-impersonate-ceos-and-attorneys-to-steal-129-million/",
 "https://www.securityweek.com/ai-agents-got-root-on-linux-via-948-kernel-flaws-in-openai-research/",
 "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
@@ -502,11 +504,12 @@
 "tg:true_secator/8946",
 "tg:true_secator/8947",
 "tg:true_secator/8948",
+"tg:true_secator/8949",
 "tg:true_secator/8950",
 "tg:true_secator/8953"
 ],
-"last_post": "2026-12-26T06:44:52.128770+00:00",
-"n": 482,
+"last_post": "2026-12-26T13:48:17.312213+00:00",
+"n": 485,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -522,55 +525,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-18T08:40:01.960768+00:00",
-"title": "1Password links November security breach to fake job interview",
-"link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-"score": 9.5,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"1password",
-"breach",
-"fake",
-"interview",
-"links",
-"november",
-"security"
-],
-"cve": []
-},
-{
-"t": "2026-12-18T08:40:06.362313+00:00",
-"title": "Crypto Theft Tops $10 Billion Amid Rising Nation-State and AI Threats",
-"link": "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/",
-"score": 7.84,
-"tags": "#расследование #крипта #даркнет",
-"kind": "rss",
-"tok": [
-"amid",
-"billion",
-"crypto",
-"nation-state",
-"rising",
-"theft",
-"threats",
-"tops"
-],
-"cve": []
-},
-{
-"t": "2026-12-18T08:40:10.219880+00:00",
-"title": "Stripe as C2?",
-"link": "https://www.youtube.com/shorts/Z7rI-vjfLvo",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"stripe"
-],
-"cve": []
-},
 {
 "t": "2026-12-18T15:22:52.873771+00:00",
 "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
@@ -2711,11 +2665,80 @@
 "cve": [
 "cve-2026-125615"
 ]
+},
+{
+"t": "2026-12-26T13:48:09.576003+00:00",
+"title": "Исследователи Solar 4RAYS поделились практическими рекомендациями, как обнаруживать атаки…",
+"link": "https://t.me/true_secator/8949",
+"score": 2.5,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"4rays",
+"solar",
+"атаки",
+"атакующие",
+"доступные",
+"используя",
+"исследователи",
+"каналы",
+"леги",
+"легитимные",
+"нередко",
+"обнаруживать",
+"организацию",
+"поделились",
+"практическими",
+"проникнуть",
+"пытаются",
+"рекомендациями",
+"целевую",
+"через"
+],
+"cve": []
+},
+{
+"t": "2026-12-26T13:48:13.843143+00:00",
+"title": "The 2026 Public Breach Census",
+"link": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
+"score": 7.18,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"2026",
+"breach",
+"census",
+"public"
+],
+"cve": []
+},
+{
+"t": "2026-12-26T13:48:17.312124+00:00",
+"title": "Знакомьтесь, свежая кровь: больше трети хакерских банд, бьющих по России и СНГ, раньше никто не знал",
+"link": "https://www.securitylab.ru/news/585934.php",
+"score": 6.85,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"банд",
+"больше",
+"бьющих",
+"знакомьтесь",
+"знал",
+"кровь",
+"никто",
+"раньше",
+"россии",
+"свежая",
+"трети",
+"хакерских"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-26",
-"quiz": "2026-12-19",
+"quiz": "2026-12-26",
 "term": "2026-12-25",
 "top_day": "2026-12-25"
 }
