@@ -151,6 +151,7 @@
 "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
 "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
 "https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/",
+"https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
 "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
 "https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges/",
 "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
@@ -246,6 +247,7 @@
 "https://www.securitylab.ru/news/585752.php",
 "https://www.securitylab.ru/news/585926.php",
 "https://www.securitylab.ru/news/585934.php",
+"https://www.securitylab.ru/news/585965.php",
 "https://www.securityweek.com/3-charged-in-scheme-to-use-ai-to-impersonate-ceos-and-attorneys-to-steal-129-million/",
 "https://www.securityweek.com/ai-agents-got-root-on-linux-via-948-kernel-flaws-in-openai-research/",
 "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
@@ -370,6 +372,7 @@
 "https://www.youtube.com/watch?v=tEfNgifejKc",
 "https://www.youtube.com/watch?v=tWIv2mgeLxw",
 "https://www.youtube.com/watch?v=uOl963VB3oA",
+"https://www.youtube.com/watch?v=uddnyfqc1RM",
 "https://www.youtube.com/watch?v=vCAD3W43lIk",
 "https://www.youtube.com/watch?v=w2A52-dhO9E",
 "https://www.youtube.com/watch?v=wQmqdYomwac",
@@ -508,8 +511,8 @@
 "tg:true_secator/8950",
 "tg:true_secator/8953"
 ],
-"last_post": "2026-12-26T13:48:17.312213+00:00",
-"n": 485,
+"last_post": "2026-12-26T18:41:34.361080+00:00",
+"n": 488,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -525,75 +528,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-18T15:22:52.873771+00:00",
-"title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-"link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-"score": 11.65,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"390k",
-"affects",
-"breach",
-"crypto",
-"deloitte",
-"gemini",
-"google",
-"news",
-"other",
-"record",
-"theft",
-"titanium"
-],
-"cve": []
-},
-{
-"t": "2026-12-18T15:22:57.376296+00:00",
-"title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-"link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-"score": 9.16,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"attacks",
-"barracuda",
-"exploited",
-"vulnerability",
-"zero-day"
-],
-"cve": []
-},
-{
-"t": "2026-12-18T15:23:00.745693+00:00",
-"title": "Ранее уже упоминали, но остановимся подробнее. В начале этого месяца была обнаружена…",
-"link": "https://t.me/true_secator/8927",
-"score": 6.8,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"была",
-"внедрять",
-"вредоносным",
-"драйвер",
-"использовать",
-"клавиатуры",
-"месяца",
-"начале",
-"обнаружена",
-"остановимся",
-"подробнее",
-"позволяющая",
-"ранее",
-"распространенный",
-"сайтам",
-"серьезная",
-"упоминали",
-"уязвимость",
-"этого"
-],
-"cve": []
-},
 {
 "t": "2026-12-18T23:32:49.000825+00:00",
 "title": "NemesIIS добавлен в CISA KEV в прямом эфире",
@@ -2734,12 +2668,66 @@
 "хакерских"
 ],
 "cve": []
+},
+{
+"t": "2026-12-26T18:41:26.158719+00:00",
+"title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+"link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+"score": 10.32,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"after",
+"christmas",
+"coinbase",
+"confirms",
+"crypto",
+"exploit",
+"million",
+"withdrawals"
+],
+"cve": []
+},
+{
+"t": "2026-12-26T18:41:29.575492+00:00",
+"title": "С Рождеством, Coinbase. Ваши $86 миллионов уже едут к новым хозяевам",
+"link": "https://www.securitylab.ru/news/585965.php",
+"score": 7.22,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"coinbase",
+"ваши",
+"едут",
+"миллионов",
+"новым",
+"рождеством",
+"хозяевам"
+],
+"cve": []
+},
+{
+"t": "2026-12-26T18:41:34.360981+00:00",
+"title": "Why WhatsApp Is Logging Out iPhone Users | Threat Wire",
+"link": "https://www.youtube.com/watch?v=uddnyfqc1RM",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"iphone",
+"logging",
+"threat",
+"users",
+"whatsapp",
+"wire"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-26",
 "quiz": "2026-12-26",
 "term": "2026-12-25",
-"top_day": "2026-12-25"
+"top_day": "2026-12-26"
 }
 }
