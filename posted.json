@@ -66,6 +66,7 @@
 "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
 "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
 "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
+"https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
 "https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
@@ -95,6 +96,7 @@
 "https://habr.com/ru/articles/1125556/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125556",
 "https://habr.com/ru/articles/1125604/?utm_campaign=1125604&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1125604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125604",
+"https://habr.com/ru/companies/globalsign/articles/1125806/?utm_campaign=1125806&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/companies/selectel/articles/1120124/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120124",
 "https://hackread.com/akira-ransomware-hosting-provider-arrested-romania/",
 "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
@@ -188,6 +190,7 @@
 "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-infects-major-brands-sites-with-malware/",
 "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
 "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+"https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
 "https://www.bleepingcomputer.com/news/security/sega-newsletter-data-breach-exposes-22-million-email-addresses/",
 "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
 "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/",
@@ -526,8 +529,8 @@
 "tg:true_secator/8950",
 "tg:true_secator/8953"
 ],
-"last_post": "2026-12-27T15:36:13.975417+00:00",
-"n": 500,
+"last_post": "2026-12-27T20:06:39.934020+00:00",
+"n": 503,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -543,60 +546,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-19T18:54:14.424012+00:00",
-"title": "Catching ClickFix Chains",
-"link": "https://www.youtube.com/shorts/cK5fpqPtX6E",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"catching",
-"chains",
-"clickfix"
-],
-"cve": []
-},
-{
-"t": "2026-12-19T18:54:18.588444+00:00",
-"title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-"link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-"score": 10.49,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"2003",
-"accounts",
-"back",
-"breach",
-"dating",
-"impacts",
-"konami",
-"million"
-],
-"cve": []
-},
-{
-"t": "2026-12-19T18:54:22.652654+00:00",
-"title": "English Channel migrant smugglers on shore – 12 arrests across France, Germany, Netherlands and the UK",
-"link": "https://www.europol.europa.eu/media-press/newsroom/news/english-channel-migrant-smugglers-on-shore-12-arrests-across-france-germany-netherlands-uk",
-"score": 7.84,
-"tags": "#даркнет #аресты #расследование",
-"kind": "rss",
-"tok": [
-"across",
-"arrests",
-"channel",
-"english",
-"france",
-"germany",
-"migrant",
-"netherlands",
-"shore",
-"smugglers"
-],
-"cve": []
-},
 {
 "t": "2026-12-19T21:56:30.910496+00:00",
 "title": "Google нашел новый способ вызвать критическую ошибку ядра Linux без многопутевого TCP",
@@ -2710,12 +2659,66 @@
 "cve": [
 "cve-2026-138442"
 ]
+},
+{
+"t": "2026-12-27T20:06:31.167157+00:00",
+"title": "ARTEX, Hexstrike и CAIRN: мультиагентные фреймворки для взлома и пентестинга",
+"link": "https://habr.com/ru/companies/globalsign/articles/1125806/?utm_campaign=1125806&utm_source=habrahabr&utm_medium=rss",
+"score": 8.01,
+"tags": "#ИБ",
+"kind": "rss",
+"tok": [
+"artex",
+"cairn",
+"hexstrike",
+"взлома",
+"мультиагентные",
+"пентестинга",
+"фреймворки"
+],
+"cve": []
+},
+{
+"t": "2026-12-27T20:06:35.668167+00:00",
+"title": "FreakHosting LTD security breach: entire customer database copied",
+"link": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
+"score": 7.65,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"breach",
+"copied",
+"customer",
+"database",
+"entire",
+"freakhosting",
+"security"
+],
+"cve": []
+},
+{
+"t": "2026-12-27T20:06:39.933936+00:00",
+"title": "Rogers warns of data breach impacting internet and TV customers",
+"link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+"score": 7.37,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"breach",
+"customers",
+"data",
+"impacting",
+"internet",
+"rogers",
+"warns"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-27",
 "quiz": "2026-12-26",
 "term": "2026-12-27",
-"top_day": "2026-12-26"
+"top_day": "2026-12-27"
 }
 }
