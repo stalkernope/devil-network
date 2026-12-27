@@ -6,6 +6,7 @@
 "CVE-2026-132224",
 "CVE-2026-138442",
 "CVE-2026-140097",
+"CVE-2026-144980",
 "CVE-2026-145459",
 "CVE-2026-146859",
 "CVE-2026-146879",
@@ -37,6 +38,7 @@
 "https://cointelegraph.com/news/us-seeks-11b-crypto-stolen-north-korea-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/wrapped-monero-token-crashes-998-amid-suspected-135m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://darknetdiaries.com/episode/182/",
 "https://databreaches.net/2026/11/04/lab-1-warns-breach-data-now-exposes-thousands-more-firms/",
 "https://databreaches.net/2026/11/06/state-attorneys-general-secure-up-to-10-million-and-corrective-action-plan-from-perry-johnson-companies-after-2023-breach/",
@@ -199,6 +201,7 @@
 "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
 "https://www.bleepingcomputer.com/news/security/vanderbilt-university-hit-in-byod-ransomware-attack-data-theft-claimed/",
 "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
+"https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
 "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
 "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
 "https://www.bleepingcomputer.com/news/security/zyxel-fixes-zero-day-exploited-to-hack-nearly-1-000-network-switches/",
@@ -529,8 +532,8 @@
 "tg:true_secator/8950",
 "tg:true_secator/8953"
 ],
-"last_post": "2026-12-27T20:06:39.934020+00:00",
-"n": 503,
+"last_post": "2026-12-27T23:57:44.733152+00:00",
+"n": 506,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -546,57 +549,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-19T21:56:30.910496+00:00",
-"title": "Google нашел новый способ вызвать критическую ошибку ядра Linux без многопутевого TCP",
-"link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-"score": 6.77,
-"tags": "#новости #кибербезопасность",
-"kind": "rss",
-"tok": [
-"critical",
-"finds",
-"flaw",
-"google",
-"kernel",
-"linux",
-"multipath",
-"trigger",
-"without"
-],
-"cve": []
-},
-{
-"t": "2026-12-19T21:56:35.775406+00:00",
-"title": "Логика промышленного управления",
-"link": "https://www.youtube.com/shorts/tzsInx2b0wY",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"control",
-"industrial",
-"logic"
-],
-"cve": []
-},
-{
-"t": "2026-12-19T21:56:40.930086+00:00",
-"title": "Ландшафт угроз для систем промышленной автоматизации. 3 квартал 2026 г.",
-"link": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
-"score": 6.08,
-"tags": "#вирусы #исследования",
-"kind": "rss",
-"tok": [
-"2026",
-"automation",
-"industrial",
-"landscape",
-"systems",
-"threat"
-],
-"cve": []
-},
 {
 "t": "2026-12-20T00:40:14.179217+00:00",
 "title": "Провинция заявляет, что около 350 000 жителей Альберты могут пострадать от кибератаки",
@@ -2713,6 +2665,63 @@
 "warns"
 ],
 "cve": []
+},
+{
+"t": "2026-12-27T23:57:35.844451+00:00",
+"title": "Утечка данных Vodafone раскрывает банковские данные некоторых клиентов из Великобритании",
+"link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+"score": 6.49,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"banking",
+"breach",
+"customers",
+"data",
+"details",
+"exposes",
+"some",
+"vodafone"
+],
+"cve": []
+},
+{
+"t": "2026-12-27T23:57:40.460814+00:00",
+"title": "Запад строит стены. Сначала разработайте план Б",
+"link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"score": 5.05,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"build",
+"building",
+"first",
+"plan",
+"walls",
+"west",
+"your"
+],
+"cve": []
+},
+{
+"t": "2026-12-27T23:57:44.733048+00:00",
+"title": "CVE-2026-144980: Six Apart Movable Type — уязвимость наблюдаемого несоответствия Six Apart Movable Type",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+"score": 4.79,
+"tags": "#уязвимости #CVE",
+"kind": "kev",
+"tok": [
+"apart",
+"cve-2026-144980",
+"discrepancy",
+"movable",
+"observable",
+"type",
+"vulnerability"
+],
+"cve": [
+"cve-2026-144980"
+]
 }
 ],
 "rubrics": {
