@@ -14,6 +14,7 @@
 "CVE-2026-19868",
 "CVE-2026-80325",
 "https://3dnews.ru/1152892/utechka-topliva-sorvala-16y-zapusk-starship-za-schitanie-minuti-do-starta",
+"https://3dnews.ru/1153150/spustya-34-goda-v-set-utekli-ishodniki-windows-31-entuziasti-uge-smogli-sobrat-i-zapustit-sistemu",
 "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
 "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/magazine/binances-65b-freeze-order-hong-kong-suspicious-of-hype-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -132,6 +133,7 @@
 "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
 "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+"https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
 "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
 "https://therecord.media/canada-alberta-cyberattack-data",
 "https://therecord.media/city-of-osaka-japan-email-data-breach",
@@ -234,6 +236,8 @@
 "https://www.malwarebytes.com/blog/data-breaches/2026/11/two-exposed-databases-held-over-3-5-billion-records",
 "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
 "https://www.malwarebytes.com/blog/news/2026/11/13-3-million-peoples-medical-data-exposed-companies-pay-300000",
+"https://www.ransomware.live/id/67KV66y067KV7J24KOycoO2VnCkg7ZiEQEVYRlM",
+"https://www.ransomware.live/id/6rW_64ulQEVYRlM",
 "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ",
 "https://www.ransomware.live/id/Rm94Y29ubkBXaGl0ZWFybW9y",
 "https://www.ransomware.live/id/RmluYWwgTm90aWNlIEJlZm9yZSBQdWJsaWNhdGlvbkBldmVyZXN0",
@@ -514,8 +518,8 @@
 "tg:true_secator/8950",
 "tg:true_secator/8953"
 ],
-"last_post": "2026-12-26T22:28:24.595401+00:00",
-"n": 491,
+"last_post": "2026-12-27T01:51:30.174883+00:00",
+"n": 494,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -531,67 +535,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-18T23:32:49.000825+00:00",
-"title": "NemesIIS добавлен в CISA KEV в прямом эфире",
-"link": "https://www.youtube.com/shorts/1Wr-ofTIT8s",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"added",
-"cisa",
-"live",
-"nemesiis",
-"stream"
-],
-"cve": []
-},
-{
-"t": "2026-12-18T23:32:52.495745+00:00",
-"title": "Британское налоговое агентство подверглось хакерской атаке и так и не сообщило 8,5 миллионам человек, что их данные были украдены",
-"link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-"score": 16.04,
-"tags": "#даркнет #кибервойна",
-"kind": "rss",
-"tok": [
-"agency",
-"british",
-"data",
-"hacked",
-"million",
-"never",
-"people",
-"stolen",
-"their",
-"told"
-],
-"cve": [
-"cve-2017-10271"
-]
-},
-{
-"t": "2026-12-18T23:32:56.677916+00:00",
-"title": "Крипто-кражи превысили рекордные 10 миллиардов долларов в 2026 году, большая часть из которых принадлежит Северной Корее",
-"link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-"score": 11.2,
-"tags": "#крипта #web3",
-"kind": "rss",
-"tok": [
-"2026",
-"behind",
-"billion",
-"crypto",
-"korea",
-"most",
-"north",
-"record",
-"thefts",
-"topped",
-"with"
-],
-"cve": []
-},
 {
 "t": "2026-12-19T02:42:39.030966+00:00",
 "title": "Исследователи Лаборатории Касперского в новом отчете изучили цифровые следы Silver Fox в…",
@@ -2783,6 +2726,63 @@
 "redwire",
 "shield",
 "victim"
+],
+"cve": []
+},
+{
+"t": "2026-12-27T01:51:22.700156+00:00",
+"title": "🏴‍☠️ Exfs has just published a new victim : 법무법인(유한) 현",
+"link": "https://www.ransomware.live/id/67KV66y067KV7J24KOycoO2VnCkg7ZiEQEVYRlM",
+"score": 7.6,
+"tags": "#ransomware #даркнет",
+"kind": "rss",
+"tok": [
+"exfs",
+"just",
+"published",
+"victim"
+],
+"cve": []
+},
+{
+"t": "2026-12-27T01:51:26.090133+00:00",
+"title": "Спустя 34 года в Сеть утекли исходники Windows 3.1 — энтузиасты уже смогли собрать и запустить систему",
+"link": "https://3dnews.ru/1153150/spustya-34-goda-v-set-utekli-ishodniki-windows-31-entuziasti-uge-smogli-sobrat-i-zapustit-sistemu",
+"score": 6.88,
+"tags": "#IT #новости",
+"kind": "rss",
+"tok": [
+"windows",
+"года",
+"запустить",
+"исходники",
+"сеть",
+"систему",
+"смогли",
+"собрать",
+"спустя",
+"утекли",
+"энтузиасты"
+],
+"cve": []
+},
+{
+"t": "2026-12-27T01:51:30.174788+00:00",
+"title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+"link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+"score": 5.24,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"card",
+"credit",
+"customers",
+"data",
+"have",
+"skimmer",
+"stolen",
+"supr",
+"webrtc"
 ],
 "cve": []
 }
