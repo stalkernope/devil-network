@@ -4,6 +4,7 @@
 "CVE-2026-123039",
 "CVE-2026-125615",
 "CVE-2026-132224",
+"CVE-2026-138442",
 "CVE-2026-140097",
 "CVE-2026-145459",
 "CVE-2026-146859",
@@ -65,6 +66,7 @@
 "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
 "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
 "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
+"https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -259,6 +261,7 @@
 "https://www.securitylab.ru/news/585752.php",
 "https://www.securitylab.ru/news/585926.php",
 "https://www.securitylab.ru/news/585934.php",
+"https://www.securitylab.ru/news/585950.php",
 "https://www.securitylab.ru/news/585965.php",
 "https://www.securityweek.com/3-charged-in-scheme-to-use-ai-to-impersonate-ceos-and-attorneys-to-steal-129-million/",
 "https://www.securityweek.com/ai-agents-got-root-on-linux-via-948-kernel-flaws-in-openai-research/",
@@ -523,8 +526,8 @@
 "tg:true_secator/8950",
 "tg:true_secator/8953"
 ],
-"last_post": "2026-12-27T08:28:53.852053+00:00",
-"n": 497,
+"last_post": "2026-12-27T15:36:13.975417+00:00",
+"n": 500,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -540,147 +543,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-19T08:40:21.862464+00:00",
-"title": "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs",
-"link": "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/",
-"score": 7.51,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"after",
-"breaches",
-"call",
-"data",
-"hackers",
-"lawsuits",
-"logs",
-"numbers",
-"over",
-"pays",
-"security",
-"settle",
-"social",
-"took"
-],
-"cve": []
-},
-{
-"t": "2026-12-19T08:40:25.354339+00:00",
-"title": "В среду Redis (Remote Dictionary Server) подтвердила, что стала жертвой кибератаки. Атака…",
-"link": "https://t.me/true_secator/8928",
-"score": 3.45,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"dictionary",
-"redis",
-"remote",
-"server",
-"атака",
-"декабря",
-"доступ",
-"жертвой",
-"злоумышленник",
-"кибератаки",
-"когда",
-"началась",
-"подтвердила",
-"получил",
-"результатами",
-"сервису",
-"среду",
-"стала",
-"тестирован",
-"управления"
-],
-"cve": []
-},
-{
-"t": "2026-12-19T08:40:30.019702+00:00",
-"title": "This Malware Hides Inside a Google DNS Lookup",
-"link": "https://www.youtube.com/watch?v=uOl963VB3oA",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"google",
-"hides",
-"inside",
-"lookup",
-"malware",
-"this"
-],
-"cve": []
-},
-{
-"t": "2026-12-19T14:42:38.535334+00:00",
-"title": "Never-before-seen cyberweapon used in US water system attacks",
-"link": "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/",
-"score": 8.06,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"attacks",
-"cyberweapon",
-"never-before-seen",
-"system",
-"used",
-"water"
-],
-"cve": []
-},
-{
-"t": "2026-12-19T14:42:41.919577+00:00",
-"title": "Представлен открытый проект TeleDrive для использования Telegram как бесплатное облачное хранилище",
-"link": "https://habr.com/ru/articles/1122392/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122392",
-"score": 7.95,
-"tags": "#IT #новости",
-"kind": "rss",
-"tok": [
-"teledrive",
-"telegram",
-"бесплатное",
-"использования",
-"облачное",
-"открытый",
-"представлен",
-"проект",
-"хранилище"
-],
-"cve": []
-},
-{
-"t": "2026-12-19T14:42:45.440987+00:00",
-"title": "Новая вредоносная ПО для Android под названием GhostBroker распространяется через…",
-"link": "https://t.me/true_secator/8925",
-"score": 0.85,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"android",
-"ghostbroker",
-"root-прав",
-"более",
-"включает",
-"вредоносная",
-"инвестплатформу",
-"компани",
-"мошенническую",
-"названием",
-"новая",
-"получения",
-"распространяется",
-"устройствах",
-"фейковая",
-"через",
-"эксплойтов"
-],
-"cve": [
-"cve-2026-43499",
-"cve-2026-43284"
-]
-},
 {
 "t": "2026-12-19T18:54:14.424012+00:00",
 "title": "Catching ClickFix Chains",
@@ -2786,12 +2648,74 @@
 "часть"
 ],
 "cve": []
+},
+{
+"t": "2026-12-27T15:36:06.101273+00:00",
+"title": "Research data at several Chinese universities lost forever to ransomware, emergency campus notice says",
+"link": "https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/",
+"score": 7.1,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"campus",
+"chinese",
+"data",
+"emergency",
+"forever",
+"lost",
+"notice",
+"ransomware",
+"research",
+"says",
+"several",
+"universities"
+],
+"cve": []
+},
+{
+"t": "2026-12-27T15:36:09.815421+00:00",
+"title": "142 миллиона долларов, 5760 подозреваемых и 48 юрисдикций. Итоги международной операции Интерпола",
+"link": "https://www.securitylab.ru/news/585950.php",
+"score": 6.89,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"5760",
+"долларов",
+"интерпола",
+"итоги",
+"международной",
+"миллиона",
+"операции",
+"подозреваемых",
+"юрисдикций"
+],
+"cve": []
+},
+{
+"t": "2026-12-27T15:36:13.975329+00:00",
+"title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform — ServiceNow AI Platform Unsafe Reflection Vulnerability",
+"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+"score": 5.71,
+"tags": "#уязвимости #CVE",
+"kind": "kev",
+"tok": [
+"cve-2026-138442",
+"platform",
+"reflection",
+"servicenow",
+"unsafe",
+"vulnerability"
+],
+"cve": [
+"cve-2026-138442"
+]
 }
 ],
 "rubrics": {
 "tip": "2026-12-27",
 "quiz": "2026-12-26",
-"term": "2026-12-25",
+"term": "2026-12-27",
 "top_day": "2026-12-26"
 }
 }
