@@ -18,6 +18,7 @@
 "CVE-2026-80325",
 "https://3dnews.ru/1152892/utechka-topliva-sorvala-16y-zapusk-starship-za-schitanie-minuti-do-starta",
 "https://3dnews.ru/1153150/spustya-34-goda-v-set-utekli-ishodniki-windows-31-entuziasti-uge-smogli-sobrat-i-zapustit-sistemu",
+"https://3dnews.ru/1153167/ii-stal-slishkom-silyon-v-matematike-google-ogranichit-gemini-radi-spaseniya-shifrovaniya",
 "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
 "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/magazine/binances-65b-freeze-order-hong-kong-suspicious-of-hype-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -136,6 +137,7 @@
 "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
 "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
 "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+"https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
 "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
 "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
 "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -143,6 +145,7 @@
 "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
 "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
 "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+"https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
 "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
 "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
@@ -532,8 +535,8 @@
 "tg:true_secator/8950",
 "tg:true_secator/8953"
 ],
-"last_post": "2026-12-27T23:57:44.733152+00:00",
-"n": 506,
+"last_post": "2026-12-28T05:57:29.897502+00:00",
+"n": 509,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -549,120 +552,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-20T00:40:14.179217+00:00",
-"title": "Провинция заявляет, что около 350 000 жителей Альберты могут пострадать от кибератаки",
-"link": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
-"score": 6.4,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"about",
-"affected",
-"albertans",
-"cyberattack",
-"province",
-"says"
-],
-"cve": []
-},
-{
-"t": "2026-12-20T00:40:19.915042+00:00",
-"title": "Oxnard Union подтверждает утечку данных через две недели после кибератаки",
-"link": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
-"score": 6.31,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"after",
-"breach",
-"confirms",
-"cyberattack",
-"data",
-"oxnard",
-"union",
-"weeks"
-],
-"cve": []
-},
-{
-"t": "2026-12-20T00:40:25.429094+00:00",
-"title": "Почему все думали, что ИИ взломал шифрование | Угроза провода",
-"link": "https://www.youtube.com/watch?v=iji9WEyrr18",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"broken",
-"encryption",
-"everyone",
-"thought",
-"threat",
-"wire"
-],
-"cve": []
-},
-{
-"t": "2026-12-20T05:42:04.119107+00:00",
-"title": "Генеральный прокурор Джеймс получил 1,1 миллиона долларов и реформы кибербезопасности от Evolve Bank после утечки данных",
-"link": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
-"score": 10.19,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"after",
-"attorney",
-"bank",
-"breach",
-"cybersecurity",
-"data",
-"evolve",
-"from",
-"general",
-"james",
-"million",
-"reforms",
-"secures"
-],
-"cve": []
-},
-{
-"t": "2026-12-20T05:42:07.631646+00:00",
-"title": "Утечка данных Deloitte раскрыла информацию почти 390 000 сотрудников",
-"link": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
-"score": 6.09,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"breach",
-"data",
-"deloitte",
-"employees",
-"exposed",
-"info",
-"nearly"
-],
-"cve": []
-},
-{
-"t": "2026-12-20T05:42:11.502288+00:00",
-"title": "CVE-2026-152079: Acronis Acronis Backup — уязвимость внедрения команд ОС Acronis Backup",
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
-"score": 5.85,
-"tags": "#уязвимости #CVE",
-"kind": "kev",
-"tok": [
-"acronis",
-"backup",
-"command",
-"cve-2026-152079",
-"injection",
-"vulnerability"
-],
-"cve": [
-"cve-2026-152079"
-]
-},
 {
 "t": "2026-12-20T11:13:55.626979+00:00",
 "title": "HackTheBox - Энигма",
@@ -2722,6 +2611,69 @@
 "cve": [
 "cve-2026-144980"
 ]
+},
+{
+"t": "2026-12-28T05:57:17.621454+00:00",
+"title": "ИИ стал слишком силён в математике — Google ограничит Gemini ради спасения шифрования",
+"link": "https://3dnews.ru/1153167/ii-stal-slishkom-silyon-v-matematike-google-ogranichit-gemini-radi-spaseniya-shifrovaniya",
+"score": 7.21,
+"tags": "#IT #новости",
+"kind": "rss",
+"tok": [
+"gemini",
+"google",
+"математике",
+"ограничит",
+"ради",
+"силён",
+"слишком",
+"спасения",
+"стал",
+"шифрования"
+],
+"cve": []
+},
+{
+"t": "2026-12-28T05:57:23.669502+00:00",
+"title": "Критический недостаток Apache ActiveMQ позволяет использовать RCE без аутентификации на брокерах с включенными WebSockets",
+"link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+"score": 7.19,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"activemq",
+"allows",
+"apache",
+"brokers",
+"critical",
+"enabled",
+"flaw",
+"unauthenticated",
+"websockets",
+"with"
+],
+"cve": []
+},
+{
+"t": "2026-12-28T05:57:29.897422+00:00",
+"title": "Злоумышленник взломал песочницу Vibe Mistral AI, раскрыл код клиента и неразгаданные секреты",
+"link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+"score": 6.65,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"breached",
+"code",
+"customer",
+"exposure",
+"intruder",
+"mistral",
+"sandboxes",
+"secrets",
+"unresolved",
+"vibe"
+],
+"cve": []
 }
 ],
 "rubrics": {
