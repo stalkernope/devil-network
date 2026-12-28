@@ -107,6 +107,7 @@
 "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
 "https://hackread.com/kazu-ransomware-arrest-morocco-managemyhealth-breach/",
 "https://hackread.com/node-js-rce-exploit-found-after-flaw-disclosure/",
+"https://hackread.com/sompo-japan-27m-records-exposed-second-vendor-breach/",
 "https://hackread.com/woolworths-database-breach-14m-customer-records/",
 "https://isc.sans.edu/diary/rss/33498",
 "https://isc.sans.edu/diary/rss/33588",
@@ -151,6 +152,7 @@
 "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
 "https://therecord.media/canada-alberta-cyberattack-data",
 "https://therecord.media/city-of-osaka-japan-email-data-breach",
+"https://therecord.media/france-cyberattack-ransomware-anubis",
 "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
 "https://therecord.media/queens-library-ransomware-causes-disruptions",
 "https://therecord.media/stolen-binance-crypto-recovered-doj-facestealer-disrupted",
@@ -533,10 +535,11 @@
 "tg:true_secator/8948",
 "tg:true_secator/8949",
 "tg:true_secator/8950",
-"tg:true_secator/8953"
+"tg:true_secator/8953",
+"tg:true_secator/8956"
 ],
-"last_post": "2026-12-28T05:57:29.897502+00:00",
-"n": 509,
+"last_post": "2026-12-28T16:15:22.446430+00:00",
+"n": 512,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -552,110 +555,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-20T11:13:55.626979+00:00",
-"title": "HackTheBox - Энигма",
-"link": "https://www.youtube.com/watch?v=ipwxobkLiEA",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"enigma",
-"hackthebox"
-],
-"cve": []
-},
-{
-"t": "2026-12-20T11:13:59.039546+00:00",
-"title": "Баннер согласия на cookie теперь работает на хакеров. Новые скиммеры научились гибко подстраиваться под выбор пользователя",
-"link": "https://www.securitylab.ru/news/585752.php",
-"score": 8.86,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"cookie",
-"баннер",
-"выбор",
-"гибко",
-"научились",
-"новые",
-"подстраиваться",
-"пользователя",
-"работает",
-"скиммеры",
-"согласия",
-"теперь",
-"хакеров"
-],
-"cve": []
-},
-{
-"t": "2026-12-20T11:14:02.559433+00:00",
-"title": "Луна, вампиры и их фамильяры, или волшебная таблетка ИИ",
-"link": "https://habr.com/ru/articles/1122600/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122600",
-"score": 8.56,
-"tags": "#IT #новости",
-"kind": "rss",
-"tok": [
-"вампиры",
-"волшебная",
-"луна",
-"таблетка",
-"фамильяры"
-],
-"cve": []
-},
-{
-"t": "2026-12-20T16:12:58.486944+00:00",
-"title": "CVE-2026-146879: Mitel MiCollab — Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
-"score": 7.74,
-"tags": "#уязвимости #CVE",
-"kind": "kev",
-"tok": [
-"credentials",
-"cve-2026-146879",
-"hard-coded",
-"micollab",
-"mitel",
-"vulnerability"
-],
-"cve": [
-"cve-2026-146879"
-]
-},
-{
-"t": "2026-12-20T16:13:03.643515+00:00",
-"title": "Blind Ranking Numbers (Ed Copeland)",
-"link": "https://www.youtube.com/shorts/UMQ9dMYlIIQ",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"blind",
-"copeland",
-"numbers",
-"ranking"
-],
-"cve": []
-},
-{
-"t": "2026-12-20T16:13:07.740925+00:00",
-"title": "How the fight against financial crime is helping criminals",
-"link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"score": 7.39,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"against",
-"crime",
-"criminals",
-"fight",
-"financial",
-"helping"
-],
-"cve": []
-},
 {
 "t": "2026-12-20T20:09:14.900292+00:00",
 "title": "Хакера осудили за поддерживаемую Россией атаку на энергетический сектор США",
@@ -2674,12 +2573,85 @@
 "vibe"
 ],
 "cve": []
+},
+{
+"t": "2026-12-28T16:15:14.767133+00:00",
+"title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+"link": "https://therecord.media/france-cyberattack-ransomware-anubis",
+"score": 10.25,
+"tags": "#даркнет #кибервойна",
+"kind": "rss",
+"tok": [
+"clients",
+"confirms",
+"cyberattack",
+"durov",
+"firm",
+"french",
+"include",
+"telegram",
+"whose"
+],
+"cve": []
+},
+{
+"t": "2026-12-28T16:15:18.212891+00:00",
+"title": "Исследователи Calif продемонстрировали Zero-Click атаки на iPhone от Apple через AirDrop…",
+"link": "https://t.me/true_secator/8956",
+"score": 5.32,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"airdrop",
+"apple",
+"calif",
+"iphone",
+"zero-click",
+"атаки",
+"версии",
+"включая",
+"возможной",
+"исследователи",
+"которая",
+"остается",
+"последней",
+"продемонстрировали",
+"работающих",
+"управлением",
+"устройствах",
+"через"
+],
+"cve": [
+"cve-2026-114015",
+"cve-2026-114015",
+"cve-2026-114015",
+"cve-2026-114015"
+]
+},
+{
+"t": "2026-12-28T16:15:22.446346+00:00",
+"title": "Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach",
+"link": "https://hackread.com/sompo-japan-27m-records-exposed-second-vendor-breach/",
+"score": 9.98,
+"tags": "#даркнет #утечки",
+"kind": "rss",
+"tok": [
+"breach",
+"exposed",
+"japan",
+"records",
+"second",
+"sompo",
+"vendor",
+"warns"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-27",
 "quiz": "2026-12-26",
-"term": "2026-12-27",
+"term": "2026-12-28",
 "top_day": "2026-12-27"
 }
 }
