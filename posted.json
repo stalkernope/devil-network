@@ -27,6 +27,7 @@
 "https://cointelegraph.com/markets/bitcoin-etfs-13b-biggest-weekly-outflow-late-june?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/markets/bitcoin-etfs-third-largest-weekly-outflows-1-8-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/american-bitcoins-126m-profit-masks-mining-pressure-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/bitmine-6b-net-loss-eth-treasury-holdings?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,6 +146,7 @@
 "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
 "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
 "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+"https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
 "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
 "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
@@ -423,6 +425,7 @@
 "https://xakep.ru/2026/12/24/w3c-leak/",
 "https://xakep.ru/2026/12/25/au-services-offline/",
 "https://xakep.ru/2026/12/25/cve-2026-145459/",
+"https://xakep.ru/2026/12/28/curve-failed-attack/",
 "https://xakep.ru/2026/12/28/shinyhunters-breachforums/",
 "tg:durov/553",
 "tg:durov/554",
@@ -541,8 +544,8 @@
 "tg:true_secator/8955",
 "tg:true_secator/8956"
 ],
-"last_post": "2026-12-29T00:40:25.327230+00:00",
-"n": 515,
+"last_post": "2026-12-29T07:42:57.981140+00:00",
+"n": 518,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -558,59 +561,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-21T02:42:40.223595+00:00",
-"title": "Malware Packaging Explained",
-"link": "https://www.youtube.com/shorts/AFCkfNi4eHQ",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"explained",
-"malware",
-"packaging"
-],
-"cve": []
-},
-{
-"t": "2026-12-21T02:42:44.416499+00:00",
-"title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-"link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-"score": 6.37,
-"tags": "#IT #гаджеты",
-"kind": "rss",
-"tok": [
-"daughter",
-"experimental",
-"model",
-"openai",
-"poetry",
-"says",
-"trained",
-"unexpectedly",
-"wrote"
-],
-"cve": []
-},
-{
-"t": "2026-12-21T02:42:48.712336+00:00",
-"title": "CVE-2026-146859: Mitel MiCollab — Mitel MiCollab OS Command Injection Vulnerability",
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
-"score": 5.79,
-"tags": "#уязвимости #CVE",
-"kind": "kev",
-"tok": [
-"command",
-"cve-2026-146859",
-"injection",
-"micollab",
-"mitel",
-"vulnerability"
-],
-"cve": [
-"cve-2026-146859"
-]
-},
 {
 "t": "2026-12-21T09:45:56.532770+00:00",
 "title": "PHP выпустила обновления для устранения ряда уязвимостей, включая две критические,…",
@@ -2614,10 +2564,65 @@
 "cve": [
 "cve-2026-159651"
 ]
+},
+{
+"t": "2026-12-29T07:42:49.965002+00:00",
+"title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+"link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+"score": 12.83,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"confirms",
+"exploiting",
+"hackers",
+"halo",
+"halo2shell",
+"halopsa",
+"self-hosted",
+"servers",
+"unpatched"
+],
+"cve": []
+},
+{
+"t": "2026-12-29T07:42:54.423354+00:00",
+"title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+"link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"score": 8.42,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"477m",
+"aave",
+"accelerate",
+"leveraged",
+"proposal",
+"seeks",
+"unwind"
+],
+"cve": []
+},
+{
+"t": "2026-12-29T07:42:57.981078+00:00",
+"title": "Провалившаяся атака на Curve Finance обошлась хакеру в $63 000",
+"link": "https://xakep.ru/2026/12/28/curve-failed-attack/",
+"score": 8.21,
+"tags": "#хакинг #новости",
+"kind": "rss",
+"tok": [
+"curve",
+"finance",
+"атака",
+"обошлась",
+"провалившаяся",
+"хакеру"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-27",
+"tip": "2026-12-29",
 "quiz": "2026-12-26",
 "term": "2026-12-28",
 "top_day": "2026-12-27"
