@@ -148,6 +148,7 @@
 "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
 "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+"https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
 "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
 "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
 "https://therecord.media/canada-alberta-cyberattack-data",
@@ -422,6 +423,7 @@
 "https://xakep.ru/2026/12/24/w3c-leak/",
 "https://xakep.ru/2026/12/25/au-services-offline/",
 "https://xakep.ru/2026/12/25/cve-2026-145459/",
+"https://xakep.ru/2026/12/28/shinyhunters-breachforums/",
 "tg:durov/553",
 "tg:durov/554",
 "tg:durov/556",
@@ -536,10 +538,11 @@
 "tg:true_secator/8949",
 "tg:true_secator/8950",
 "tg:true_secator/8953",
+"tg:true_secator/8955",
 "tg:true_secator/8956"
 ],
-"last_post": "2026-12-28T16:15:22.446430+00:00",
-"n": 512,
+"last_post": "2026-12-29T00:40:25.327230+00:00",
+"n": 515,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -555,116 +558,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-20T20:09:14.900292+00:00",
-"title": "Хакера осудили за поддерживаемую Россией атаку на энергетический сектор США",
-"link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-"score": 7.4,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"attacks",
-"energy",
-"hacker",
-"russian-backed",
-"sector",
-"sentenced"
-],
-"cve": []
-},
-{
-"t": "2026-12-20T20:09:18.551045+00:00",
-"title": "Северная Корея может опустошить криптовалютную биржу за считанные минуты. Обналичивание по-прежнему занимает месяцы",
-"link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-"score": 6.67,
-"tags": "#крипта #web3",
-"kind": "rss",
-"tok": [
-"cashing",
-"crypto",
-"drain",
-"exchange",
-"korea",
-"minutes",
-"months",
-"north",
-"still",
-"takes"
-],
-"cve": []
-},
-{
-"t": "2026-12-20T20:09:22.843147+00:00",
-"title": "Промежуточный DNS TXT",
-"link": "https://www.youtube.com/shorts/qgrZ2Em2sp8",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"staging"
-],
-"cve": []
-},
-{
-"t": "2026-12-20T23:35:57.080805+00:00",
-"title": "Дайджест Ходлера 2026: апокалипсис ИИ, цикл биткойнов оправдан, Трамп превосходит все",
-"link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"score": 6.51,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"2026",
-"apocalypse",
-"bitcoin",
-"cycle",
-"digest",
-"everything",
-"hodler",
-"trump",
-"trumps",
-"vindicated"
-],
-"cve": []
-},
-{
-"t": "2026-12-20T23:36:00.474296+00:00",
-"title": "Что-то пошло не так — 16-й полёт Starship сорвался из-за утечки топлива",
-"link": "https://3dnews.ru/1152892/utechka-topliva-sorvala-16y-zapusk-starship-za-schitanie-minuti-do-starta",
-"score": 6.18,
-"tags": "#IT #новости",
-"kind": "rss",
-"tok": [
-"16-й",
-"starship",
-"из-за",
-"полёт",
-"пошло",
-"сорвался",
-"топлива",
-"утечки",
-"что-то"
-],
-"cve": []
-},
-{
-"t": "2026-12-20T23:36:06.437008+00:00",
-"title": "CVE-2026-152070: Acronis Acronis Backup — уязвимость неправильной авторизации Acronis Backup",
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
-"score": 5.87,
-"tags": "#уязвимости #CVE",
-"kind": "kev",
-"tok": [
-"acronis",
-"authorization",
-"backup",
-"cve-2026-152070",
-"improper",
-"vulnerability"
-],
-"cve": [
-"cve-2026-152070"
-]
-},
 {
 "t": "2026-12-21T02:42:40.223595+00:00",
 "title": "Malware Packaging Explained",
@@ -2646,6 +2539,81 @@
 "warns"
 ],
 "cve": []
+},
+{
+"t": "2026-12-29T00:40:17.885529+00:00",
+"title": "⚡ Резюме: iPhone 0-Day, Halo2Shell, модели искусственного интеллекта без цензуры, нарушение W3C, взлом Coinbase и многое другое",
+"link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+"score": 11.12,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"0-day",
+"breach",
+"coinbase",
+"hack",
+"halo2shell",
+"iphone",
+"models",
+"more",
+"recap",
+"uncensored"
+],
+"cve": []
+},
+{
+"t": "2026-12-29T00:40:21.405753+00:00",
+"title": "Власти США раскрыли личности двух участников ShinyHunters и обвиняют их в создании BreachForums",
+"link": "https://xakep.ru/2026/12/28/shinyhunters-breachforums/",
+"score": 10.36,
+"tags": "#хакинг #новости",
+"kind": "rss",
+"tok": [
+"breachforums",
+"shinyhunters",
+"власти",
+"двух",
+"личности",
+"обвиняют",
+"раскрыли",
+"создании",
+"участников"
+],
+"cve": []
+},
+{
+"t": "2026-12-29T00:40:25.327133+00:00",
+"title": "Google обнаружила бэкдор, внедренный год назад в пакеты Anacron в Debian , который…",
+"link": "https://t.me/true_secator/8955",
+"score": 5.9,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"anacron",
+"cve-2026-15",
+"debian",
+"google",
+"linux",
+"root",
+"бэкдор",
+"внедренный",
+"доступом",
+"злоумышленникам",
+"который",
+"назад",
+"обнаружила",
+"ограниченным",
+"пакеты",
+"повысить",
+"позволял",
+"привилегии",
+"свои",
+"системе",
+"уровня"
+],
+"cve": [
+"cve-2026-159651"
+]
 }
 ],
 "rubrics": {
