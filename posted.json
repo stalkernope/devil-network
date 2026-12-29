@@ -72,6 +72,7 @@
 "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
 "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
 "https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/",
+"https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -325,6 +326,7 @@
 "https://www.youtube.com/shorts/TNzjxU_yfbY",
 "https://www.youtube.com/shorts/Tr6yWDB0f0c",
 "https://www.youtube.com/shorts/UMQ9dMYlIIQ",
+"https://www.youtube.com/shorts/VShPYu3RlI4",
 "https://www.youtube.com/shorts/WHOxCLffxP8",
 "https://www.youtube.com/shorts/Z7rI-vjfLvo",
 "https://www.youtube.com/shorts/cK5fpqPtX6E",
@@ -542,10 +544,11 @@
 "tg:true_secator/8950",
 "tg:true_secator/8953",
 "tg:true_secator/8955",
-"tg:true_secator/8956"
+"tg:true_secator/8956",
+"tg:true_secator/8959"
 ],
-"last_post": "2026-12-29T07:42:57.981140+00:00",
-"n": 518,
+"last_post": "2026-12-29T15:59:34.484319+00:00",
+"n": 521,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -561,70 +564,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-21T09:45:56.532770+00:00",
-"title": "PHP выпустила обновления для устранения ряда уязвимостей, включая две критические,…",
-"link": "https://t.me/true_secator/8929",
-"score": 5.37,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"apache",
-"веб-серверах",
-"включая",
-"выполнять",
-"выпустила",
-"злоумышленникам",
-"которые",
-"критические",
-"неавторизованным",
-"обновления",
-"однако",
-"позволяют",
-"ряда",
-"удаленно",
-"устранения",
-"уязвимостей"
-],
-"cve": [
-"cve-2026-151113",
-"cve-2026-150630",
-"cve-2026-151113",
-"cve-2026-150630"
-]
-},
-{
-"t": "2026-12-21T09:46:01.654091+00:00",
-"title": "Подкаст Payload 013 — Наследование привилегий через MCP",
-"link": "https://www.youtube.com/watch?v=c9PXZNY2zQ8",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"inheritance",
-"payload",
-"podcast",
-"privilege"
-],
-"cve": []
-},
-{
-"t": "2026-12-21T09:46:07.532401+00:00",
-"title": "Утечка данных Konami может затронуть 2,2 миллиона записей",
-"link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
-"score": 12.81,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"affect",
-"breach",
-"data",
-"konami",
-"million",
-"records"
-],
-"cve": []
-},
 {
 "t": "2026-12-21T19:42:47.420176+00:00",
 "title": "Ardian Confirms CRM Breach as WhiteArmor Hackers Claim 500GB Data Theft",
@@ -2619,12 +2558,85 @@
 "хакеру"
 ],
 "cve": []
+},
+{
+"t": "2026-12-29T15:59:24.171371+00:00",
+"title": "Злоумышленники воспользовались уязвимостью Apache Axis в облачном сервисе управления…",
+"link": "https://t.me/true_secator/8959",
+"score": 11.2,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"apache",
+"axis",
+"citrix",
+"воспользовались",
+"выкрасть",
+"данные",
+"злоумышленники",
+"клиентов",
+"конечными",
+"облачном",
+"позволило",
+"понедельник",
+"сервисе",
+"сообщила",
+"точками",
+"управления",
+"уязвимостью",
+"хакер"
+],
+"cve": [
+"cve-2026-90436",
+"cve-2026-90436"
+]
+},
+{
+"t": "2026-12-29T15:59:28.550398+00:00",
+"title": "Полоса превратилась в C2",
+"link": "https://www.youtube.com/shorts/VShPYu3RlI4",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"stripe",
+"turned"
+],
+"cve": []
+},
+{
+"t": "2026-12-29T15:59:34.484228+00:00",
+"title": "Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements",
+"link": "https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/",
+"score": 10.06,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"attorney",
+"data",
+"failing",
+"from",
+"general",
+"haven",
+"health",
+"improvements",
+"james",
+"million",
+"patients",
+"protect",
+"requires",
+"secures",
+"security",
+"settlement",
+"yale"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-29",
 "quiz": "2026-12-26",
-"term": "2026-12-28",
+"term": "2026-12-29",
 "top_day": "2026-12-27"
 }
 }
