@@ -185,6 +185,7 @@
 "https://www.bleepingcomputer.com/news/security/five-warning-signs-of-ransomware-breach-before-encryption-or-data-theft/",
 "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
 "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+"https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
 "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
 "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
 "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
@@ -200,6 +201,7 @@
 "https://www.bleepingcomputer.com/news/security/new-windows-signdrop-zero-day-gives-hackers-system-privileges/",
 "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-infects-major-brands-sites-with-malware/",
 "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+"https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
 "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
 "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
 "https://www.bleepingcomputer.com/news/security/sega-newsletter-data-breach-exposes-22-million-email-addresses/",
@@ -444,6 +446,7 @@
 "tg:durov/578",
 "tg:durov/580",
 "tg:durov/583",
+"tg:durov/585",
 "tg:investigations/374",
 "tg:investigations/377",
 "tg:investigations/379",
@@ -547,8 +550,8 @@
 "tg:true_secator/8956",
 "tg:true_secator/8959"
 ],
-"last_post": "2026-12-29T15:59:34.484319+00:00",
-"n": 521,
+"last_post": "2026-12-29T22:08:18.246865+00:00",
+"n": 524,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -564,73 +567,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-21T19:42:47.420176+00:00",
-"title": "Ardian Confirms CRM Breach as WhiteArmor Hackers Claim 500GB Data Theft",
-"link": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
-"score": 11.05,
-"tags": "#даркнет #утечки",
-"kind": "rss",
-"tok": [
-"500gb",
-"ardian",
-"breach",
-"claim",
-"confirms",
-"data",
-"hackers",
-"theft",
-"whitearmor"
-],
-"cve": []
-},
-{
-"t": "2026-12-21T19:42:51.241252+00:00",
-"title": "Злоумышленники в настоящее время активно нацелились на уязвимость SAP NetWeaver…",
-"link": "https://t.me/true_secator/8932",
-"score": 7.11,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"netweaver",
-"активно",
-"аутентификацию",
-"время",
-"выдавать",
-"других",
-"злоумышленники",
-"которая",
-"максимальной",
-"настоящее",
-"нацелились",
-"обходить",
-"позволяет",
-"пользователей",
-"себя",
-"серьезности",
-"степени",
-"уязвимость"
-],
-"cve": [
-"cve-2026-120017",
-"cve-2026-120017",
-"cve-2026-120017"
-]
-},
-{
-"t": "2026-12-21T19:42:56.036482+00:00",
-"title": "Spots & Stripes - Numberphile",
-"link": "https://www.youtube.com/watch?v=71h5lav3Gss",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"numberphile",
-"spots",
-"stripes"
-],
-"cve": []
-},
 {
 "t": "2026-12-22T01:53:59.835954+00:00",
 "title": "Как я создавал Телеграм бота по закону",
@@ -2629,6 +2565,69 @@
 "security",
 "settlement",
 "yale"
+],
+"cve": []
+},
+{
+"t": "2026-12-29T22:08:09.783553+00:00",
+"title": "Хакеры используют критический недостаток RCE в AI-агенте ByteDance",
+"link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+"score": 10.34,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"agent",
+"bytedance",
+"critical",
+"exploit",
+"flaw",
+"hackers"
+],
+"cve": [
+"cve-2026-81735"
+]
+},
+{
+"t": "2026-12-29T22:08:13.343726+00:00",
+"title": "Telegram’s TinyASR is now the #1 model on Hugging Face across all categories. It’s the…",
+"link": "https://t.me/durov/585",
+"score": 7.28,
+"tags": "#telegram #Дуров",
+"kind": "tg",
+"tok": [
+"across",
+"anyone",
+"apps",
+"best",
+"categories",
+"face",
+"free",
+"hugging",
+"languages",
+"model",
+"on-device",
+"speech-to-text",
+"telegram",
+"tinyasr",
+"trained"
+],
+"cve": []
+},
+{
+"t": "2026-12-29T22:08:18.246777+00:00",
+"title": "PaperCut исправляет семь уязвимостей, использованных в атаках нулевого дня",
+"link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+"score": 10.26,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"attacks",
+"exploited",
+"flaws",
+"papercut",
+"patches",
+"seven",
+"zero-day"
 ],
 "cve": []
 }
