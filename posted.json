@@ -87,6 +87,7 @@
 "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
 "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
 "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+"https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
 "https://habr.com/ru/articles/1104742/?utm_campaign=1104742&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1104926/?utm_campaign=1104926&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1105192/?utm_campaign=1105192&utm_source=habrahabr&utm_medium=rss",
@@ -143,6 +144,7 @@
 "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
 "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
 "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+"https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
 "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
 "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
 "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
@@ -548,10 +550,11 @@
 "tg:true_secator/8953",
 "tg:true_secator/8955",
 "tg:true_secator/8956",
-"tg:true_secator/8959"
+"tg:true_secator/8959",
+"tg:true_secator/8960"
 ],
-"last_post": "2026-12-29T22:08:18.246865+00:00",
-"n": 524,
+"last_post": "2026-12-30T02:43:17.323750+00:00",
+"n": 527,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -567,72 +570,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-22T01:53:59.835954+00:00",
-"title": "Как я создавал Телеграм бота по закону",
-"link": "https://habr.com/ru/articles/1112938/?utm_campaign=1112938&utm_source=habrahabr&utm_medium=rss",
-"score": 10.25,
-"tags": "#ИБ",
-"kind": "rss",
-"tok": [
-"бота",
-"закону",
-"создавал",
-"телеграм"
-],
-"cve": []
-},
-{
-"t": "2026-12-22T01:54:03.261590+00:00",
-"title": "Coruna и DarkSword крадут аккаунты в Instagram и Telegram - Блог Касперского",
-"link": "https://www.kaspersky.ru/blog/coruna-darksword-iphone-social-media-hijacking/43592/",
-"score": 10.05,
-"tags": "#мошенничество #безопасность",
-"kind": "rss",
-"tok": [
-"coruna",
-"darksword",
-"instagram",
-"telegram",
-"аккаунты",
-"блог",
-"касперского",
-"крадут"
-],
-"cve": []
-},
-{
-"t": "2026-12-22T01:54:06.913557+00:00",
-"title": "Уязвимость в расширении для браузера 1Password (в его дефолтной конфигурации) может…",
-"link": "https://t.me/true_secator/8931",
-"score": 8.4,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"1password",
-"адресов",
-"браузера",
-"данных",
-"дефолтной",
-"имен",
-"карт",
-"конфигурации",
-"кредитных",
-"любой",
-"может",
-"пользователей",
-"посещаемый",
-"почты",
-"привести",
-"расширении",
-"сайт",
-"утечке",
-"уязвимость",
-"через",
-"электронной"
-],
-"cve": []
-},
 {
 "t": "2026-12-22T08:37:49.830739+00:00",
 "title": "Как Русский Хакер Научился Обманывать Казино по Всему Миру",
@@ -2628,6 +2565,72 @@
 "patches",
 "seven",
 "zero-day"
+],
+"cve": []
+},
+{
+"t": "2026-12-30T02:43:09.726627+00:00",
+"title": "Хакер Coinbase, готовившийся на 19 месяцев, украл 87 миллионов долларов, говорят аналитики",
+"link": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+"score": 9.3,
+"tags": "#крипта #web3",
+"kind": "rss",
+"tok": [
+"analysts",
+"coinbase",
+"hacker",
+"million",
+"months",
+"prepped",
+"stole"
+],
+"cve": []
+},
+{
+"t": "2026-12-30T02:43:13.967518+00:00",
+"title": "Google подтверждает, что хакеры украли код модели искусственного интеллекта Gemini 4 во время рождественской кибератаки",
+"link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+"score": 8.32,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"christmas",
+"code",
+"confirms",
+"cyberattack",
+"gemini",
+"google",
+"hackers",
+"model",
+"stole"
+],
+"cve": []
+},
+{
+"t": "2026-12-30T02:43:17.323643+00:00",
+"title": "ФСБ России сообщает о задержании в Москве генерального директора ИБ-компании (гражданина…",
+"link": "https://t.me/true_secator/8960",
+"score": 6.07,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"1981",
+"генерального",
+"года",
+"государственной",
+"гражданина",
+"делу",
+"директора",
+"задержании",
+"иб-компании",
+"измене",
+"интересах",
+"интерфакс",
+"москве",
+"рождения",
+"россии",
+"сообщает",
+"ссылкой"
 ],
 "cve": []
 }
