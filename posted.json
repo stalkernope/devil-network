@@ -73,6 +73,7 @@
 "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
 "https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/",
 "https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/",
+"https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/",
 "https://decrypt.co/382692/zcashs-nu7-upgrade-goes-live-recycling-60-of-fees-to-fund-future-block-rewards",
 "https://decrypt.co/382758/treasury-cuts-off-crypto-exchange-mexc-us-financial-system",
 "https://decrypt.co/383208/north-korea-stole-400-million-crypto-deepfake-video-calls",
@@ -359,6 +360,7 @@
 "https://www.youtube.com/watch?v=5SMxQaghDhU",
 "https://www.youtube.com/watch?v=5UFdprGfzhM",
 "https://www.youtube.com/watch?v=71h5lav3Gss",
+"https://www.youtube.com/watch?v=8Rm1FqU095w",
 "https://www.youtube.com/watch?v=9U1b9RsmdWk",
 "https://www.youtube.com/watch?v=AdeIrffwzCY",
 "https://www.youtube.com/watch?v=CfPeBaxwi-0",
@@ -554,10 +556,11 @@
 "tg:true_secator/8955",
 "tg:true_secator/8956",
 "tg:true_secator/8959",
-"tg:true_secator/8960"
+"tg:true_secator/8960",
+"tg:true_secator/8966"
 ],
-"last_post": "2026-12-30T09:57:02.051158+00:00",
-"n": 530,
+"last_post": "2026-12-30T17:34:23.156071+00:00",
+"n": 533,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -573,74 +576,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-22T16:13:36.758164+00:00",
-"title": "Исследователи Positive Technologies в ноябре 2026 года выявили ранее не описанное…",
-"link": "https://t.me/true_secator/8936",
-"score": 4.63,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"2026",
-"amnesia",
-"positive",
-"technologies",
-"windows",
-"брендом",
-"вредоносное",
-"выявили",
-"года",
-"исследователи",
-"компонент",
-"многофункциональное",
-"написан",
-"ноябре",
-"описанное",
-"основной",
-"ранее",
-"систем"
-],
-"cve": []
-},
-{
-"t": "2026-12-22T16:13:41.575892+00:00",
-"title": "How NVIDIA Locks Down AI Agents in Hardware (with demos)",
-"link": "https://www.youtube.com/watch?v=myTip5n2v4w",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"agents",
-"demos",
-"down",
-"hardware",
-"locks",
-"nvidia",
-"with"
-],
-"cve": []
-},
-{
-"t": "2026-12-22T16:13:45.965839+00:00",
-"title": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
-"link": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
-"score": 10.78,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"allegations",
-"breach",
-"cover-up",
-"data",
-"exposes",
-"hmrc",
-"million",
-"outrage",
-"spark",
-"taxpayers"
-],
-"cve": []
-},
 {
 "t": "2026-12-22T21:32:19.825043+00:00",
 "title": "Guitar Center сообщает, что во время взлома в Черную пятницу у 4,3 миллиона человек были украдены данные платежных карт",
@@ -2636,12 +2571,80 @@
 "хакер"
 ],
 "cve": []
+},
+{
+"t": "2026-12-30T17:34:14.868252+00:00",
+"title": "Продолжаем отслеживать наиболее трендовые угрозы: 1. Злоумышленники начали использовать…",
+"link": "https://t.me/true_secator/8966",
+"score": 10.53,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"0-day",
+"halopsa",
+"бейлс",
+"день",
+"злоумышленники",
+"использовать",
+"исследователь",
+"наиболее",
+"нацеливаясь",
+"начали",
+"опубликовал",
+"отслеживать",
+"после",
+"продолжаем",
+"спустя",
+"того",
+"трендовые",
+"угрозы",
+"уязвимость",
+"эксплойт"
+],
+"cve": [
+"cve-2026-160777"
+]
+},
+{
+"t": "2026-12-30T17:34:19.145351+00:00",
+"title": "ОХОТА НА ФОРУМ ПЕД0ФAЙЛОВ В ДAРКНЕТЕ",
+"link": "https://www.youtube.com/watch?v=8Rm1FqU095w",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"дaркнете",
+"охота",
+"пед0фaйлов",
+"форум"
+],
+"cve": []
+},
+{
+"t": "2026-12-30T17:34:23.155971+00:00",
+"title": "SYNLAB hacked: medical, banking data and Social Security numbers stolen",
+"link": "https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/",
+"score": 12.45,
+"tags": "#утечки #даркнет",
+"kind": "rss",
+"tok": [
+"banking",
+"data",
+"hacked",
+"medical",
+"numbers",
+"security",
+"social",
+"stolen",
+"synlab"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-30",
 "quiz": "2026-12-26",
-"term": "2026-12-29",
+"term": "2026-12-30",
 "top_day": "2026-12-27"
 }
 }
