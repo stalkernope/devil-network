@@ -104,6 +104,7 @@
 "https://habr.com/ru/articles/1125604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125604",
 "https://habr.com/ru/companies/globalsign/articles/1125806/?utm_campaign=1125806&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/companies/selectel/articles/1120124/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120124",
+"https://habr.com/ru/companies/selectel/articles/1126906/?utm_campaign=1126906&utm_source=habrahabr&utm_medium=rss",
 "https://hackread.com/akira-ransomware-hosting-provider-arrested-romania/",
 "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
 "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
@@ -140,6 +141,7 @@
 "https://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
 "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
 "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+"https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
 "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
 "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
 "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
@@ -305,6 +307,7 @@
 "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
 "https://www.securityweek.com/oracle-patches-640-vulnerabilities-with-november-2026-cspu/",
 "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+"https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
 "https://www.securityweek.com/russian-apt-poses-as-employee-of-hacked-firm-to-breach-another-us-organization/",
 "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/",
 "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
@@ -553,8 +556,8 @@
 "tg:true_secator/8959",
 "tg:true_secator/8960"
 ],
-"last_post": "2026-12-30T02:43:17.323750+00:00",
-"n": 527,
+"last_post": "2026-12-30T09:57:02.051158+00:00",
+"n": 530,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -570,66 +573,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-22T08:37:49.830739+00:00",
-"title": "Как Русский Хакер Научился Обманывать Казино по Всему Миру",
-"link": "https://www.youtube.com/watch?v=foMfdPinVoA",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"всему",
-"казино",
-"миру",
-"научился",
-"обманывать",
-"русский",
-"хакер"
-],
-"cve": []
-},
-{
-"t": "2026-12-22T08:37:53.972963+00:00",
-"title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-"link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-"score": 11.27,
-"tags": "#новости #кибербезопасность",
-"kind": "rss",
-"tok": [
-"apple",
-"attacks",
-"exploitation",
-"iphone",
-"patches",
-"suspected",
-"targeted",
-"vulnerability",
-"zero-day"
-],
-"cve": [
-"cve-2026-145459"
-]
-},
-{
-"t": "2026-12-22T08:37:57.986629+00:00",
-"title": "Guitar Center Data Breach Exposes Financial Information of 4.4 Million People",
-"link": "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
-"score": 9.93,
-"tags": "#даркнет #утечки",
-"kind": "rss",
-"tok": [
-"breach",
-"center",
-"data",
-"exposes",
-"financial",
-"guitar",
-"information",
-"million",
-"people"
-],
-"cve": []
-},
 {
 "t": "2026-12-22T16:13:36.758164+00:00",
 "title": "Исследователи Positive Technologies в ноябре 2026 года выявили ранее не описанное…",
@@ -2633,10 +2576,70 @@
 "ссылкой"
 ],
 "cve": []
+},
+{
+"t": "2026-12-30T09:56:53.724152+00:00",
+"title": "CISA отмечает 4 активно используемых уязвимости в GLPI, CAREL и Nu.Validator, стоящих за взломом W3C",
+"link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+"score": 12.44,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"actively",
+"behind",
+"breach",
+"carel",
+"cisa",
+"exploited",
+"flags",
+"flaws",
+"glpi",
+"validator"
+],
+"cve": [
+"cve-2020-15175"
+]
+},
+{
+"t": "2026-12-30T09:56:58.673636+00:00",
+"title": "Утечки данных о здоровье Оскара затронули 8,1 миллиона человек",
+"link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+"score": 12.15,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"breaches",
+"data",
+"health",
+"impact",
+"million",
+"oscar",
+"people"
+],
+"cve": []
+},
+{
+"t": "2026-12-30T09:57:02.051062+00:00",
+"title": "Хакер скопировал код Gemini 4 Hydrogen и Carbon из среды тестирования Google",
+"link": "https://habr.com/ru/companies/selectel/articles/1126906/?utm_campaign=1126906&utm_source=habrahabr&utm_medium=rss",
+"score": 9.92,
+"tags": "#ИБ",
+"kind": "rss",
+"tok": [
+"carbon",
+"gemini",
+"google",
+"hydrogen",
+"скопировал",
+"среды",
+"тестирования",
+"хакер"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-29",
+"tip": "2026-12-30",
 "quiz": "2026-12-26",
 "term": "2026-12-29",
 "top_day": "2026-12-27"
