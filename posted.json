@@ -219,6 +219,7 @@
 "https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/",
 "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
 "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+"https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
 "https://www.bleepingcomputer.com/news/security/vanderbilt-university-hit-in-byod-ransomware-attack-data-theft-claimed/",
 "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
 "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
@@ -342,6 +343,7 @@
 "https://www.youtube.com/shorts/VShPYu3RlI4",
 "https://www.youtube.com/shorts/WHOxCLffxP8",
 "https://www.youtube.com/shorts/Z7rI-vjfLvo",
+"https://www.youtube.com/shorts/asvCQSIO1xU",
 "https://www.youtube.com/shorts/cK5fpqPtX6E",
 "https://www.youtube.com/shorts/cWKI8kox02I",
 "https://www.youtube.com/shorts/eoE8WQALJrc",
@@ -478,6 +480,7 @@
 "tg:tginfo/4463",
 "tg:tginfo/4465",
 "tg:tginfo/4467",
+"tg:tginfo/4472",
 "tg:true_secator/8779",
 "tg:true_secator/8782",
 "tg:true_secator/8784",
@@ -568,8 +571,8 @@
 "tg:true_secator/8965",
 "tg:true_secator/8966"
 ],
-"last_post": "2026-12-31T11:38:27.048617+00:00",
-"n": 542,
+"last_post": "2026-12-31T19:03:49.680715+00:00",
+"n": 545,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -585,74 +588,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-23T16:00:35.414248+00:00",
-"title": "Исследователи Лаборатории Касперского проанализировали новый образец Rekoobe , который…",
-"link": "https://t.me/true_secator/8941",
-"score": 4.61,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"gert",
-"rekoobe",
-"атаках",
-"замечен",
-"инцидент",
-"исследователи",
-"касперского",
-"команда",
-"который",
-"лаборатории",
-"любопытный",
-"недавнего",
-"новый",
-"обнаружила",
-"образец",
-"проанализировали",
-"реагирования",
-"реальных",
-"ходе"
-],
-"cve": []
-},
-{
-"t": "2026-12-23T16:00:39.593084+00:00",
-"title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-"link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-"score": 9.32,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"breach",
-"million",
-"puts",
-"records",
-"risk",
-"sompo",
-"vendor"
-],
-"cve": []
-},
-{
-"t": "2026-12-23T16:00:42.976738+00:00",
-"title": "Уязвимость в расширении 1Password могла привести к утечке данных из хранилища паролей",
-"link": "https://xakep.ru/2026/12/23/1password-side-channel/",
-"score": 9.07,
-"tags": "#хакинг #новости",
-"kind": "rss",
-"tok": [
-"1password",
-"данных",
-"могла",
-"паролей",
-"привести",
-"расширении",
-"утечке",
-"уязвимость",
-"хранилища"
-],
-"cve": []
-},
 {
 "t": "2026-12-23T21:21:03.494571+00:00",
 "title": "Casio заявляет, что взлом Yotpo раскрыл 1,35 миллиона записей клиентов",
@@ -2654,12 +2589,77 @@
 "cve": [
 "cve-2026-107101"
 ]
+},
+{
+"t": "2026-12-31T19:03:32.118721+00:00",
+"title": "Telegram снова не выдержал наплыва желающих купить звёзды К сожалению, платформа Telegram…",
+"link": "https://t.me/tginfo/4472",
+"score": 7.31,
+"tags": "#telegram #новости",
+"kind": "tg",
+"tok": [
+"telegram",
+"выдержал",
+"года",
+"день",
+"желающих",
+"звёзды",
+"купить",
+"наплыва",
+"несколько",
+"обработать",
+"оказалась",
+"опять",
+"платежи",
+"платформа",
+"последний",
+"прежде",
+"снова",
+"сожалению",
+"способна",
+"часов"
+],
+"cve": []
+},
+{
+"t": "2026-12-31T19:03:40.489919+00:00",
+"title": "Охотничьи исходные фразы",
+"link": "https://www.youtube.com/shorts/asvCQSIO1xU",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"hunting",
+"phrases",
+"seed"
+],
+"cve": []
+},
+{
+"t": "2026-12-31T19:03:49.680636+00:00",
+"title": "Утечка данных Vail Resorts раскрыла личную информацию 8,9 миллиона гостей",
+"link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+"score": 14.07,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"breach",
+"data",
+"exposed",
+"guests",
+"info",
+"million",
+"personal",
+"resorts",
+"vail"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2026-12-31",
 "quiz": "2026-12-26",
 "term": "2026-12-30",
-"top_day": "2026-12-27"
+"top_day": "2026-12-31"
 }
 }
