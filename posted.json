@@ -146,6 +146,7 @@
 "https://thehackernews.com/2026/11/zyxel-gs1900-patch-fails-to-block-zero.html",
 "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
 "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+"https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
 "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
 "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
 "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
@@ -301,6 +302,7 @@
 "https://www.securityweek.com/exploited-outlook-zero-day-among-1094-flaws-patched-by-microsoft/",
 "https://www.securityweek.com/fbi-says-us-seized-1-2-billion-worth-of-cryptocurrency-stolen-from-binance/",
 "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+"https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
 "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
 "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
 "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
@@ -409,6 +411,7 @@
 "https://www.youtube.com/watch?v=p2AAz24AzU4",
 "https://www.youtube.com/watch?v=pIUXSsrDgBI",
 "https://www.youtube.com/watch?v=pPIfPh8VCcI",
+"https://www.youtube.com/watch?v=qEm1hZCJx14",
 "https://www.youtube.com/watch?v=rI9NxqZYffE",
 "https://www.youtube.com/watch?v=s1XUIievwVA",
 "https://www.youtube.com/watch?v=sMZMpsHeFKc",
@@ -565,8 +568,8 @@
 "tg:true_secator/8965",
 "tg:true_secator/8966"
 ],
-"last_post": "2026-12-31T03:36:40.003823+00:00",
-"n": 539,
+"last_post": "2026-12-31T11:38:27.048617+00:00",
+"n": 542,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -582,59 +585,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-23T08:31:09.526026+00:00",
-"title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-"link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-"score": 12.33,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"attacks",
-"critical",
-"linked",
-"trellix",
-"vulnerabilities",
-"zero-day"
-],
-"cve": []
-},
-{
-"t": "2026-12-23T08:31:13.892764+00:00",
-"title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-"link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-"score": 10.61,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"crypto",
-"guilty",
-"heist",
-"laundering",
-"million",
-"pleads",
-"stolen"
-],
-"cve": []
-},
-{
-"t": "2026-12-23T08:31:17.888000+00:00",
-"title": "Yazio data breach exposes personal data of 26.5 million users",
-"link": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
-"score": 9.51,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"breach",
-"data",
-"exposes",
-"million",
-"personal",
-"users",
-"yazio"
-],
-"cve": []
-},
 {
 "t": "2026-12-23T16:00:35.414248+00:00",
 "title": "Исследователи Лаборатории Касперского проанализировали новый образец Rekoobe , который…",
@@ -2642,10 +2592,72 @@
 "cve": [
 "cve-2026-157642"
 ]
+},
+{
+"t": "2026-12-31T11:38:17.776525+00:00",
+"title": "Кто победит? 🏆 Hak5 Payload Awards — лучшие хакерские полезные нагрузки 2026 года.",
+"link": "https://www.youtube.com/watch?v=qEm1hZCJx14",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"2026",
+"awards",
+"best",
+"hacker",
+"hak5",
+"payload",
+"payloads",
+"wins"
+],
+"cve": []
+},
+{
+"t": "2026-12-31T11:38:22.861941+00:00",
+"title": "Другие новости: Антропные кибератаки, взлом Starlink на 100 тысяч долларов, бэкдор Linux",
+"link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+"score": 12.32,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"100k",
+"anthropic",
+"backdoor",
+"cyberattacks",
+"foils",
+"hack",
+"linux",
+"news",
+"other",
+"starlink"
+],
+"cve": []
+},
+{
+"t": "2026-12-31T11:38:27.048532+00:00",
+"title": "CISA отмечает 8 активно используемых недостатков в Trellix HX, VMware vCenter и PaperCut",
+"link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+"score": 10.63,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"actively",
+"cisa",
+"exploited",
+"flags",
+"flaws",
+"papercut",
+"trellix",
+"vcenter",
+"vmware"
+],
+"cve": [
+"cve-2026-107101"
+]
 }
 ],
 "rubrics": {
-"tip": "2026-12-30",
+"tip": "2026-12-31",
 "quiz": "2026-12-26",
 "term": "2026-12-30",
 "top_day": "2026-12-27"
