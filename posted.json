@@ -20,6 +20,7 @@
 "https://3dnews.ru/1153150/spustya-34-goda-v-set-utekli-ishodniki-windows-31-entuziasti-uge-smogli-sobrat-i-zapustit-sistemu",
 "https://3dnews.ru/1153167/ii-stal-slishkom-silyon-v-matematike-google-ogranichit-gemini-radi-spaseniya-shifrovaniya",
 "https://3dnews.ru/1153296/sezon-ohoti-na-ii-otkrit-anthropic-prishlos-otbivatsya-ot-hakerskoy-ataki-pohogey-na-vzlom-google-gemini",
+"https://3dnews.ru/1153298/google-chtoto-nedogovarivaet-haker-mog-ukrast-ne-tolko-kod-gemini-no-i-mozgi-neyrosetey",
 "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
 "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/magazine/binances-65b-freeze-order-hong-kong-suspicious-of-hype-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -131,6 +132,7 @@
 "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
 "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
 "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+"https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
 "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
 "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html",
 "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
@@ -559,11 +561,12 @@
 "tg:true_secator/8956",
 "tg:true_secator/8959",
 "tg:true_secator/8960",
+"tg:true_secator/8964",
 "tg:true_secator/8965",
 "tg:true_secator/8966"
 ],
-"last_post": "2026-12-30T22:59:16.714698+00:00",
-"n": 536,
+"last_post": "2026-12-31T03:36:40.003823+00:00",
+"n": 539,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -579,74 +582,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-23T01:47:41.466008+00:00",
-"title": "Переосмысление законов об уведомлениях об утечках данных: ожидания регулирующих органов должны меняться",
-"link": "https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/",
-"score": 10.31,
-"tags": "#утечки #даркнет",
-"kind": "rss",
-"tok": [
-"breach",
-"data",
-"evolve",
-"expectations",
-"laws",
-"must",
-"notification",
-"regulatory",
-"rethinking"
-],
-"cve": []
-},
-{
-"t": "2026-12-23T01:47:46.866734+00:00",
-"title": "Страховой гигант Sompo предупреждает о взломе, в результате которого были раскрыты 27,6 миллиона записей",
-"link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-"score": 9.95,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"breach",
-"exposing",
-"giant",
-"insurance",
-"million",
-"records",
-"sompo",
-"warns"
-],
-"cve": []
-},
-{
-"t": "2026-12-23T01:47:52.489894+00:00",
-"title": "Исследователи Лаборатории Касперского рассказали про атаки через pickle , отметив, как…",
-"link": "https://t.me/true_secator/8938",
-"score": 3.76,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"pickle",
-"pyinstaller",
-"атаки",
-"выполнения",
-"злоумышленники",
-"используют",
-"исследователи",
-"касперского",
-"кода",
-"лаборатории",
-"модели",
-"отметив",
-"популя",
-"рассказали",
-"сериализации",
-"скрытого",
-"формат",
-"через"
-],
-"cve": []
-},
 {
 "t": "2026-12-23T08:31:09.526026+00:00",
 "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
@@ -2638,6 +2573,75 @@
 "strogatz"
 ],
 "cve": []
+},
+{
+"t": "2026-12-31T03:36:33.005810+00:00",
+"title": "The worst hacks, breaches, and cyberattacks of 2026",
+"link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+"score": 9.63,
+"tags": "#IT #стартапы",
+"kind": "rss",
+"tok": [
+"2026",
+"breaches",
+"cyberattacks",
+"hacks",
+"worst"
+],
+"cve": []
+},
+{
+"t": "2026-12-31T03:36:36.418795+00:00",
+"title": "Google что-то недоговаривает — хакер мог украсть не только код Gemini, но и «мозги» нейросетей",
+"link": "https://3dnews.ru/1153298/google-chtoto-nedogovarivaet-haker-mog-ukrast-ne-tolko-kod-gemini-no-i-mozgi-neyrosetey",
+"score": 9.27,
+"tags": "#IT #новости",
+"kind": "rss",
+"tok": [
+"gemini",
+"google",
+"мозги",
+"недоговаривает",
+"нейросетей",
+"только",
+"украсть",
+"хакер",
+"что-то"
+],
+"cve": []
+},
+{
+"t": "2026-12-31T03:36:40.003714+00:00",
+"title": "12-ти летняя уязвимость в ядре Linux (известная как BunkerBuster ) позволяет удаленным…",
+"link": "https://t.me/true_secator/8964",
+"score": 4.65,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"12-ти",
+"bunkerbuster",
+"ipv6",
+"linux",
+"брандмауэра",
+"внутренним",
+"доступ",
+"злоумышленникам",
+"известная",
+"летняя",
+"обходить",
+"ограниченным",
+"позволяет",
+"получать",
+"правила",
+"удаленным",
+"уровне",
+"уязвимость",
+"хоста",
+"ядре"
+],
+"cve": [
+"cve-2026-157642"
+]
 }
 ],
 "rubrics": {
