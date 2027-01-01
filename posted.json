@@ -106,6 +106,7 @@
 "https://habr.com/ru/articles/1125556/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125556",
 "https://habr.com/ru/articles/1125604/?utm_campaign=1125604&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1125604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125604",
+"https://habr.com/ru/articles/1127480/?utm_campaign=1127480&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/companies/globalsign/articles/1125806/?utm_campaign=1125806&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/companies/selectel/articles/1120124/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120124",
 "https://habr.com/ru/companies/selectel/articles/1126906/?utm_campaign=1126906&utm_source=habrahabr&utm_medium=rss",
@@ -326,6 +327,7 @@
 "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
 "https://www.theverge.com/games/1036279/gta-vi-sales",
 "https://www.theverge.com/tech/1042409/1password-data-breach-leak",
+"https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
 "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
 "https://www.trmlabs.com/resources/blog/north-korea-has-stolen-usd-128-billion-in-crypto-usd-74-billion-of-it-in-2026",
 "https://www.youtube.com/shorts/-m7pPKq-f2o",
@@ -474,6 +476,7 @@
 "tg:investigations/377",
 "tg:investigations/379",
 "tg:investigations/380",
+"tg:investigations/382",
 "tg:tginfo/4448",
 "tg:tginfo/4449",
 "tg:tginfo/4452",
@@ -580,8 +583,8 @@
 "tg:true_secator/8965",
 "tg:true_secator/8966"
 ],
-"last_post": "2027-01-01T16:07:19.154977+00:00",
-"n": 554,
+"last_post": "2027-01-01T22:16:54.089683+00:00",
+"n": 557,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -597,69 +600,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-24T20:52:57.220628+00:00",
-"title": "Singapore healthcare data breach impacts 1.1 million people",
-"link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-"score": 10.67,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"breach",
-"data",
-"healthcare",
-"impacts",
-"million",
-"people",
-"singapore"
-],
-"cve": []
-},
-{
-"t": "2026-12-24T20:53:00.853238+00:00",
-"title": "Разработчики PaperCut предупреждают, что хакеры используют инструменты ИИ для…",
-"link": "https://t.me/true_secator/8946",
-"score": 7.32,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"papercut",
-"атак",
-"доступных",
-"инструменты",
-"интернета",
-"используют",
-"многоступенчатых",
-"предупреждают",
-"разработчики",
-"связанных",
-"серверах",
-"сложных",
-"уязвимостей",
-"хакеры",
-"цепочек",
-"эксплуатацией"
-],
-"cve": []
-},
-{
-"t": "2026-12-24T20:53:05.530428+00:00",
-"title": "Why Big Tech Is Suddenly Racing to Replace Encryption | Threat Wire",
-"link": "https://www.youtube.com/watch?v=n9-g-LlRF0E",
-"score": 0,
-"tags": "#видео #хакинг #YouTube",
-"kind": "yt",
-"tok": [
-"encryption",
-"racing",
-"replace",
-"suddenly",
-"tech",
-"threat",
-"wire"
-],
-"cve": []
-},
 {
 "t": "2026-12-25T01:09:28.553981+00:00",
 "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
@@ -2578,6 +2518,74 @@
 "pentesting",
 "proof",
 "vulnerability"
+],
+"cve": []
+},
+{
+"t": "2027-01-01T22:16:46.096775+00:00",
+"title": "Community alert: Relay Protocol appears to have been potentially exploited for ~$10.9M on…",
+"link": "https://t.me/investigations/382",
+"score": 4.4,
+"tags": "#расследование #крипта #кражи",
+"kind": "tg",
+"tok": [
+"0x04dea25b8661f1e88b769cf75bd3d33e776d811d",
+"0xf12f96d0f31614b8da5853d8ab",
+"address",
+"alert",
+"appears",
+"been",
+"chains",
+"community",
+"exploited",
+"have",
+"hour",
+"potentially",
+"protocol",
+"relay",
+"theft"
+],
+"cve": []
+},
+{
+"t": "2027-01-01T22:16:50.629958+00:00",
+"title": "Plaud says a hacker may have accessed your private recordings and conversations",
+"link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+"score": 7.43,
+"tags": "#IT #гаджеты",
+"kind": "rss",
+"tok": [
+"accessed",
+"conversations",
+"hacker",
+"have",
+"plaud",
+"private",
+"recordings",
+"says",
+"your"
+],
+"cve": []
+},
+{
+"t": "2027-01-01T22:16:54.089595+00:00",
+"title": "С Новым годом! Ваши разговоры, возможно, теперь слушаем не только мы. Утечка данных Plaud AI",
+"link": "https://habr.com/ru/articles/1127480/?utm_campaign=1127480&utm_source=habrahabr&utm_medium=rss",
+"score": 7.41,
+"tags": "#ИБ",
+"kind": "rss",
+"tok": [
+"plaud",
+"ваши",
+"возможно",
+"годом",
+"данных",
+"новым",
+"разговоры",
+"слушаем",
+"теперь",
+"только",
+"утечка"
 ],
 "cve": []
 }
