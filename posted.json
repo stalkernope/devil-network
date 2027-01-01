@@ -91,6 +91,7 @@
 "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
 "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
 "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+"https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
 "https://habr.com/ru/articles/1104742/?utm_campaign=1104742&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1104926/?utm_campaign=1104926&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1105192/?utm_campaign=1105192&utm_source=habrahabr&utm_medium=rss",
@@ -162,6 +163,7 @@
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
 "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
 "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+"https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
 "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
 "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
 "https://therecord.media/canada-alberta-cyberattack-data",
@@ -482,6 +484,7 @@
 "tg:tginfo/4463",
 "tg:tginfo/4465",
 "tg:tginfo/4467",
+"tg:tginfo/4471",
 "tg:tginfo/4472",
 "tg:tginfo/4473",
 "tg:true_secator/8779",
@@ -574,8 +577,8 @@
 "tg:true_secator/8965",
 "tg:true_secator/8966"
 ],
-"last_post": "2027-01-01T00:40:32.295658+00:00",
-"n": 548,
+"last_post": "2027-01-01T07:41:40.006222+00:00",
+"n": 551,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -591,84 +594,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-24T01:44:02.624150+00:00",
-"title": "CISA призывает к срочному исправлению уязвимости ServiceNow, используемой как нулевой день",
-"link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-"score": 8.13,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"calls",
-"cisa",
-"exploited",
-"flaw",
-"patching",
-"servicenow",
-"urgent",
-"zero-day"
-],
-"cve": []
-},
-{
-"t": "2026-12-24T01:44:07.262938+00:00",
-"title": "CVE-2026-156441: Quantum CatDV — на сервере Quantum CatDV отсутствует аутентификация из-за уязвимости критической функции.",
-"link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
-"score": 8.0,
-"tags": "#уязвимости #CVE",
-"kind": "kev",
-"tok": [
-"authentication",
-"catdv",
-"critical",
-"cve-2026-156441",
-"function",
-"missing",
-"quantum",
-"server",
-"vulnerability"
-],
-"cve": [
-"cve-2026-156441"
-]
-},
-{
-"t": "2026-12-24T01:44:10.696814+00:00",
-"title": "SonicWall предупредила клиентов, что злоумышленники нацелены на критическую уязвимость…",
-"link": "https://t.me/true_secator/8939",
-"score": 6.48,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"cve-2026-152654",
-"rest",
-"sma1000",
-"sonicwall",
-"аутентификации",
-"была",
-"затрагивает",
-"злоумышленники",
-"исправлена",
-"клиентов",
-"которая",
-"критическую",
-"нацелены",
-"обхода",
-"предупредила",
-"прошлый",
-"уязвимость",
-"четверг"
-],
-"cve": [
-"cve-2026-152654",
-"cve-2026-152654",
-"cve-2026-15409",
-"cve-2026-15410",
-"cve-2026-83548",
-"cve-2026-83549",
-"cve-2026-102255"
-]
-},
 {
 "t": "2026-12-24T07:55:53.338860+00:00",
 "title": "Украденные идентификационные данные клиентов Coinbase могут способствовать мошенничеству с личными данными",
@@ -2659,10 +2584,78 @@
 "wire"
 ],
 "cve": []
+},
+{
+"t": "2027-01-01T07:41:31.699873+00:00",
+"title": "Из криптовалюты в искусственный интеллект: почему казначейские компании поменяли токены на центры обработки данных",
+"link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+"score": 8.76,
+"tags": "#крипта #web3",
+"kind": "rss",
+"tok": [
+"centers",
+"crypto",
+"data",
+"firms",
+"into",
+"swapped",
+"tokens",
+"treasury"
+],
+"cve": []
+},
+{
+"t": "2027-01-01T07:41:36.280766+00:00",
+"title": "Foxit подтверждает взлом консоли администратора и призывает пользователей Microsoft Entra отозвать секреты приложения",
+"link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+"score": 8.55,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"admin",
+"breach",
+"confirms",
+"console",
+"entra",
+"foxit",
+"microsoft",
+"revoke",
+"secrets",
+"urges",
+"users"
+],
+"cve": []
+},
+{
+"t": "2027-01-01T07:41:40.006106+00:00",
+"title": "Telegram для Android и iOS обновились до версии 13.5, а Telegram Desktop — до версии 7.6…",
+"link": "https://t.me/tginfo/4471",
+"score": 6.55,
+"tags": "#telegram #новости",
+"kind": "tg",
+"tok": [
+"2027",
+"android",
+"desktop",
+"tele",
+"telegram",
+"версии",
+"годом",
+"делимся",
+"дорогие",
+"заключительным",
+"наступающим",
+"обновились",
+"обновлением",
+"подробностями",
+"связанными",
+"читатели"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2026-12-31",
+"tip": "2027-01-01",
 "quiz": "2026-12-26",
 "term": "2026-12-30",
 "top_day": "2026-12-31"
