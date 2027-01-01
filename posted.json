@@ -163,6 +163,7 @@
 "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
 "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
 "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+"https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
 "https://therecord.media/canada-alberta-cyberattack-data",
 "https://therecord.media/city-of-osaka-japan-email-data-breach",
 "https://therecord.media/france-cyberattack-ransomware-anubis",
@@ -368,6 +369,7 @@
 "https://www.youtube.com/watch?v=5SMxQaghDhU",
 "https://www.youtube.com/watch?v=5UFdprGfzhM",
 "https://www.youtube.com/watch?v=71h5lav3Gss",
+"https://www.youtube.com/watch?v=86qYhA72ya0",
 "https://www.youtube.com/watch?v=8Rm1FqU095w",
 "https://www.youtube.com/watch?v=9U1b9RsmdWk",
 "https://www.youtube.com/watch?v=AdeIrffwzCY",
@@ -481,6 +483,7 @@
 "tg:tginfo/4465",
 "tg:tginfo/4467",
 "tg:tginfo/4472",
+"tg:tginfo/4473",
 "tg:true_secator/8779",
 "tg:true_secator/8782",
 "tg:true_secator/8784",
@@ -571,8 +574,8 @@
 "tg:true_secator/8965",
 "tg:true_secator/8966"
 ],
-"last_post": "2026-12-31T19:03:49.680715+00:00",
-"n": 545,
+"last_post": "2027-01-01T00:40:32.295658+00:00",
+"n": 548,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -588,72 +591,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-23T21:21:03.494571+00:00",
-"title": "Casio заявляет, что взлом Yotpo раскрыл 1,35 миллиона записей клиентов",
-"link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-"score": 10.75,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"breach",
-"casio",
-"customer",
-"exposed",
-"million",
-"records",
-"says",
-"yotpo"
-],
-"cve": []
-},
-{
-"t": "2026-12-23T21:21:07.227561+00:00",
-"title": "Под эксплуатацией критическая уязвимость обхода аутентификации Keycloak , которая…",
-"link": "https://t.me/true_secator/8942",
-"score": 4.91,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"keycloak",
-"администраторов",
-"аутентификации",
-"включая",
-"записи",
-"захватывать",
-"зная",
-"которая",
-"критическая",
-"обхода",
-"паролей",
-"позволяет",
-"пользователей",
-"учетные",
-"уязвимость",
-"эксплуатацией"
-],
-"cve": [
-"cve-2026-127227"
-]
-},
-{
-"t": "2026-12-23T21:21:10.662621+00:00",
-"title": "Взлом подрядчика Booking.com привел к утечке персональных данных",
-"link": "https://xakep.ru/2026/12/23/booking-leak-2/",
-"score": 9.65,
-"tags": "#хакинг #новости",
-"kind": "rss",
-"tok": [
-"booking",
-"взлом",
-"данных",
-"персональных",
-"подрядчика",
-"привел",
-"утечке"
-],
-"cve": []
-},
 {
 "t": "2026-12-24T01:44:02.624150+00:00",
 "title": "CISA призывает к срочному исправлению уязвимости ServiceNow, используемой как нулевой день",
@@ -2652,6 +2589,74 @@
 "personal",
 "resorts",
 "vail"
+],
+"cve": []
+},
+{
+"t": "2027-01-01T00:40:23.888637+00:00",
+"title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+"link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+"score": 11.51,
+"tags": "#даркнет #кибервойна",
+"kind": "rss",
+"tok": [
+"brand",
+"brunello",
+"confirms",
+"cucinelli",
+"data",
+"demand",
+"italian",
+"luxury",
+"ransom",
+"theft"
+],
+"cve": []
+},
+{
+"t": "2027-01-01T00:40:27.627691+00:00",
+"title": "В Telegram Desktop 7.6.1 Beta появились секретные чаты Команда разработки Telegram…",
+"link": "https://t.me/tginfo/4473",
+"score": 6.05,
+"tags": "#telegram #новости",
+"kind": "tg",
+"tok": [
+"beta",
+"desktop",
+"telegram",
+"бета-версии",
+"выходе",
+"годом",
+"канале",
+"команда",
+"новым",
+"объявила",
+"официальном",
+"поздравила",
+"пользователей",
+"появились",
+"разработки",
+"своём",
+"секретные",
+"чаты"
+],
+"cve": []
+},
+{
+"t": "2027-01-01T00:40:32.295568+00:00",
+"title": "When a Cyberattack Is So Bad You Shut Everything Down | Threat Wire",
+"link": "https://www.youtube.com/watch?v=86qYhA72ya0",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"cyberattack",
+"down",
+"everything",
+"shut",
+"threat",
+"when",
+"wire"
 ],
 "cve": []
 }
