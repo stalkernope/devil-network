@@ -163,6 +163,7 @@
 "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
 "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
 "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+"https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
 "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
 "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
 "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
@@ -210,6 +211,7 @@
 "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
 "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
 "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+"https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
 "https://www.bleepingcomputer.com/news/security/new-windows-signdrop-zero-day-gives-hackers-system-privileges/",
 "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-infects-major-brands-sites-with-malware/",
 "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
@@ -389,6 +391,7 @@
 "https://www.youtube.com/watch?v=PjGlt3y-Nco",
 "https://www.youtube.com/watch?v=Q-e9L6ECpgM",
 "https://www.youtube.com/watch?v=Q-vcYjBlAR0",
+"https://www.youtube.com/watch?v=SrMtf8PFwbc",
 "https://www.youtube.com/watch?v=Tu0mSjyghaU",
 "https://www.youtube.com/watch?v=UOmlck8Q148",
 "https://www.youtube.com/watch?v=ViT2FOEr6EI",
@@ -577,8 +580,8 @@
 "tg:true_secator/8965",
 "tg:true_secator/8966"
 ],
-"last_post": "2027-01-01T07:41:40.006222+00:00",
-"n": 551,
+"last_post": "2027-01-01T16:07:19.154977+00:00",
+"n": 554,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -594,133 +597,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-24T07:55:53.338860+00:00",
-"title": "Украденные идентификационные данные клиентов Coinbase могут способствовать мошенничеству с личными данными",
-"link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
-"score": 7.37,
-"tags": "#мошенничество #фишинг",
-"kind": "rss",
-"tok": [
-"coinbase",
-"could",
-"customers",
-"details",
-"fraud",
-"fuel",
-"identity",
-"stolen"
-],
-"cve": []
-},
-{
-"t": "2026-12-24T07:55:56.856918+00:00",
-"title": "Эксплойт Node.js RCE обнаружен всего через три дня после раскрытия уязвимости",
-"link": "https://hackread.com/node-js-rce-exploit-found-after-flaw-disclosure/",
-"score": 6.71,
-"tags": "#даркнет #утечки",
-"kind": "rss",
-"tok": [
-"after",
-"days",
-"disclosure",
-"exploit",
-"flaw",
-"found",
-"just",
-"node",
-"three"
-],
-"cve": [
-"cve-2026-143945"
-]
-},
-{
-"t": "2026-12-24T07:56:00.395587+00:00",
-"title": "W3C сбрасывает все пароли учетных записей после того, как хакеры взломали ее системы",
-"link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-"score": 6.27,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"account",
-"after",
-"breach",
-"hackers",
-"passwords",
-"resets",
-"systems"
-],
-"cve": []
-},
-{
-"t": "2026-12-24T15:33:37.732557+00:00",
-"title": "MongoDB предупреждает о критической уязвимости в Ops Manager , которая позволяет…",
-"link": "https://t.me/true_secator/8945",
-"score": 6.63,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"manager",
-"mongodb",
-"администратора",
-"владельца",
-"глобального",
-"записи",
-"злоумышленникам",
-"которая",
-"критической",
-"пароль",
-"платформа",
-"позволяет",
-"полные",
-"получить",
-"права",
-"предупреждает",
-"сбросить",
-"учетной",
-"уязвимости"
-],
-"cve": [
-"cve-2026-155101",
-"cve-2026-155101",
-"cve-2025-14847"
-]
-},
-{
-"t": "2026-12-24T15:33:41.222395+00:00",
-"title": "Хакеры взломали W3C. Организация сбрасывает все пароли",
-"link": "https://xakep.ru/2026/12/24/w3c-leak/",
-"score": 14.43,
-"tags": "#хакинг #новости",
-"kind": "rss",
-"tok": [
-"взломали",
-"организация",
-"пароли",
-"сбрасывает",
-"хакеры"
-],
-"cve": []
-},
-{
-"t": "2026-12-24T15:33:45.109387+00:00",
-"title": "KFC Japan предупреждает об утечке данных, затронувшей до 17,45 миллиона клиентов",
-"link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-"score": 9.94,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"affecting",
-"breach",
-"customers",
-"data",
-"japan",
-"million",
-"warns"
-],
-"cve": []
-},
 {
 "t": "2026-12-24T20:52:57.220628+00:00",
 "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -2652,12 +2528,64 @@
 "читатели"
 ],
 "cve": []
+},
+{
+"t": "2027-01-01T16:07:10.274270+00:00",
+"title": "Новогодний стрим, всех жду!",
+"link": "https://www.youtube.com/watch?v=SrMtf8PFwbc",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"всех",
+"новогодний",
+"стрим"
+],
+"cve": []
+},
+{
+"t": "2027-01-01T16:07:14.439884+00:00",
+"title": "Новый набор эксплойтов для iOS «d0wnp0ur» нацелен на iPhone и крадет файлы cookie сеанса",
+"link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+"score": 9.19,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"cookies",
+"d0wnp0ur",
+"exploit",
+"iphones",
+"session",
+"steal",
+"targets"
+],
+"cve": []
+},
+{
+"t": "2027-01-01T16:07:19.154891+00:00",
+"title": "Автономное пентестирование на базе искусственного интеллекта в 2027 году: почему доказательство использования эксплойта превосходит количество уязвимостей",
+"link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+"score": 8.75,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"2027",
+"ai-powered",
+"autonomous",
+"beats",
+"count",
+"exploit",
+"pentesting",
+"proof",
+"vulnerability"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2027-01-01",
 "quiz": "2026-12-26",
-"term": "2026-12-30",
+"term": "2027-01-01",
 "top_day": "2026-12-31"
 }
 }
