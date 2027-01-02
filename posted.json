@@ -36,6 +36,7 @@
 "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/coinone-data-breach-phishing-identity-theft-customer-information?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -107,6 +108,7 @@
 "https://habr.com/ru/articles/1125604/?utm_campaign=1125604&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1125604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125604",
 "https://habr.com/ru/articles/1127480/?utm_campaign=1127480&utm_source=habrahabr&utm_medium=rss",
+"https://habr.com/ru/articles/1127528/?utm_campaign=1127528&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/companies/globalsign/articles/1125806/?utm_campaign=1125806&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/companies/selectel/articles/1120124/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120124",
 "https://habr.com/ru/companies/selectel/articles/1126906/?utm_campaign=1126906&utm_source=habrahabr&utm_medium=rss",
@@ -297,6 +299,7 @@
 "https://www.securitylab.ru/news/585934.php",
 "https://www.securitylab.ru/news/585950.php",
 "https://www.securitylab.ru/news/585965.php",
+"https://www.securitylab.ru/news/586459.php",
 "https://www.securityweek.com/3-charged-in-scheme-to-use-ai-to-impersonate-ceos-and-attorneys-to-steal-129-million/",
 "https://www.securityweek.com/ai-agents-got-root-on-linux-via-948-kernel-flaws-in-openai-research/",
 "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
@@ -586,8 +589,8 @@
 "tg:true_secator/8966",
 "tg:true_secator/8967"
 ],
-"last_post": "2027-01-02T02:51:31.426427+00:00",
-"n": 560,
+"last_post": "2027-01-02T10:00:43.023536+00:00",
+"n": 563,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -603,63 +606,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-25T07:41:24.998215+00:00",
-"title": "6 самых больших вопросов о криптобезопасности в этом году",
-"link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"score": 11.87,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"biggest",
-"crypto",
-"questions",
-"security",
-"this",
-"year"
-],
-"cve": []
-},
-{
-"t": "2026-12-25T07:41:28.341972+00:00",
-"title": "Почему рендер Markdown от LLM в браузере ломает безопасность: URL-парсер, DOMPurify, утечка через картинки и стриминг",
-"link": "https://habr.com/ru/articles/1124962/?utm_campaign=1124962&utm_source=habrahabr&utm_medium=rss",
-"score": 7.78,
-"tags": "#ИБ",
-"kind": "rss",
-"tok": [
-"dompurify",
-"markdown",
-"url-парсер",
-"безопасность",
-"браузере",
-"картинки",
-"ломает",
-"почему",
-"рендер",
-"стриминг",
-"утечка",
-"через"
-],
-"cve": []
-},
-{
-"t": "2026-12-25T07:41:31.980636+00:00",
-"title": "Серверы PaperCut NG и MF подверглись атакам нулевого дня с помощью ИИ",
-"link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-"score": 7.46,
-"tags": "#новости #взломы",
-"kind": "rss",
-"tok": [
-"ai-assisted",
-"attacks",
-"papercut",
-"servers",
-"targeted",
-"zero-day"
-],
-"cve": []
-},
 {
 "t": "2026-12-25T15:14:22.500357+00:00",
 "title": "Исследователи F6 проанализировали инциденты 2026 года, выявленные угрозы и актуальные…",
@@ -2597,10 +2543,67 @@
 "cve": [
 "cve-2026-149566"
 ]
+},
+{
+"t": "2027-01-02T10:00:36.256879+00:00",
+"title": "Декабрьские убытки от взлома криптовалют упали на 25% до $206 млн, говорит PeckShield",
+"link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"score": 8.09,
+"tags": "#крипта",
+"kind": "rss",
+"tok": [
+"206m",
+"crypto",
+"december",
+"fall",
+"hack",
+"losses",
+"peckshield",
+"says"
+],
+"cve": []
+},
+{
+"t": "2027-01-02T10:00:39.608007+00:00",
+"title": "Вредоносное ПО для iPhone стало использовать логотипы известных брендов",
+"link": "https://habr.com/ru/articles/1127528/?utm_campaign=1127528&utm_source=habrahabr&utm_medium=rss",
+"score": 7.69,
+"tags": "#ИБ",
+"kind": "rss",
+"tok": [
+"iphone",
+"брендов",
+"вредоносное",
+"известных",
+"использовать",
+"логотипы",
+"стало"
+],
+"cve": []
+},
+{
+"t": "2027-01-02T10:00:43.023424+00:00",
+"title": "Миллион спутников Маску, ещё 88 тысяч конкуренту. США всерьёз взялись за застройку орбиты",
+"link": "https://www.securitylab.ru/news/586459.php",
+"score": 6.54,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"взялись",
+"всерьёз",
+"застройку",
+"конкуренту",
+"маску",
+"миллион",
+"орбиты",
+"спутников",
+"тысяч"
+],
+"cve": []
 }
 ],
 "rubrics": {
-"tip": "2027-01-01",
+"tip": "2027-01-02",
 "quiz": "2026-12-26",
 "term": "2027-01-01",
 "top_day": "2026-12-31"
