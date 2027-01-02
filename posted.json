@@ -166,6 +166,7 @@
 "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
 "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
 "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+"https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
 "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
 "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
 "https://therecord.media/canada-alberta-cyberattack-data",
@@ -323,6 +324,7 @@
 "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
 "https://www.securityweek.com/russian-apt-poses-as-employee-of-hacked-firm-to-breach-another-us-organization/",
 "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/",
+"https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
 "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
 "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
 "https://www.theverge.com/games/1036279/gta-vi-sales",
@@ -581,10 +583,11 @@
 "tg:true_secator/8960",
 "tg:true_secator/8964",
 "tg:true_secator/8965",
-"tg:true_secator/8966"
+"tg:true_secator/8966",
+"tg:true_secator/8967"
 ],
-"last_post": "2027-01-01T22:16:54.089683+00:00",
-"n": 557,
+"last_post": "2027-01-02T02:51:31.426427+00:00",
+"n": 560,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -600,75 +603,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-25T01:09:28.553981+00:00",
-"title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-"link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-"score": 9.5,
-"tags": "#крипта #web3",
-"kind": "rss",
-"tok": [
-"2026",
-"crypto",
-"decrypt",
-"moments",
-"tech"
-],
-"cve": []
-},
-{
-"t": "2026-12-25T01:09:32.813599+00:00",
-"title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-"link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"score": 8.92,
-"tags": "#крипта",
-"kind": "rss",
-"tok": [
-"approvals",
-"butter",
-"exploit",
-"losses",
-"million",
-"network",
-"revoke",
-"token",
-"urges",
-"users"
-],
-"cve": []
-},
-{
-"t": "2026-12-25T01:09:36.391894+00:00",
-"title": "Уязвимость в проверке DNSSEC позволила трем широко используемым DNS-серверам - BIND, Knot…",
-"link": "https://t.me/true_secator/8947",
-"score": 5.35,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"bind",
-"dns-серверам",
-"dnssec",
-"knot",
-"powerdns",
-"recursor",
-"resolver",
-"адреса",
-"ауте",
-"возвращать",
-"имен",
-"используемым",
-"несуществующих",
-"ответы",
-"поддельные",
-"позволила",
-"помечать",
-"проверке",
-"трем",
-"уязвимость",
-"широко"
-],
-"cve": []
-},
 {
 "t": "2026-12-25T07:41:24.998215+00:00",
 "title": "6 самых больших вопросов о криптобезопасности в этом году",
@@ -2588,6 +2522,81 @@
 "утечка"
 ],
 "cve": []
+},
+{
+"t": "2027-01-02T02:51:22.097357+00:00",
+"title": "Новый набор эксплойтов d0wnp0ur нацелен на пользователей iOS 27 через взломанные веб-сайты без взаимодействия с пользователем",
+"link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+"score": 7.95,
+"tags": "#новости #кибербезопасность",
+"kind": "rss",
+"tok": [
+"d0wnp0ur",
+"exploit",
+"hacked",
+"interaction",
+"targets",
+"through",
+"user",
+"users",
+"websites",
+"without"
+],
+"cve": [
+"cve-2026-132519"
+]
+},
+{
+"t": "2027-01-02T02:51:25.909147+00:00",
+"title": "Дорогие подписчики! Мы, честно говоря, уже и не знаем, что пожелать вам накануне нового…",
+"link": "https://t.me/true_secator/8967",
+"score": 0.73,
+"tags": "#кибербезопасность #взломы",
+"kind": "tg",
+"tok": [
+"2027",
+"будем",
+"быть",
+"говоря",
+"года",
+"дорогие",
+"желать",
+"знаем",
+"может",
+"надеяться",
+"накануне",
+"ничего",
+"нового",
+"осторожно",
+"подписчики",
+"пожелать",
+"ситуация",
+"стала",
+"хуже",
+"честно",
+"чтобы"
+],
+"cve": []
+},
+{
+"t": "2027-01-02T02:51:31.426346+00:00",
+"title": "Третья уязвимость VMware vCenter отмечена как использованная за два месяца",
+"link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+"score": 5.41,
+"tags": "#кибербезопасность",
+"kind": "rss",
+"tok": [
+"exploited",
+"flagged",
+"flaw",
+"months",
+"third",
+"vcenter",
+"vmware"
+],
+"cve": [
+"cve-2026-149566"
+]
 }
 ],
 "rubrics": {
