@@ -109,6 +109,7 @@
 "https://habr.com/ru/articles/1125604/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125604",
 "https://habr.com/ru/articles/1127480/?utm_campaign=1127480&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/articles/1127528/?utm_campaign=1127528&utm_source=habrahabr&utm_medium=rss",
+"https://habr.com/ru/companies/bothub/articles/1127602/?utm_campaign=1127602&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/companies/globalsign/articles/1125806/?utm_campaign=1125806&utm_source=habrahabr&utm_medium=rss",
 "https://habr.com/ru/companies/selectel/articles/1120124/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120124",
 "https://habr.com/ru/companies/selectel/articles/1126906/?utm_campaign=1126906&utm_source=habrahabr&utm_medium=rss",
@@ -221,6 +222,7 @@
 "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
 "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
 "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+"https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
 "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
 "https://www.bleepingcomputer.com/news/security/sega-newsletter-data-breach-exposes-22-million-email-addresses/",
 "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -384,6 +386,7 @@
 "https://www.youtube.com/watch?v=8Rm1FqU095w",
 "https://www.youtube.com/watch?v=9U1b9RsmdWk",
 "https://www.youtube.com/watch?v=AdeIrffwzCY",
+"https://www.youtube.com/watch?v=B_Hizg2B1Qo",
 "https://www.youtube.com/watch?v=CfPeBaxwi-0",
 "https://www.youtube.com/watch?v=Dcxyeb1rB1g",
 "https://www.youtube.com/watch?v=E62rhbgOB60",
@@ -589,8 +592,8 @@
 "tg:true_secator/8966",
 "tg:true_secator/8967"
 ],
-"last_post": "2027-01-02T10:00:43.023536+00:00",
-"n": 563,
+"last_post": "2027-01-02T16:55:38.032060+00:00",
+"n": 566,
 "yt_ids": {
 "_JohnHammond": "UCVeW9qkBjo3zosnqUbG7CFw",
 "NetworkChuck": "UCOuGATIAbd2DvzJmUgXn2IQ",
@@ -606,74 +609,6 @@
 "hak5": "UC3s0BtrBJpwNDaflRSoiieQ"
 },
 "recent": [
-{
-"t": "2026-12-25T15:14:22.500357+00:00",
-"title": "Исследователи F6 проанализировали инциденты 2026 года, выявленные угрозы и актуальные…",
-"link": "https://t.me/true_secator/8950",
-"score": 5.73,
-"tags": "#кибербезопасность #взломы",
-"kind": "tg",
-"tok": [
-"2026",
-"2027",
-"актуальные",
-"атак",
-"векторы",
-"выделив",
-"выявленные",
-"года",
-"годах",
-"динамике",
-"инциденты",
-"исследователи",
-"киберриски",
-"компаний",
-"месяцев",
-"проанализировали",
-"российских",
-"угрозы"
-],
-"cve": []
-},
-{
-"t": "2026-12-25T15:14:25.996182+00:00",
-"title": "Apple патчит 0-day-уязвимость, уже применявшуюся в атаках",
-"link": "https://xakep.ru/2026/12/25/cve-2026-145459/",
-"score": 9.46,
-"tags": "#хакинг #новости",
-"kind": "rss",
-"tok": [
-"0-day-уязвимость",
-"apple",
-"атаках",
-"патчит",
-"применявшуюся"
-],
-"cve": []
-},
-{
-"t": "2026-12-25T15:14:29.472041+00:00",
-"title": "Хакерам даже стараться не надо: интернет на $8,8 трлн держится на людях, которым платят одним «спасибо»",
-"link": "https://www.securitylab.ru/news/585926.php",
-"score": 7.59,
-"tags": "#кибербезопасность",
-"kind": "rss",
-"tok": [
-"даже",
-"держится",
-"интернет",
-"которым",
-"людях",
-"надо",
-"одним",
-"платят",
-"спасибо",
-"стараться",
-"трлн",
-"хакерам"
-],
-"cve": []
-},
 {
 "t": "2026-12-25T20:38:50.438044+00:00",
 "title": "Платежное агентство больницы Сеульского национального университета взломали… утекла некоторая информация о пациентах",
@@ -2600,12 +2535,66 @@
 "тысяч"
 ],
 "cve": []
+},
+{
+"t": "2027-01-02T16:55:30.659693+00:00",
+"title": "Apple's Unpatched iPhone Zero-Day Is Now Public | Threat Wire",
+"link": "https://www.youtube.com/watch?v=B_Hizg2B1Qo",
+"score": 0,
+"tags": "#видео #хакинг #YouTube",
+"kind": "yt",
+"tok": [
+"apple",
+"iphone",
+"public",
+"threat",
+"unpatched",
+"wire",
+"zero-day"
+],
+"cve": []
+},
+{
+"t": "2027-01-02T16:55:34.021732+00:00",
+"title": "«У нас утечка документов». Как ИИ-ассистент решил, что мне пишет директор",
+"link": "https://habr.com/ru/companies/bothub/articles/1127602/?utm_campaign=1127602&utm_source=habrahabr&utm_medium=rss",
+"score": 8.67,
+"tags": "#ИБ",
+"kind": "rss",
+"tok": [
+"директор",
+"документов",
+"ии-ассистент",
+"пишет",
+"решил",
+"утечка"
+],
+"cve": []
+},
+{
+"t": "2027-01-02T16:55:38.031979+00:00",
+"title": "Roblox warns of malicious games that can hack players' Windows PCs",
+"link": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+"score": 7.95,
+"tags": "#новости #взломы",
+"kind": "rss",
+"tok": [
+"games",
+"hack",
+"malicious",
+"players",
+"roblox",
+"that",
+"warns",
+"windows"
+],
+"cve": []
 }
 ],
 "rubrics": {
 "tip": "2027-01-02",
 "quiz": "2026-12-26",
-"term": "2027-01-01",
+"term": "2027-01-02",
 "top_day": "2026-12-31"
 }
 }
